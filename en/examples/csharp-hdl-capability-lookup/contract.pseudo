@@ -1,0 +1,19 @@
+EX-135 -- fictional search and evidence-gate pseudocode; not a product API
+
+Each teaching row identifies construct, variant, profile, configuration, bounds,
+and a distinct status for native admission, elaboration/IR, interpretation,
+VHDL-2008 import/export, Verilog-2001 import/export, FPGA and physical evidence.
+Exact selected searches return IDs in deterministic order. A bounded specialized
+N=2 structure does not establish preserved parameters for another N.
+
+Each fictional evidence fixture must separately match source/config/target,
+source provenance marker, tool/version/target, complete constraint identity,
+EDA config/constraint/tool/bitstream identities, and board target/bitstream,
+electrical/test markers. Missing or mismatched markers cannot be replaced by a
+success in a different category. These booleans are synthetic input data, not
+proof, verification of any digital signature or real qualification.
+
+Explicit local map: U/X/W/- -> X; 0/L -> 0; 1/H -> 1; Z -> Z (lossy).
+Explicit general example: width 40, logical left 1 by 32 = 4294967296.
+RV32I SLL example: width 32, rs2=32, low five bits 0, result 1.
+The second rule is specific to RV32I and is not silently generalized.

@@ -1,0 +1,31 @@
+EX-044: Ereignisspuren für einen lokalen Lehrscheduler
+
+Diese Regeln definieren nur das folgende Beispiel; sie beanspruchen keine
+Semantik eines C#-HDL-Simulators. Jeder Zeitpunkt besitzt geordnete Phasen:
+I: alle für diesen Zeitpunkt genannten Eingänge gemeinsam übernehmen;
+S: bei steigender Flanke alle Register anhand desselben alten Zustands lesen,
+   mit den Eingängen nach I berechnen und Zielwerte vormerken;
+R: alle vorgemerkten Registerwerte gemeinsam übernehmen;
+K: kombinatorische Signale in Runden anhand eines gemeinsamen Snapshots
+   berechnen und die neuen Werte am Ende jeder Runde gemeinsam übernehmen;
+B: erst nach einer unveränderten K-Runde stabil beobachten.
+
+SPUR 1 (zeitlose kombinatorische Beobachtung c = q AND NOT r):
+  Anfang: q=0, r=1, reset=0, enable=0; bei jeder Flanke:
+  wenn reset: q_next=0, r_next=0
+  sonst wenn enable: q_next=r_alt, r_next=q_alt
+  sonst: q_next=q_alt, r_next=r_alt
+  Eingaben: (t=1, reset=0, enable=1, Flanke),
+            (t=2, reset=0, enable=0, Flanke),
+            (t=3, reset=1, enable=1, Flanke).
+
+SPUR 2 (binäre Eingänge, kombinatorisches Netz):
+  p = NOT a; z = p AND b
+  Anfang: a=0, b=0, p=1, z=0.
+  Bei t=10 gemeinsam a=1 und b=1; bei t=20 gemeinsam a=0 und b=0.
+  In K-Runde j werden p_neu=NOT a und z_neu=p_alt AND b
+  aus dem gemeinsamen Runden-Snapshot berechnet und zusammen übernommen.
+  Wiederhole bis eine Runde nichts mehr ändert; nur dann folgt B.
+
+Die Zeiten sind abstrakte Kennzeichnungen, keine Verzögerungen oder Messwerte.
+Auf Abbruch bei vorgegebener Rundengrenze folgt KEIN stabiler Messwert.

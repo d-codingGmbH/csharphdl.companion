@@ -1,0 +1,21 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="CSharpHDL.Abstractions" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Ams" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Compiler" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Compiler.Sdk" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Generators" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Model" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Protocol" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Runtime" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Traces" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Traces.Mixed" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Verilog" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Verilog.Physical" Version="[1.0.1]" />
+    <PackageVersion Include="CSharpHDL.Vhdl" Version="[1.0.1]" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="[5.0.0]" />
+  </ItemGroup>
+</Project>

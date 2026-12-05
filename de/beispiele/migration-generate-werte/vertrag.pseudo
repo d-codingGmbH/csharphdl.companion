@@ -1,0 +1,24 @@
+// EX-111: fiktive Akte und Sollwerte, keine C#-HDL- oder HDL-Ausführung.
+// Quelle teaching_lib.SensorBank(rtl_generate), statische Parameter N=2,
+// W=8, MODE=COPY; generate gen[0], gen[1], ausgewählter Zweig COPY.
+// gen[0] -> lane[0] -> Bits 0..7; gen[1] -> lane[1] -> Bits 8..15.
+// Ziel ist eine spezialisierte Beschreibung genau dieser Konfiguration.
+
+CONFIG A: N=2; W=8; MODE=COPY
+EACH rising edge: IF reset THEN q[i] NEXT=0
+                  ELSE IF enable[i] THEN q[i] NEXT=data.byte(i)
+                  ELSE q[i] NEXT=q[i]
+out[31:0] = 0x0000 || q[1] || q[0]
+// Sollwerte nach Reset und vollständiger Beruhigung nach jeder Flanke,
+// für Original, Ziel und Rückexport an denselben Beobachtungspunkten:
+EXPECT reset -> 00000000
+EXPECT data=[01,03,00,00], enable=0011 -> 00000301
+EXPECT data=[02,09,00,00], enable=0001 -> 00000302
+
+// Neue statische Auswahl: gesonderte Akte B mit N=2, W=8, INVERT;
+// erste aktive Flanke ergibt 0000FCFE, zweite 0000FCFD.
+// Ändert sich N zu 3, ist der für A gebundene Bericht nicht gültig.
+// Eine aktive unbekannte Struktur, dynamische Auswahl oder Breite 0 blockiert.
+// H->1, L->0, U/W/-->X im exemplarischen Neun-zu-Vier-Profil;
+// 4->2 weist X/Z zurück. Ein einzelner Beitrag '-' bleibt bei
+// IEEE-1164-Auflösung '-', während [Z,'-'] zu X aufgelöst wird.

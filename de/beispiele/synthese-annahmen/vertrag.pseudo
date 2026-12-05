@@ -1,0 +1,8 @@
+EX-072: fiktiver binärer Funktionsvertrag
+Eingaben: a, enable je 1 Bit.
+Original: y := NOT a wenn enable = 1, sonst y := 0.
+Spezialisierung: y := NOT a; enable wird nicht gelesen.
+Vergleich A: Umgebung garantiert enable = 1 für alle betrachteten Werte.
+Vergleich B: Umgebung erlaubt enable = 0 und 1.
+Nur die vereinbarten Ausgänge werden verglichen; keine Zeit ist modelliert.
+Lehrpseudocode, keine C#-HDL-Syntax und kein Syntheselauf.

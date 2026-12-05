@@ -1,0 +1,19 @@
+PSEUDOCODE EX-009 B - Gegenbeispiele zum Puffervertrag, kein C# HDL
+LP-01: pending=1, data=ED, in_valid=1, in_data=34
+Steuerbits und Achtbitdaten liegen an der steigenden Flanke stabil an.
+LP-01 invertiert genau acht Bits des Eingangsworts. Aus 34 wird CB.
+
+Fall 1: reset=0, out_ready=0                 # Ausgang blockiert
+    Soll:   kein Transfer am Ein- oder Ausgang; pending=1, data=ED
+    Fehler: data trotz fehlender Eingabeannahme mit CB belegen
+
+Fall 2: reset=1, out_ready=1                 # Reset hat Vorrang
+    Soll:   kein Transfer; pending=0, data=ED bleibt ohne Nutzwert
+    Fehler: die sichtbaren Ready/Valid-Werte als Transfers verbuchen
+
+Fall 3: reset=0, out_ready=1                 # gleichzeitiger Austausch
+    Soll:   ED ausgeben und 34 annehmen; pending=1, data=CB
+    Fehler: pending nach Annahme des neuen Worts auf null setzen
+
+# Die Sollwerte folgen aus dem Vertrag von LP-01 (E0).
+# Die Gegenbeispiele liefern weder einen HDL-Lauf noch einen Timingnachweis.

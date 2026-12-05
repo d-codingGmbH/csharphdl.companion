@@ -1,0 +1,22 @@
+// EX-112: sprachneutraler Lehrvertrag, KEINE C#-HDL-API.
+// Konfiguration: G ganzzahlig 0..2; MODE ist COPY oder INVERT.
+// Fester 32-Bit-Eingang und -Ausgang; enable[3:0], gemeinsamer clk/reset.
+STRUCTURE group_bank(G, MODE):
+  REQUIRE 0 <= G <= 2 AND MODE IN {COPY, INVERT}
+  FOR STATIC g IN 0 .. G-1:              // bei G=0 leer
+    INSTANCE group[g]:
+      FOR STATIC i IN 0 .. 1:
+        CONSTANT slot = 2*g + i
+        INSTANCE lane[g,i]:
+          REGISTER q : unsigned[8]       // dieser Instanz allein gehörig
+          IF STATIC MODE == COPY: next_data = data.byte(slot)
+          ELSE STATIC: next_data = data.byte(slot) XOR 0xFF
+          ON rising_edge(clk):
+            IF reset: q NEXT = 0
+            ELSE IF enable[slot]: q NEXT = next_data
+            ELSE: q NEXT = q
+          CONNECT out.byte(slot) = q
+  FOR STATIC slot IN 2*G .. 3: CONNECT out.byte(slot) = 0
+  // out.byte(slot) belegt Bits 8*slot .. 8*slot+7.
+  // Nach einer Flanke übernehmen alle NEXT-Werte gleichzeitig.
+END

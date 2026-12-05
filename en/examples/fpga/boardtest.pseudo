@@ -1,0 +1,26 @@
+// EX-019: planned board tests only. No device or board has been exercised.
+// A real test needs a suitable synchronous stimulus/monitor and clock profile.
+// Count input/output transfers only on a rising edge with reset == 0.
+
+plan reset_and_empty:
+    drive reset = 1 through a rising edge
+    expect out_valid = 0 after the edge
+    expect no transfer counted at that edge
+    release reset in a way that meets the target's timing requirements
+
+plan transfer_and_stall:
+    establish reset_and_empty
+    offer in_valid = 1, in_data = 0x12 until input transfer
+    deassert in_valid before the next rising edge
+    drive out_ready = 0 during several following edges
+    expect out_valid = 1 and out_data = 0xED throughout the stall
+    drive out_ready = 1 and count one output transfer of 0xED
+    expect no duplicate output transfer of that transaction
+
+plan reset_abort:
+    establish one pending output and coordinate reset with both partners
+    drive reset = 1 at an edge while out_valid = 1 and out_ready = 1
+    expect neither input nor output transfer at that reset edge
+    expect out_valid = 0 after the edge; pending output was aborted
+
+// No claim is made about pin timing, metastability or physical IO levels.

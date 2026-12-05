@@ -1,0 +1,9 @@
+# EX-091 is an abstract teaching profile, not HDL or a real tool.
+# Binary 8-bit input words; output = accepted input XOR FF.
+# Initial buffer empty is assumed; reset remains inactive.
+# Valid and ready before each rising edge determine each transfer.
+# Source presents the next word until accepted; receiver is always ready.
+# A: one-entry buffer, accepted input appears one edge later.
+# B: one-entry buffer, accepted input appears two edges later.
+# An output transfer can coincide with accepting the next word.
+# Stop after all input has been accepted and the buffer is empty.

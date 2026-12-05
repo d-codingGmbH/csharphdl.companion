@@ -1,0 +1,19 @@
+EX-135 -- Pseudocode für eine fiktive Fähigkeitssuche und die zugehörigen Nachweisprüfungen
+
+Jede Tabellenzeile nennt Konstrukt, Variante, Profil, Konfiguration und Grenzen.
+Getrennte Statusangaben beschreiben die native Annahme, Elaboration/IR, Interpretation,
+Import und Export von VHDL-2008 und Verilog-2001, die FPGA-Umsetzung und den physischen Nachweis.
+Die festgelegten exakten Suchabfragen liefern Kennungen in deterministischer Reihenfolge. Eine für
+N=2 spezialisierte Struktur belegt nicht, dass die Parametrisierung für andere N erhalten bleibt.
+
+Prüfe für jeden fiktiven Nachweis einzeln die Übereinstimmung von Quelle, Konfiguration und Ziel,
+der Herkunftskennung der Quelle, von Werkzeug, Version und Ziel sowie der vollständigen Constraints.
+Prüfe auch die Kennungen von EDA-Konfiguration, Constraints, Werkzeug und Bitstream sowie Boardziel,
+Bitstream und Kennungen der elektrischen Prüfung und des Boardtests. Fehlt eine Kennung oder passt sie
+nicht, hilft ein Erfolg in einer anderen Kategorie nicht weiter. Die booleschen Werte sind synthetische
+Eingabedaten. Die Prüfung umfasst weder digitale Signaturen noch eine reale Qualifikation.
+
+Festgelegte verlustbehaftete Abbildung: U/X/W/- -> X; 0/L -> 0; 1/H -> 1; Z -> Z.
+Allgemeines Beispiel: Bei Breite 40 ergibt logisches Linksschieben von 1 um 32 den Wert 4294967296.
+RV32I-Beispiel SLL: Bei Breite 32 und rs2=32 sind die unteren fünf Bits 0. Das Ergebnis ist 1.
+Die zweite Regel gilt gezielt für RV32I. Andere Schiebeoperationen benötigen eine eigene Definition.

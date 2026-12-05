@@ -1,0 +1,252 @@
+{
+  "program": [
+    {
+      "pc": "00000000",
+      "word": "200000B7",
+      "operation": "LUI",
+      "rd": 1,
+      "imm": 536870912
+    },
+    {
+      "pc": "00000004",
+      "word": "10000137",
+      "operation": "LUI",
+      "rd": 2,
+      "imm": 268435456
+    },
+    {
+      "pc": "00000008",
+      "word": "03500193",
+      "operation": "ADDI",
+      "rd": 3,
+      "rs1": 0,
+      "imm": 53
+    },
+    {
+      "pc": "0000000C",
+      "word": "00308223",
+      "operation": "SB",
+      "rs1": 1,
+      "rs2": 3,
+      "imm": 4
+    },
+    {
+      "pc": "00000010",
+      "word": "0000A203",
+      "operation": "LW",
+      "rd": 4,
+      "rs1": 1,
+      "imm": 0
+    },
+    {
+      "pc": "00000014",
+      "word": "00227213",
+      "operation": "ANDI",
+      "rd": 4,
+      "rs1": 4,
+      "imm": 2
+    },
+    {
+      "pc": "00000018",
+      "word": "FE020CE3",
+      "operation": "BEQ",
+      "rs1": 4,
+      "rs2": 0,
+      "imm": -8
+    },
+    {
+      "pc": "0000001C",
+      "word": "0080C283",
+      "operation": "LBU",
+      "rd": 5,
+      "rs1": 1,
+      "imm": 8
+    },
+    {
+      "pc": "00000020",
+      "word": "00510023",
+      "operation": "SB",
+      "rs1": 2,
+      "rs2": 5,
+      "imm": 0
+    },
+    {
+      "pc": "00000024",
+      "word": "00014303",
+      "operation": "LBU",
+      "rd": 6,
+      "rs1": 2,
+      "imm": 0
+    },
+    {
+      "pc": "00000028",
+      "word": "008003EF",
+      "operation": "JAL",
+      "rd": 7,
+      "imm": 8
+    },
+    {
+      "pc": "0000002C",
+      "word": "00100393",
+      "operation": "ADDI",
+      "rd": 7,
+      "rs1": 0,
+      "imm": 1
+    },
+    {
+      "pc": "00000030",
+      "word": "00100073",
+      "operation": "EBREAK"
+    }
+  ],
+  "evidence": {
+    "pcs": [
+      "00000000",
+      "00000004",
+      "00000008",
+      "0000000C",
+      "00000010",
+      "00000014",
+      "00000018",
+      "0000001C",
+      "00000020",
+      "00000024",
+      "00000028"
+    ],
+    "registers": {
+      "x0": "00000000",
+      "x1": "20000000",
+      "x2": "10000000",
+      "x3": "00000035",
+      "x4": "00000002",
+      "x5": "000000CA",
+      "x6": "000000CA",
+      "x7": "0000002C"
+    },
+    "ram_byte_10000000": "CA",
+    "output_values": [
+      "CA"
+    ],
+    "output_transfers": 1,
+    "input_values": [
+      "35"
+    ],
+    "input_transfers": 1,
+    "ram_writes": 1,
+    "ram_wait_edges": 2,
+    "events": 0,
+    "trap": {
+      "cause": "breakpoint",
+      "pc": "00000030"
+    },
+    "fault": {
+      "cause": "store-access-fault",
+      "pc": "0000000C",
+      "input_transfers": 0,
+      "output_transfers": 0,
+      "ram_byte_10000000": "00"
+    },
+    "bus_trace": [
+      {
+        "phase": "idle",
+        "valid": 0,
+        "ready": 0
+      },
+      {
+        "address": "20000004",
+        "operation": "write",
+        "mask": 1,
+        "data": "00000035",
+        "phase": "accept",
+        "valid": 1,
+        "ready": 1,
+        "error": false
+      },
+      {
+        "phase": "idle",
+        "valid": 0,
+        "ready": 0
+      },
+      {
+        "address": "20000000",
+        "operation": "read",
+        "mask": 15,
+        "data": "00000000",
+        "phase": "accept",
+        "valid": 1,
+        "ready": 1,
+        "error": false
+      },
+      {
+        "phase": "idle",
+        "valid": 0,
+        "ready": 0
+      },
+      {
+        "address": "20000008",
+        "operation": "read",
+        "mask": 1,
+        "data": "00000000",
+        "phase": "accept",
+        "valid": 1,
+        "ready": 1,
+        "error": false
+      },
+      {
+        "phase": "idle",
+        "valid": 0,
+        "ready": 0
+      },
+      {
+        "address": "10000000",
+        "operation": "write",
+        "mask": 1,
+        "data": "000000CA",
+        "phase": "stall",
+        "valid": 1,
+        "ready": 0,
+        "error": false
+      },
+      {
+        "address": "10000000",
+        "operation": "write",
+        "mask": 1,
+        "data": "000000CA",
+        "phase": "stall",
+        "valid": 1,
+        "ready": 0,
+        "error": false
+      },
+      {
+        "address": "10000000",
+        "operation": "write",
+        "mask": 1,
+        "data": "000000CA",
+        "phase": "accept",
+        "valid": 1,
+        "ready": 1,
+        "error": false
+      },
+      {
+        "phase": "idle",
+        "valid": 0,
+        "ready": 0
+      },
+      {
+        "address": "10000000",
+        "operation": "read",
+        "mask": 1,
+        "data": "00000000",
+        "phase": "accept",
+        "valid": 1,
+        "ready": 1,
+        "error": false
+      },
+      {
+        "phase": "idle",
+        "valid": 0,
+        "ready": 0
+      }
+    ]
+  }
+}

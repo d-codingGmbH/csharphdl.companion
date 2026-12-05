@@ -1,0 +1,12 @@
+EX-052: Zustandskodierungen (lokaler binärer Lehrvertrag)
+Zustände: I (bereit), A (arbeitet), D (Ergebnis).
+Reset hat an der steigenden Flanke Vorrang und setzt I.
+Sonst: I -> A falls start, sonst I;
+       A -> D falls ready, sonst A;
+       D -> I falls ack, sonst D.
+Ein ungültiger binärer Code führt an der nächsten Flanke nach I.
+Ausgänge busy=(Zustand ist A), done=(Zustand ist D); ungültig => beide 0.
+Variante B: I=00, A=01, D=10, ungültig 11.
+Variante H: I=001, A=010, D=100, ungültig alle anderen Codes.
+Hostchecks verwenden alle binären Codes und Eingaben; X/Z nicht vereinbart.
+Dieses Listing ist Pseudocode und legt weder API noch Werkzeugsynthese fest.

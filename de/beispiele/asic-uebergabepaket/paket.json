@@ -1,0 +1,34 @@
+{
+  "kind": "fictional-asic-handoff-manifest",
+  "package_id": "LP-01-PRE-DFT-A",
+  "boundary": "post-synthesis-pre-dft",
+  "target": "FICTIONAL-TECH-1",
+  "top": "lp01_top",
+  "source_configuration": "LP01-W8-A",
+  "netlist_id": "NET-A",
+  "roles": {
+    "design": "design team",
+    "physical": "physical design team",
+    "dft": "testability team",
+    "verification": "verification team",
+    "technology": "technology provider"
+  },
+  "artifacts": [
+    {"id": "SRC-A", "role": "source-description", "status": "planned", "configuration": "LP01-W8-A", "owner": "design"},
+    {"id": "IFACE-A", "role": "interface-contract", "status": "planned", "configuration": "LP01-W8-A", "owner": "design"},
+    {"id": "NET-A", "role": "logical-netlist", "status": "planned", "target": "FICTIONAL-TECH-1", "dft_stage": "pre-dft", "owner": "design"},
+    {"id": "CONSTR-A", "role": "timing-constraints", "status": "planned", "netlist_id": "NET-A", "owner": "physical"},
+    {"id": "LIB-A", "role": "liberty-view", "status": "planned", "target": "FICTIONAL-TECH-1", "owner": "technology"},
+    {"id": "LEF-A", "role": "physical-abstract-view", "status": "planned", "target": "FICTIONAL-TECH-1", "owner": "technology"},
+    {"id": "PDK-A", "role": "technology-profile", "status": "planned", "target": "FICTIONAL-TECH-1", "owner": "technology"},
+    {"id": "DFT-A", "role": "dft-plan", "status": "planned", "netlist_id": "NET-A", "owner": "dft"},
+    {"id": "VER-A", "role": "verification-plan", "status": "planned", "netlist_id": "NET-A", "owner": "verification"}
+  ],
+  "checks": [
+    {"kind": "simulation", "status": "planned", "owner": "verification", "evidence": null},
+    {"kind": "synthesis", "status": "planned", "owner": "design", "evidence": null},
+    {"kind": "formal-equivalence", "status": "planned", "owner": "verification", "evidence": null},
+    {"kind": "dft-insertion", "status": "planned", "owner": "dft", "evidence": null},
+    {"kind": "physical-signoff", "status": "planned", "owner": "physical", "evidence": null}
+  ]
+}

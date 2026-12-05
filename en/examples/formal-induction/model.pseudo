@@ -1,0 +1,10 @@
+# EX-066: finite mathematical teaching model, not a C# HDL API.
+state (x,y,z) has three binary bits; initial state is 000
+for input u in {0,1}:
+    if x == y: next state = (u,u,0)
+    else:      next state = (1,0,0)
+property P: not x or y
+weak helper W: z == 0
+strong helper H: x == y and z == 0
+check initial state, all 16 state/input steps, and reachable closure separately
+mutant: from 110 with u=1 go to 100 instead of 110

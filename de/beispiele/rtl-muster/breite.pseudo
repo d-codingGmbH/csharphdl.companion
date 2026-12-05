@@ -1,0 +1,14 @@
+PSEUDOCODE EX-009 A - Breitenvertrag, kein ausführbares C# HDL
+Konfiguration: W ist eine ganze Zahl im Bereich 1..32
+Eingang: x ist ein binäres Wort der Breite W
+Ausgang: y ist ein binäres Wort der Breite W
+
+korrekt:
+    y := jedes Bit von x invertieren, die Breite von genau W Bits beibehalten
+
+fehlerhafte Variante:
+    y := x XOR hexadezimal FF  # feste 8-Bit-Maske unabhängig von W
+
+# W=12, x=012: richtig ist y=FED; die feste Maske ergibt 0ED.
+# W=1, x=0: richtig ist y=1; das ungekürzte Maskenergebnis FF passt nicht in 1 Bit.
+# Konfigurationen mit W außerhalb von 1..32 zurückweisen.

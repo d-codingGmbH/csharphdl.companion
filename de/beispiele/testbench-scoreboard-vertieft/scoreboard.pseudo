@@ -1,0 +1,15 @@
+# Pseudocode zum Vertrag der Testbench.
+# Alle Ports unmittelbar vor jeder aktiven Flanke abtasten.
+if reset:
+    aborted += length(expected)
+    clear expected
+else:
+    require out_valid == (expected is not empty)
+    require in_ready == (expected is empty or out_ready)
+    if out_valid and out_ready:
+        require expected is not empty
+        require out_data == remove_first(expected)
+    if in_valid and in_ready:
+        append (255 - in_data) to expected
+# Ein blockierter gültiger Ausgang muss an der nächsten abgetasteten Flanke gültig
+# bleiben und denselben Wert führen, außer wenn dort der koordinierte Reset greift.

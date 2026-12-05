@@ -1,0 +1,68 @@
+[
+  {
+    "archived": "testbench/testbench.pseudo",
+    "source": "practical-listings/Runner/Testbench.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "testbench-scoreboard/scoreboard.pseudo",
+    "source": "practical-listings/Runner/Testbench.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "coverage/properties.pseudo",
+    "source": "practical-listings/Runner/Coverage.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "coverage-matrix/matrix.pseudo",
+    "source": "practical-listings/Runner/Coverage.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "debugging/diagnosis.pseudo",
+    "source": "practical-listings/Runner/Diagnostics.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "formal/comparison.pseudo",
+    "source": "practical-listings/formal.py",
+    "section": "formal",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "eda-artifact-flow/flow.pseudo",
+    "source": "practical-listings/Runner/Design.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "eda-provenance/flow.pseudo",
+    "source": "practical-listings/Runner/Provenance.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "measurement-station/regression.pseudo",
+    "source": "practical-listings/check.py",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "cosimulation-contract/flow.pseudo",
+    "source": "practical-listings/replay.py",
+    "section": "foreign",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "property-vacuity/contract.pseudo",
+    "source": "practical-listings/Runner/HoldMonitor.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  }
+]

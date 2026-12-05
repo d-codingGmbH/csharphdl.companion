@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <CSharpHdlProfile>m17-v1</CSharpHdlProfile>
+    <CSharpHdlSourceRoot>$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)/..'))</CSharpHdlSourceRoot>
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+    <CompilerGeneratedFilesOutputPath>obj/generated</CompilerGeneratedFilesOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../rtl-register/Hardware.cs" Link="Hardware.cs" />
+    <Compile Include="../csharp-hdl/Widths.cs" Link="Widths.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CSharpHDL.Abstractions" />
+    <PackageReference Include="CSharpHDL.Compiler.Sdk" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

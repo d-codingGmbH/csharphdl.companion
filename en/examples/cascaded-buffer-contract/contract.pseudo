@@ -1,0 +1,7 @@
+# Two separate LP-01 single-entry buffers A and B form a pipeline.
+# A.in -> A -> B -> B.out; each stage inverts the byte it accepts.
+# R_B = NOT pending_B OR out_ready; R_A = NOT pending_A OR R_B.
+# Pre-edge values determine all three transfers. Data has no combinational bypass.
+# Synchronous reset suppresses transfers and clears both valid flags,
+# holds both data registers and cancels all outstanding words together.
+# EX-031 describes a separate two-entry core with its own contract.

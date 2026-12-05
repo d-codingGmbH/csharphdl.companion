@@ -1,0 +1,11 @@
+PSEUDOCODE EX-010 — vereinfachter Scheduler für das Lehrbeispiel
+Anfangszustand: a = 0, b = 0, y = 0
+An jeder steigenden Flanke t:
+    Delta 0: alte Werte (a, b, y) beobachten
+    Folgezustand berechnen: next_a = 1; next_b = altes a
+    Delta 1: a und b gemeinsam aktualisieren; y hat noch den alten Wert
+    Delta 2: y = a XOR b übernehmen und anschließend die stabilen Werte beobachten
+
+# Bei t=10: (0,0,0) -> (1,0,0) -> (1,0,1)
+# Bei t=20: (1,0,1) -> (1,1,1) -> (1,1,0)
+# Die aufgeführten Delta-Schritte gelten für dieses Beispiel.

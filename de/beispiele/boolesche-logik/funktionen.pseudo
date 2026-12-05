@@ -1,0 +1,4 @@
+# EX-034: sprachneutrale logische Ausdrücke ohne C#-HDL-Syntax
+# a, b, c und beide Ausgänge haben binäre Werte.
+F := c OR (a AND b)
+G := (NOT c) OR ((NOT a) AND b)

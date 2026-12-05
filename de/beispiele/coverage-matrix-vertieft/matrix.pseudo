@@ -1,0 +1,9 @@
+# EX-062: Pseudocode zur Überdeckungsmessung ohne produktspezifische Coverage-API.
+Bei jeder Beobachtung unmittelbar vor der Flanke:
+    if reset: Zähle die Kategorie reset und verwirf ausstehende Erwartungen.
+    else:
+        Zähle die Kategorie für Belegung, Gültigkeit am Eingang und Bereitschaft am Ausgang.
+        Zähle auch die Kombination aus Belegung und Bereitschaft am Ausgang.
+        Vergleiche jedes übertragene Ausgangswort mit dem ältesten erwarteten Wort.
+        Hänge für jeden Eingangstransfer den Wert 255 minus Eingangswort an die Erwartungsliste an.
+Gib die Zählerstände der sechs festgelegten Kategorien und das separate Ergebnis des Datenvergleichs aus.

@@ -1,0 +1,10 @@
+# Pseudocode for one hypothetical register-to-register path. All times are in ns.
+# Skew = capture edge minus launch edge. Positive skew means later capture.
+period = 10.00; skew = 0.30
+uncertainty_setup = 0.20; uncertainty_hold = 0.10
+clock_to_q_max = 0.80; clock_to_q_min = 0.20
+data_max = 8.00; data_min = 0.20
+setup = 1.00; hold = 0.15
+setup_slack = period + skew - uncertainty_setup - setup - clock_to_q_max - data_max
+hold_slack = clock_to_q_min + data_min - skew - uncertainty_hold - hold
+# Result: setup +0.30, hold -0.15 for the hypothetical path.

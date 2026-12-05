@@ -1,0 +1,10 @@
+EX-048: saturating addition and threshold decision (teaching contract)
+Inputs a, b, threshold: unsigned, 8 bits each; binary values only.
+Extend a and b to 9 bits before addition.
+wide := a + b
+if wide[8] == 1: y := 255; overflow := 1
+else: y := wide[7:0]; overflow := 0
+alarm := (a > threshold)  // strict, not >=
+Every output is assigned for every permitted input.
+No pipeline, stored state, or time delay is specified.
+This is language-neutral pseudocode, not C# HDL syntax.

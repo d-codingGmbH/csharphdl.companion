@@ -1,0 +1,13 @@
+PSEUDOCODE EX-015 - Regressionsplan für Hostprüfungen, kein ausführbares C# HDL
+für jede dokumentierte Hostprüfung, mit oder ohne absichtlich eingebauten Fehler:
+    mit dem angegebenen Python-Interpreter und den angegebenen Argumenten ausführen
+    tatsächlichen und erwarteten Exitstatus vergleichen
+    im Ergebnistext die erwartete Diagnosekennzeichnung prüfen
+    die Prüfung nur dann als bestanden melden, wenn beide Vergleiche erfolgreich sind
+falls ein Befehl das Zeitlimit erreicht, nicht startet oder ein unerwartetes Ergebnis liefert:
+    mit Fehlerstatus beenden
+sonst:
+    die Anzahl bestandener Regressionsprüfungen melden und mit Erfolgsstatus beenden
+
+# Scheitert eine Mutation wie erwartet, hat die Prüfung den eingebauten Fehler erkannt.
+# Das belegt weder eine korrekte Implementierung noch einen Lauf mit C# HDL.

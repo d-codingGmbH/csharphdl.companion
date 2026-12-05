@@ -1,0 +1,8 @@
+# EX-069: teaching pseudocode; identifiers are fictional labels
+choose source-1, config-A, exporter-1, synthesizer-1, library-1, constraints-1
+elaborate(source-1, config-A) -> elab-A
+export(elab-A, exporter-1) -> hdl-A
+synthesize(hdl-A, synthesizer-1, library-1, constraints-1) -> net-A
+record(net-A, constraints-1) -> report-A
+# For config-B, create elab-B, hdl-B, net-B and report-B.
+# A report reached through net-B is not evidence for an order using config-A.

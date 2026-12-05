@@ -1,0 +1,18 @@
+# EX-074: timing arithmetic, independent of HDL or constraint syntax.
+# Time zero is the launch edge at the common reference. All times are in ns.
+# Positive capture skew means the capture edge arrives later.
+input_setup_slack = (T + in_capture_skew - setup - setup_uncertainty)
+                    - (input_delay_max + input_to_register_max)
+input_hold_slack = (input_delay_min + input_to_register_min)
+                   - (in_capture_skew + hold + hold_uncertainty)
+output_setup_slack = (T + out_capture_skew - setup - setup_uncertainty
+                      - external_data_delay_max)
+                     - (clock_to_q_max + chip_output_path_max)
+output_hold_slack = (clock_to_q_min + chip_output_path_min)
+                    - (out_capture_skew + hold + hold_uncertainty
+                       - external_data_delay_min)
+# LP-01: direct path from input out_ready to output in_ready.
+ready_setup_slack = output_required_port - (input_delay_max + ready_path_max)
+# A two-cycle path requires a verified clock, enable and data-stability contract.
+# Setup: launch at 0 ns, capture at 20.3 ns. Hold: next launch at 20 ns,
+# capture at 20.3 ns. A launch at 10 ns would violate the contract.

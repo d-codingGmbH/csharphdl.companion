@@ -1,0 +1,38 @@
+LP-02 CONTROL FSM — SEMANTIC PSEUDOCODE, NOT A PRODUCT API
+
+ON active_edge:
+  IF reset:
+    pc := 0; x1..x31 := 0; state := FETCH
+    word := NONE; pending := NONE; trap := NONE
+  ELSE SELECT state:
+    FETCH:
+      IF fetch_ready:
+        IF fetch_fault: trap := (instruction_access_fault, pc, address=pc); state := TRAP
+        ELSE: word := fetch_word; state := DECODE
+      ELSE: hold state, pc and word
+    DECODE:
+      capture a valid selected teaching operation; state := EXECUTE
+    EXECUTE:
+      next_pc := pc + 4 modulo 2^32
+      IF BEQ AND registers equal:
+        next_pc := pc + signed_B_offset modulo 2^32
+        require_target_alignment := TRUE
+      ELSE IF BEQ: require_target_alignment := FALSE
+      ELSE IF JAL:
+        next_pc := pc + signed_J_offset modulo 2^32
+        pending_link := pc + 4 modulo 2^32; require_target_alignment := TRUE
+      ELSE IF JALR:
+        next_pc := (rs1 + signed_I_offset modulo 2^32) AND FFFFFFFE
+        pending_link := pc + 4 modulo 2^32; require_target_alignment := TRUE
+      IF require_target_alignment AND next_pc[1:0] != 00:
+        trap := (instruction_address_misaligned, pc, address=next_pc); state := TRAP
+      ELSE: pending := (next_pc, destination, pending_link); state := COMMIT
+    COMMIT:
+      IF pending destination exists AND destination != x0:
+        register[destination] := pending_link
+      pc := pending next_pc; word := NONE; pending := NONE; state := FETCH
+    TRAP:
+      hold trap and architectural state until reset
+
+One edge here is one teaching-model transition. This does not imply a universal
+RV32I timing guarantee, an actual scheduler, a bus implementation, or HDL syntax.

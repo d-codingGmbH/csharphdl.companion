@@ -1,0 +1,18 @@
+PSEUDOCODE EX-022 - Beispiel für die Einbindung einer fremden Komponente ohne ausführbare C#-HDL-Syntax
+Fremdkomponente xor8: x[8] -> y[8]    # kombinatorisch, y = x XOR FF
+map component.x := in_data
+out_valid := pending
+out_data  := data                      # nur bei gesetztem pending gültig
+in_ready  := NOT pending OR out_ready
+bei steigender Flanke:
+    if reset:                          # synchron, aktiv bei High-Pegel
+        pending := 0                   # data behält seinen bisherigen Wert
+    else if in_valid AND in_ready:
+        pending := 1
+        data := component.y            # übernimmt die Eingabe, auch beim gleichzeitigen Ausgangstransfer
+    else if out_valid AND out_ready:
+        pending := 0
+    else:
+        behalte pending, data bei
+# Zähle Transfers nur bei reset = 0. Beide Transfers können an derselben Flanke stattfinden.
+# Kein direkter Durchgriff an derselben Flanke. Ein nicht initialisierter Datenwert ist unbestimmt.

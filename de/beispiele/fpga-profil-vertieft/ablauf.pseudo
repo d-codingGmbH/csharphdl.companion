@@ -1,0 +1,11 @@
+# EX-075: fiktiver Ablauf; keine Werkzeug- oder C#-HDL-Syntax
+# Profil: 22 logische Ports, symbolische P01-P22, 3.3 V, T=10 ns.
+# Input-Delay min=0.5 ns, max=2 ns; Output-Delay min=-0.5 ns, max=2 ns.
+# Die Zahlen sind erfundene Lehrannahmen mit gemeinsamer Bezugsebene.
+# Nach Identitaet, Ports und Constraints: Elaborieren, exportieren, synthetisieren.
+# Platzieren, verdrahten, Coverage und Setup/Hold aller relevanten Pfade pruefen.
+# Eine passende Programmierdatei erzeugen und ihrem Implementierungsstand zuordnen.
+# Erst bei realem Aufbau laden; Testgeraete und LP-01-Resetvertrag abstimmen.
+# Sollfolge nach wirksamem Reset: 12 annehmen; ED bei Stall halten;
+# 34 annehmen und ED ausgeben; CB wartet; Reset bricht CB ab;
+# AB annehmen und 54 ausgeben. Dies ist ein Plan, kein Boardtest.

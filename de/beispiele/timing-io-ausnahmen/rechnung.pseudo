@@ -1,0 +1,18 @@
+# EX-074: Rechenmodell, keine C#-HDL- oder Constraint-Sprache.
+# Zeitnull ist die Startflanke an der gemeinsamen Referenz; alle Zeiten ns.
+# Eine positive Capture-Verschiebung bedeutet: Capture kommt spaeter.
+input_setup_slack = (T + in_capture_skew - setup - setup_uncertainty)
+                    - (input_delay_max + input_to_register_max)
+input_hold_slack = (input_delay_min + input_to_register_min)
+                   - (in_capture_skew + hold + hold_uncertainty)
+output_setup_slack = (T + out_capture_skew - setup - setup_uncertainty
+                      - external_data_delay_max)
+                     - (clock_to_q_max + chip_output_path_max)
+output_hold_slack = (clock_to_q_min + chip_output_path_min)
+                    - (out_capture_skew + hold + hold_uncertainty
+                       - external_data_delay_min)
+# LP-01: direkte Kette Eingang out_ready -> Ausgang in_ready.
+ready_setup_slack = output_required_port - (input_delay_max + ready_path_max)
+# Zweitaktpfad nur unter belegtem Takt-/Enable-/Stabilitaetsvertrag.
+# Setup: Launch 0 ns, Capture 20.3 ns; Hold: naechster Launch 20 ns,
+# Capture 20.3 ns. Start bei 10 ns ist vertragswidrig.

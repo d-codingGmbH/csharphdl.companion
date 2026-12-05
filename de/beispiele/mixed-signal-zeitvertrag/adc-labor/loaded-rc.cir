@@ -1,0 +1,17 @@
+Loaded RC input, with finite source edges
+Vdrive src 0 PWL(0 -0.2 12n -0.2 12.1n 1 34n 1 34.2n -0.2
++ 50n -0.2 50.1n 1 63n 1 63.2n -0.2 80n -0.2)
+Rsource src adc 50
+Rload adc 0 950
+Cload adc 0 200p
+.temp 27
+.options @TOL@
+.tran @STEP@ 80n 0 @STEP@
+.control
+set wr_singlescale
+set numdgt=16
+run
+wrdata voltage.dat v(adc)
+quit
+.endc
+.end

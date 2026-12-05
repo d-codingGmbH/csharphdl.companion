@@ -1,0 +1,19 @@
+LP-02 KONTROLLFLUSS — FACHLICHER PSEUDOCODE, KEINE PRODUKT-API
+REQUIRE pc ist ein bekanntes ausgerichtetes 32-Bit-Muster
+next = LOW32(pc + 4)
+BRANCH:
+    taken = BEQ/BNE oder passender signed/unsigned Vergleich der Quellmuster
+    IF NOT taken: COMMIT pc = next; STOP
+    target = LOW32(pc + vorzeichenerweiterter_B_Byteversatz)
+JAL:
+    target = LOW32(pc + vorzeichenerweiterter_J_Byteversatz)
+JALR:
+    target = LOW32(quellwert_vor_dem_Commit + vorzeichenerweitertes_I_Immediate)
+    target = target AND FFFFFFFE
+IF target[1:0] != 0: TRAP(instruction_address_misaligned, pc, target); STOP
+IF JAL OR JALR: IF rd != x0: COMMIT register[rd] = next
+COMMIT pc = target
+
+Ein späterer separater Instruktionsabruf an target kann einen
+instruction_access_fault mit faulting_pc = target melden; das zuvor
+abgeschlossene Sprung-Commit wird dadurch nicht zurückgenommen.

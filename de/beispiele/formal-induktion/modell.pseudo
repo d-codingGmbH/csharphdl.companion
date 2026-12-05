@@ -1,0 +1,10 @@
+# EX-066: endliches mathematisches Lehrmodell ohne Aufrufe einer C#-HDL-API.
+Der Zustand (x,y,z) besteht aus drei binären Bits. Anfangszustand ist 000.
+Für jede Eingabe u aus {0,1}:
+    if x == y: Folgezustand = (u,u,0)
+    else:      Folgezustand = (1,0,0)
+Eigenschaft P: not x or y
+Schwache Hilfsinvariante W: z == 0
+Starke Hilfsinvariante H: x == y and z == 0
+Prüfe den Anfangszustand, alle 16 Zustands-Eingabe-Kombinationen und die Menge der erreichbaren Zustände getrennt.
+Mutante: Gehe von 110 bei u=1 nach 100 statt nach 110.

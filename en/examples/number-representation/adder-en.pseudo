@@ -1,0 +1,9 @@
+# EX-033: Teaching contract, pseudocode; not C# HDL syntax.
+# a and b are eight binary bits each. r is eight bits.
+# c and v are one binary bit each. Signed interpretation: two's complement.
+
+mathematical_unsigned_sum := unsigned(a) + unsigned(b)
+r := low_eight_bits(mathematical_unsigned_sum)
+c := 1 if mathematical_unsigned_sum >= 256, otherwise 0
+v := 1 if sign(a) = sign(b) and sign(r) != sign(a), otherwise 0
+return r, c, v

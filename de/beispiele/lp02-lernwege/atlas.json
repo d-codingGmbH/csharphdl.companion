@@ -1,0 +1,287 @@
+{
+  "schema": "ex139-atlas-v1",
+  "paths": [
+    {
+      "id": "beginner",
+      "title": {
+        "de": "Von Grundlagen zum Gesamtsystem",
+        "en": "From fundamentals to the complete system"
+      },
+      "order": "book",
+      "rationale": {
+        "de": "Aufeinander aufbauende Schritte folgen der Buchfolge von digitalen Grundbegriffen über LP-01 und LP-02 bis Verifikation und EDA.",
+        "en": "Dependent steps follow the book from digital fundamentals through LP-01 and LP-02 to verification and EDA."
+      },
+      "steps": [
+        {
+          "anchor": "ch:bits",
+          "goal": {
+            "de": "Bitbreite und Zweierkomplement einer gegebenen Zahl bestimmen.",
+            "en": "Determine a given number’s bit width and two’s-complement representation."
+          }
+        },
+        {
+          "anchor": "ch:boolean",
+          "goal": {
+            "de": "Die Ausgangstabelle eines 2:1-Multiplexers aus Eingängen und Auswahl berechnen.",
+            "en": "Calculate a 2:1 multiplexer output table from data and select inputs."
+          }
+        },
+        {
+          "anchor": "ch:time-state",
+          "goal": {
+            "de": "Kombinatorischen Ausgang und an einer Taktflanke übernommenen Zustand unterscheiden.",
+            "en": "Distinguish a combinational output from state captured at a clock edge."
+          }
+        },
+        {
+          "anchor": "ch:teaching-project",
+          "goal": {
+            "de": "Ein- und Ausgabevertrag der Messwertstation vor der Implementierung formulieren.",
+            "en": "Formulate the measurement station input/output contract before implementation."
+          }
+        },
+        {
+          "anchor": "ch:teaching-project-rtl",
+          "goal": {
+            "de": "Reset, Zustand und gültige Transferflanke der RTL-Basis nachvollziehen.",
+            "en": "Explain reset, state and a valid transfer edge in the RTL base."
+          }
+        },
+        {
+          "anchor": "ch:lp-architecture-depth",
+          "goal": {
+            "de": "Den LP-01-Puffer und seine Schnittstellengrenze erläutern.",
+            "en": "Explain the LP-01 buffer and its interface boundary."
+          },
+          "example": {
+            "id": "EX-053",
+            "readme": "beispiele/lp-architektur/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-project-contract",
+          "goal": {
+            "de": "RV32I-ISA, Adresskarte und lokalen Ausführungsumgebungsvertrag unterscheiden.",
+            "en": "Distinguish RV32I ISA, address map and local execution-environment contract."
+          },
+          "example": {
+            "id": "EX-115",
+            "readme": "beispiele/rv32i-eei-vertrag/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-datapath-alu",
+          "goal": {
+            "de": "Register x0 und das Ergebnis einer 32-Bit-ALU-Operation bestimmen.",
+            "en": "Determine register x0 behavior and a 32-bit ALU result."
+          },
+          "example": {
+            "id": "EX-116",
+            "readme": "beispiele/rv32i-alu/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-decode-immediates",
+          "goal": {
+            "de": "Befehlsfelder und Immediate aus einem 32-Bit-Wort gewinnen.",
+            "en": "Extract instruction fields and an immediate from a 32-bit word."
+          },
+          "example": {
+            "id": "EX-118",
+            "readme": "beispiele/rv32i-dekoder/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-load-store",
+          "goal": {
+            "de": "Byte-Lane und Vorzeichenerweiterung für einen Ladezugriff bestimmen.",
+            "en": "Determine byte lane and sign extension for a load."
+          },
+          "example": {
+            "id": "EX-122",
+            "readme": "beispiele/rv32i-byte-lanes/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-mmio-system",
+          "goal": {
+            "de": "Die genau einmalige MMIO-Annahme und den LP-01-Seiteneffekt nachrechnen.",
+            "en": "Trace exactly-once MMIO acceptance and the LP-01 side effect."
+          },
+          "example": {
+            "id": "EX-126",
+            "readme": "beispiele/lp02-lp01-mmio/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-system-program-trace",
+          "goal": {
+            "de": "Die vorgegebene Programmspur von Eingabe 35 bis Ausgabe CA verfolgen.",
+            "en": "Trace the specified program from input 35 to output CA."
+          },
+          "example": {
+            "id": "EX-128",
+            "readme": "beispiele/lp02-programmspur/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-verification-oracles",
+          "goal": {
+            "de": "Instruktionsabschluss, Trap und Grenzen eines endlichen Orakels unterscheiden.",
+            "en": "Distinguish instruction retirement, trap and the limits of a bounded oracle."
+          },
+          "example": {
+            "id": "EX-130",
+            "readme": "beispiele/rv32i-isa-referenz/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-eda-flow",
+          "goal": {
+            "de": "Constraintvollständigkeit und getrennte Setup-/Holdbefunde bewerten.",
+            "en": "Assess constraint completeness and separate setup/hold findings."
+          },
+          "example": {
+            "id": "EX-133",
+            "readme": "beispiele/rv32i-eda-timing/README.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "migration",
+      "title": {
+        "de": "Umstieg von VHDL und Verilog",
+        "en": "Migration from VHDL and Verilog"
+      },
+      "order": "book",
+      "rationale": {
+        "de": "Generate und Werte folgen zunächst dem gemeinsamen Modell; die beiden Migrationssprachen und der kombinierte Grenzfall vertiefen anschließend den Vergleich.",
+        "en": "Generate and values establish the shared model first; both migration languages and the combined boundary case then deepen the comparison."
+      },
+      "steps": [
+        {
+          "anchor": "ch:generate-structure-depth",
+          "goal": {
+            "de": "Feste Konfiguration, Nullfall und unabhängige Kindzustände unterscheiden.",
+            "en": "Distinguish fixed configuration, zero case and independent child state."
+          },
+          "example": {
+            "id": "EX-109",
+            "readme": "beispiele/generate-kanalbank/README.md"
+          }
+        },
+        {
+          "anchor": "ch:nine-state-logic-depth",
+          "goal": {
+            "de": "Auflösung und verlustbehaftete Neun-zu-Vierwertabbildung unterscheiden.",
+            "en": "Distinguish resolution from a lossy nine-to-four-state mapping."
+          },
+          "example": {
+            "id": "EX-110",
+            "readme": "beispiele/neunwert-aufloesung/README.md"
+          }
+        },
+        {
+          "anchor": "ch:vhdl-migration",
+          "goal": {
+            "de": "Alten und neuen Registerzustand an einer VHDL-Flanke zuordnen.",
+            "en": "Associate old and new register state at a VHDL edge."
+          },
+          "example": {
+            "id": "EX-023",
+            "readme": "beispiele/migration-vhdl/README.md"
+          }
+        },
+        {
+          "anchor": "ch:verilog-migration",
+          "goal": {
+            "de": "Nichtblockierende Zuweisung und ihren Beobachtungszeitpunkt erläutern.",
+            "en": "Explain nonblocking assignment and its observation point."
+          },
+          "example": {
+            "id": "EX-024",
+            "readme": "beispiele/migration-verilog/README.md"
+          }
+        },
+        {
+          "anchor": "ch:migration-generate-values-depth",
+          "goal": {
+            "de": "Spezialisierung, Parametererhalt und Wertverlust getrennt nachweisen.",
+            "en": "Separately assess specialization, parameter preservation and loss of values."
+          },
+          "example": {
+            "id": "EX-111",
+            "readme": "beispiele/migration-generate-werte/README.md"
+          }
+        },
+        {
+          "anchor": "ch:csharp-hdl-capability-matrix",
+          "goal": {
+            "de": "Import und Export sowie Zielverhalten und Produktqualifikation unterscheiden.",
+            "en": "Distinguish import and export, target behavior and product qualification."
+          },
+          "example": {
+            "id": "EX-134",
+            "readme": "beispiele/csharp-hdl-faehigkeitsmatrix/README.md"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "title": {
+        "de": "Kompakte Referenzsuche",
+        "en": "Compact reference search"
+      },
+      "order": "lookup",
+      "rationale": {
+        "de": "Dieser Suchpfad beginnt absichtlich im Referenzteil und springt für Verifikation und EDA zu fachlichen Vertiefungen zurück, bevor er zur EDA-Referenz führt.",
+        "en": "This lookup path intentionally starts in the reference section, returns to verification and EDA chapters for depth, and ends at the EDA reference."
+      },
+      "steps": [
+        {
+          "anchor": "ch:csharp-hdl-capability-matrix",
+          "goal": {
+            "de": "Eine profilspezifische Fähigkeit mit zulässigem Umfang finden.",
+            "en": "Find a profile-specific capability with its permitted scope."
+          },
+          "example": {
+            "id": "EX-135",
+            "readme": "beispiele/csharp-hdl-faehigkeiten-suchfall/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-verification-oracles",
+          "goal": {
+            "de": "Den gewählten Vergleichs- und Beobachtungspunkt im Verifikationskapitel prüfen.",
+            "en": "Check the selected comparison and observation boundary in the verification chapter."
+          },
+          "example": {
+            "id": "EX-131",
+            "readme": "beispiele/rv32i-formal-witness/README.md"
+          }
+        },
+        {
+          "anchor": "ch:rv32i-eda-flow",
+          "goal": {
+            "de": "Objektabdeckung und Min-/Max-Timing nachschlagen.",
+            "en": "Look up object coverage and minimum/maximum timing."
+          },
+          "example": {
+            "id": "EX-133",
+            "readme": "beispiele/rv32i-eda-timing/README.md"
+          }
+        },
+        {
+          "anchor": "ch:eda-reference",
+          "goal": {
+            "de": "Die EDA-Nachweiskette und ihre Aussagegrenzen kompakt nachschlagen.",
+            "en": "Look up the EDA evidence chain and its limits concisely."
+          }
+        }
+      ]
+    }
+  ]
+}

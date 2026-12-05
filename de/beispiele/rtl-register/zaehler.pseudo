@@ -1,0 +1,12 @@
+PSEUDOCODE EX-007 - Modell des Zustandsübergangs, kein C# HDL
+Zustand: count[3], vorzeichenlos interpretiert
+Eingänge: reset, enable (binär und an der steigenden Flanke stabil)
+reset wirkt synchron und ist bei hohem Pegel aktiv
+
+an jeder steigenden Flanke:
+    wenn reset = 1:                    nächstes count := 000
+    sonst wenn count = 110 oder 111:   nächstes count := 000
+    sonst wenn enable = 1:
+        wenn count = 101:              nächstes count := 000
+        sonst:                         nächstes count := count + 1
+    sonst:                             nächstes count := count

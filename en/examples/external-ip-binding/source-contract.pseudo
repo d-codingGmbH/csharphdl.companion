@@ -1,0 +1,13 @@
+# Illustrative contract, not executable VHDL or C# HDL.
+# Compilation unit in library teach_lib; entity xor_generic,
+# architecture rtl; generic WIDTH is selected as 8 in this profile.
+entity xor_generic generic WIDTH
+  input  x: WIDTH binary bits
+  output y: WIDTH binary bits
+architecture rtl
+  y = x XOR all_ones(WIDTH)
+
+wrapper binds teach_lib.xor_generic(rtl), WIDTH = 8
+  target bit i <-> source bit i for x and y, i in 0..7
+  LP-01 transform = y, evaluated on accepted input transfer
+  one-entry buffer; no bypass; synchronous active-high reset

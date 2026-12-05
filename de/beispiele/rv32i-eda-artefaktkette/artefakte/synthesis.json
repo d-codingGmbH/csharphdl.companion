@@ -1,0 +1,28 @@
+{
+  "config": "f1",
+  "core_count": 1,
+  "kind": "fictional-synthesis-description",
+  "parents": {
+    "constraints": "380039157572295545b9b5efc3142eba7ae75def1d768afcb93e84a0ef0f1a0a",
+    "hdl": "6466674555944d96598d5f09335191447f41891b144befbbf586ec2c39dcbcb6"
+  },
+  "resources": {
+    "DSP": {
+      "capacity": 8,
+      "used": 0
+    },
+    "FF": {
+      "capacity": 8192,
+      "used": 380
+    },
+    "LUT": {
+      "capacity": 4096,
+      "used": 640
+    },
+    "RAM": {
+      "capacity": 12,
+      "used": 2
+    }
+  },
+  "schema": "ex132-v1"
+}

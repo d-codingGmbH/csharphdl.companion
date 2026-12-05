@@ -1,0 +1,17 @@
+// EX-113: A reference contract expressed in pseudocode, independent of the C# HDL API and HDL execution.
+// Each source contributes one IEEE-1164 value from U X 0 1 Z W L H -.
+REQUIRE profile == IEEE_1164_REFERENCE
+REQUIRE kind IN {resolved, unresolved} AND each source value is valid
+IF kind == unresolved:
+    REQUIRE source count <= 1  // a source driving Z still counts
+    IF no source: RETURN no_observation  // simulator behavior is outside this contract
+    RETURN sole source
+IF source count == 0: RETURN Z          // function result for an empty vector
+IF source count == 1: RETURN sole source  // includes '-'
+RETURN fold source contributions from initial Z using IEEE_1164_PAIR_TABLE
+
+// Conversion rules specific to this example, independent of the general IEEE conversion functions:
+CONVERT_NINE_TO_FOUR U,X,W,- -> X; 0,L -> 0; 1,H -> 1; Z -> Z
+REPORT symbol_changed = (converted symbol differs from original symbol)
+// Even when symbol_changed is false for X, 0 or 1, the mapping is not injective.
+CONVERT_FOUR_TO_TWO 0 -> 0; 1 -> 1; X,Z -> ERROR, no replacement

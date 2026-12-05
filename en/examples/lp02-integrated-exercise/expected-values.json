@@ -1,0 +1,202 @@
+{
+  "schema": "ex138-expected-v1",
+  "decode": {
+    "addi": {
+      "opcode": 19,
+      "rd": 3,
+      "rs1": 0,
+      "funct3": 0,
+      "immediate": 53
+    },
+    "sb": {
+      "opcode": 35,
+      "rs1": 1,
+      "rs2": 3,
+      "funct3": 0,
+      "immediate": 4
+    },
+    "beq": {
+      "opcode": 99,
+      "rs1": 4,
+      "rs2": 0,
+      "funct3": 0,
+      "immediate": -8
+    },
+    "jal": {
+      "opcode": 111,
+      "rd": 7,
+      "immediate": 8
+    }
+  },
+  "numbers": {
+    "signed_less": true,
+    "unsigned_less": false,
+    "lb": "FFFFFF80",
+    "lbu": "00000080"
+  },
+  "control": {
+    "branch_taken": {
+      "pc": "00000100",
+      "trap": "instruction-address-misaligned",
+      "fault_address": "00000102",
+      "rd": null
+    },
+    "branch_not_taken": {
+      "pc": "00000104",
+      "trap": null,
+      "fault_address": null,
+      "rd": null
+    },
+    "jal": {
+      "pc": "00000108",
+      "trap": null,
+      "fault_address": null,
+      "rd": "00000104"
+    },
+    "fetch_after_jump": {
+      "pc": "00010000",
+      "trap": "instruction-access-fault",
+      "fault_address": "00010000",
+      "rd": "00010000"
+    },
+    "load_misaligned": {
+      "pc": "00000100",
+      "trap": "load-address-misaligned",
+      "fault_address": "10000002",
+      "bus_requests": 0
+    },
+    "fetch_jump_commit": {
+      "pc": "00010000",
+      "trap": null,
+      "fault_address": null,
+      "rd": "00010000"
+    }
+  },
+  "lanes": {
+    "mask": 2,
+    "write_data": "00008000",
+    "after_word": "12348078"
+  },
+  "events": {
+    "read_before": 1,
+    "after": 1
+  },
+  "x0": {
+    "rd_write": null,
+    "output_transfers": 1,
+    "read_value": "CA",
+    "output_valid_after": false
+  },
+  "eda": {
+    "ready_slack_ns": 0.3,
+    "hold_slack_ns": 0.3,
+    "eligible": true
+  },
+  "program": {
+    "pcs": [
+      "00000000",
+      "00000004",
+      "00000008",
+      "0000000C",
+      "00000010",
+      "00000014",
+      "00000018",
+      "0000001C",
+      "00000020",
+      "00000024",
+      "00000028"
+    ],
+    "registers": {
+      "x0": "00000000",
+      "x1": "20000000",
+      "x2": "10000000",
+      "x3": "00000035",
+      "x4": "00000002",
+      "x5": "000000CA",
+      "x6": "000000CA",
+      "x7": "0000002C"
+    },
+    "ram_byte_10000000": "CA",
+    "input_values": [
+      "35"
+    ],
+    "output_values": [
+      "CA"
+    ],
+    "input_transfers": 1,
+    "output_transfers": 1,
+    "ram_writes": 1,
+    "ram_wait_edges": 2,
+    "trap": {
+      "cause": "breakpoint",
+      "pc": "00000030"
+    },
+    "fault": {
+      "cause": "store-access-fault",
+      "pc": "0000000C",
+      "input_transfers": 0,
+      "output_transfers": 0,
+      "ram_byte_10000000": "00"
+    },
+    "ram_store_bus": [
+      {
+        "address": "10000000",
+        "operation": "write",
+        "mask": 1,
+        "data": "000000CA",
+        "phase": "stall",
+        "valid": 1,
+        "ready": 0,
+        "error": false
+      },
+      {
+        "address": "10000000",
+        "operation": "write",
+        "mask": 1,
+        "data": "000000CA",
+        "phase": "stall",
+        "valid": 1,
+        "ready": 0,
+        "error": false
+      },
+      {
+        "address": "10000000",
+        "operation": "write",
+        "mask": 1,
+        "data": "000000CA",
+        "phase": "accept",
+        "valid": 1,
+        "ready": 1,
+        "error": false
+      }
+    ]
+  },
+  "ordering": {
+    "observer": "fictional-observer",
+    "events": [
+      [
+        "W",
+        2
+      ],
+      [
+        "R",
+        2
+      ]
+    ],
+    "fence_completion": 2
+  },
+  "events_cases": {
+    "clear": {
+      "read_before": 1,
+      "after": 0
+    },
+    "lane1": {
+      "read_before": 1,
+      "after": 1
+    },
+    "reset": {
+      "read_before": 1,
+      "after": 0
+    }
+  }
+}

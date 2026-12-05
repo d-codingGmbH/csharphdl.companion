@@ -1,0 +1,9 @@
+# Teaching contract: not executable HDL or C# HDL syntax.
+# b: exactly 8 binary bits; result: exactly 16 binary bits.
+# A: interpret b as signed two's complement; sign-extend to 16.
+# B: interpret b as unsigned; zero-extend to 16.
+# FF yields A = FFFF and B = 00FF.
+# Compare both operands at 8 bits with the same signedness:
+# FF < 01 is true for signed, false for unsigned.
+# Add FF + 01, limit to 8 bits, then zero-extend: 0000.
+# Instead zero-extend first, then add at 16 bits: 0100.

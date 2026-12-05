@@ -1,0 +1,16 @@
+PSEUDOCODE EX-059 -- conceptual host test plan, not executable C# HDL
+profile lcg32-v1: state = seed in [0, 2^32-1]
+repeat count times:
+    state = (1664525 * state + 1013904223) mod 2^32
+    append floor(state / 2^24) to recorded input words
+record profile, seed, words and selected normal/fault variant
+assume an empty one-entry LP-01 buffer after a conceptual reset
+for each recorded word, then one final idle edge:
+    offer valid word or idle; receiver ready = 1; reset = 0
+    observe old output and handshake at the agreed functional edge
+    if output accepted: compare with oldest prior expected word and remove it
+    if input accepted: append 255 - input as a separate expected word
+    update host model; faulty variant deliberately changes inversion bit 0
+at end require empty expected queue and empty host buffer
+report exact edge, transfer flags, expected and observed value on mismatch
+replay using recorded words and variant, not a regenerated random stream

@@ -1,0 +1,15 @@
+[
+  "csharp-hdl/Widths.cs",
+  "rv32i-alu/Hardware.cs",
+  "rv32i-register-file/Hardware.cs",
+  "rv32i-decoder/Hardware.cs",
+  "rv32i-immediate-reference/Hardware.cs",
+  "rv32i-control-flow-reference/Hardware.cs",
+  "rv32i-core/InstructionControl.cs",
+  "rv32i-core/MemoryAccess.cs",
+  "rv32i-core/Execution.cs",
+  "rv32i-core/Controller.cs",
+  "rv32i-core/Core.cs",
+  "rv32i-core/SystemBus.cs",
+  "rv32i-core/Hardware.cs"
+]

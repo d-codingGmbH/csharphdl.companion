@@ -1,0 +1,6 @@
+# Fachliches Lehrmodell, ein vierwertiges Eingangsbit v.
+# Ausgangsvertrag: logisch (v == 0); nur wahr waehlt y=1, sonst y=0.
+# 0 == 0 -> 1; 1 == 0 -> 0; X == 0 -> X; Z == 0 -> X.
+# Bedingung X ist nicht wahr und waehlt deshalb den sonst-Zweig.
+# Migrationsziel: ausschliesslich binaerer Vertrag, sonst adapter_error.
+# Das ist weder ein C#-HDL-API noch eine ausgefuehrte Simulation.

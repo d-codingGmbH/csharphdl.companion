@@ -1,0 +1,20 @@
+LP-02-DECODER — FACHLICHER PSEUDOCODE, KEINE PRODUKT-API
+
+VORAUSSETZUNG: instruction ist ein bekanntes binäres 32-Bit-Wort
+fields := opcode, rd, funct3, rs1, rs2, funct7 extrahieren
+Fall anhand von opcode und den erforderlichen Funktionsfeldern wählen:
+    Basis-ALU mit Registern: gültige Kombination funct3/funct7 verlangen, R-Felder liefern
+    Basis-ALU mit Immediate: I-Immediate extrahieren ODER
+                             bei Schiebebefehlen funct7 prüfen und shamt[4:0] extrahieren
+    bedingter Sprung: unterstützte Bedingung verlangen; B-Byteversatz bilden und vorzeichenerweitern
+    Speichern: unterstützte Breite verlangen; S-Immediate bilden und vorzeichenerweitern
+    JAL: J-Byteversatz bilden und vorzeichenerweitern
+    LUI/AUIPC: oberes Bitmuster := instruction[31:12] gefolgt von 12 Nullbits
+    FENCE mit funct3=000:
+        rs1 und rd ignorieren; reservierte fm-/Mengenkombinationen wie normales fm=0000 behandeln
+        FENCE.TSO darf in LP-02 als stärkeres RW,RW ausgeführt werden
+    nicht unterstützte Erweiterung: Diagnose ausgeben; LP-02 löst eine Illegal-Instruction-Trap aus
+    andere reservierte oder unzulässige Kodierung: LP-02 löst eine Illegal-Instruction-Trap aus
+NOP und gültige x0-HINTs von unzulässigen Kodierungen unterscheiden.
+Nach dem Dekodieren folgen Registerlesen, PC-Steuerung, Trap-Auslösung, Commit und Nebenwirkungen
+gemäß eigenen Verträgen für die Ausführung. Das Listing setzt keine C#-HDL-Syntax voraus.

@@ -1,0 +1,12 @@
+# EX-061: Lehrvertrag, keine C#-HDL- oder SVA-Syntax.
+# Sample i und i+1 sind vor aufeinanderfolgenden aktiven Flanken erfasst.
+for each pair (current, next):
+    if current.reset == 0 and current.valid == 1 and current.ready == 0:
+        count activation
+        if next.reset == 1:
+            count reset cancellation
+        else:
+            count completed check
+            require next.valid == 1 and next.data == current.data
+# Ein letztes Sample ohne Nachfolger ist eine offene Beobachtung.
+# Fortschritt benötigt eine eigene Umgebungsannahme und ist hier nicht bewiesen.

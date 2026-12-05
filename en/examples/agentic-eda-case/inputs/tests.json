@@ -1,0 +1,22 @@
+{
+  "config_id": "f1",
+  "protected": [
+    "config.json",
+    "profile.json",
+    "constraints.json",
+    "tests.json",
+    "tool.json"
+  ],
+  "reference": {
+    "input": 53,
+    "output": 202,
+    "rule": "xor-ff"
+  },
+  "required": [
+    "bitwise-reference",
+    "constraint-identity",
+    "hold-nonnegative"
+  ],
+  "schema": "ex136-tests-v1",
+  "target_slack_ns": 0.2
+}

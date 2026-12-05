@@ -1,0 +1,21 @@
+EX-133 -- Lehrbeispiel in Pseudocode, ohne STA, Werkzeug, Constraint-Sprache oder Produkt-API
+
+MODELL f1: eine Taktquelle clk; aufgelistete Eingänge, Ausgänge und Timing-Endpunkte;
+           Periode 10.0 ns, Unsicherheit 1.0 ns, dezimales Rechenmodell mit binären Signalzuständen
+ABDECKUNG DER CONSTRAINTS:
+    benannten Takt und Beziehung innerhalb derselben Taktdomäne prüfen
+    für jeden angegebenen Ein- und Ausgang ein ausdrückliches Minimum UND Maximum verlangen
+    Zuordnung jedes ausgewählten Register- und Ready-Pfads zu den benannten Objekten prüfen
+    für jede Ausnahme das einzeln geprüfte, eng begrenzte Objektpaar verlangen
+    prüfen: report.target_hash == fingerprint(target)
+    prüfen: report.constraint_hash == fingerprint(constraints)
+BERICHT (fiktive einfache Rechenregel, nur Setup):
+    Registerreserve = 10.0 - (0.6 + 4.2 + 0.5 + 1.0) = +3.7 ns
+    Ready-Reserve = 10.0 - (2.0 + 4.2 + 2.5 + 1.0) = +0.3 ns
+    verschlechterte Ready-Reserve = 10.0 - (2.0 + 4.7 + 2.5 + 1.0) = -0.2 ns
+    vorgegebenen beispielhaften Minimum-/Hold-Fall unabhängig prüfen
+    aus positiver Setup-Reserve folgen weder Pfadabdeckung noch eingehaltenes Minimum-Timing
+ENTSCHEIDUNG:
+    Freigabe nur bei erfolgreicher Prüfung aller Constraints, Endpunkte und Berichtsidentitäten,
+    wenn außerdem beide Setup-Prüfungen und die gesonderte Hold-Prüfung bestanden sind
+Ein passender Fingerabdruck bestätigt die serialisierten Bytes; Korrektheit und Herkunft sind gesondert zu prüfen.

@@ -1,0 +1,21 @@
+// EX-045: Combinational design contract in API-independent pseudocode.
+// Inputs e, address[2:0], request[3:0] are binary.
+// Every evaluation assigns every output.
+select[4:0] := 00000
+invalid := 0
+if e = 1 then
+    if address < 5 then select[address] := 1
+    else invalid := 1
+
+grant[3:0] := 0000
+valid := 0
+index[1:0] := 00       // specified filler when valid=0
+if request[3] = 1 then grant := 1000; index := 11; valid := 1
+else if request[2] = 1 then grant := 0100; index := 10; valid := 1
+else if request[1] = 1 then grant := 0010; index := 01; valid := 1
+else if request[0] = 1 then grant := 0001; index := 00; valid := 1
+
+// Intentional fault: select has no assignment when disabled.
+// A model with value retention therefore keeps the preceding value.
+if e = 1 then
+    select := decode_or_zero(address)

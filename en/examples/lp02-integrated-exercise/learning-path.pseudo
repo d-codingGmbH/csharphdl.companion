@@ -1,0 +1,10 @@
+# EX-138: Guided design exercise in language-independent notation
+1. Decode four specified RV32I instruction words and extract their immediate fields.
+2. Compare FFFFFFFF and 1 as signed and unsigned values. Extend byte 80 for LB and LBU.
+3. Check branch-target alignment only on the taken path.
+4. Distinguish the effect of an accepted jump from a subsequent fetch error.
+5. Determine the byte lane, W1C behavior with a simultaneous hardware set, reset behavior and the effect of an OUTPUT read into x0.
+6. Trace W before R for the example FENCE and the specified observer.
+7. Check the synthetic setup and hold values and evaluate each constraint check independently.
+8. Compare the actual EX-128 observations with the specified expected values.
+9. Construct a counterexample for each category and identify the specific discrepancy.

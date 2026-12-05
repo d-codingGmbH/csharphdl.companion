@@ -1,0 +1,18 @@
+PSEUDOCODE EX-022 - illustrative integration, not executable C# HDL
+foreign component xor8: x[8] -> y[8]  # combinational, y = x XOR FF
+map component.x := in_data
+out_valid := pending
+out_data  := data                      # meaningful only while pending
+in_ready  := NOT pending OR out_ready
+on rising edge:
+    if reset:                          # synchronous, active high
+        pending := 0                   # data retains its previous value
+    else if in_valid AND in_ready:
+        pending := 1
+        data := component.y            # input accepted; also replaces output
+    else if out_valid AND out_ready:
+        pending := 0
+    else:
+        retain pending, data
+# Transfers are counted only when reset = 0. Both may occur on one edge.
+# No same-edge input-to-output bypass; no guarantee on uninitialized data.

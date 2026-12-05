@@ -1,0 +1,150 @@
+{
+  "pcs": [
+    "00000000",
+    "00000004",
+    "00000008",
+    "0000000C",
+    "00000010",
+    "00000014",
+    "00000018",
+    "0000001C",
+    "00000020",
+    "00000024",
+    "00000028"
+  ],
+  "registers": {
+    "x0": "00000000",
+    "x1": "20000000",
+    "x2": "10000000",
+    "x3": "00000035",
+    "x4": "00000002",
+    "x5": "000000CA",
+    "x6": "000000CA",
+    "x7": "0000002C"
+  },
+  "ram_byte_10000000": "CA",
+  "output_values": [
+    "CA"
+  ],
+  "output_transfers": 1,
+  "input_values": [
+    "35"
+  ],
+  "input_transfers": 1,
+  "ram_writes": 1,
+  "ram_wait_edges": 2,
+  "events": 0,
+  "trap": {
+    "cause": "breakpoint",
+    "pc": "00000030"
+  },
+  "fault": {
+    "cause": "store-access-fault",
+    "pc": "0000000C",
+    "input_transfers": 0,
+    "output_transfers": 0,
+    "ram_byte_10000000": "00"
+  },
+  "bus_trace": [
+    {
+      "phase": "idle",
+      "valid": 0,
+      "ready": 0
+    },
+    {
+      "address": "20000004",
+      "operation": "write",
+      "mask": 1,
+      "data": "00000035",
+      "phase": "accept",
+      "valid": 1,
+      "ready": 1,
+      "error": false
+    },
+    {
+      "phase": "idle",
+      "valid": 0,
+      "ready": 0
+    },
+    {
+      "address": "20000000",
+      "operation": "read",
+      "mask": 15,
+      "data": "00000000",
+      "phase": "accept",
+      "valid": 1,
+      "ready": 1,
+      "error": false
+    },
+    {
+      "phase": "idle",
+      "valid": 0,
+      "ready": 0
+    },
+    {
+      "address": "20000008",
+      "operation": "read",
+      "mask": 1,
+      "data": "00000000",
+      "phase": "accept",
+      "valid": 1,
+      "ready": 1,
+      "error": false
+    },
+    {
+      "phase": "idle",
+      "valid": 0,
+      "ready": 0
+    },
+    {
+      "address": "10000000",
+      "operation": "write",
+      "mask": 1,
+      "data": "000000CA",
+      "phase": "stall",
+      "valid": 1,
+      "ready": 0,
+      "error": false
+    },
+    {
+      "address": "10000000",
+      "operation": "write",
+      "mask": 1,
+      "data": "000000CA",
+      "phase": "stall",
+      "valid": 1,
+      "ready": 0,
+      "error": false
+    },
+    {
+      "address": "10000000",
+      "operation": "write",
+      "mask": 1,
+      "data": "000000CA",
+      "phase": "accept",
+      "valid": 1,
+      "ready": 1,
+      "error": false
+    },
+    {
+      "phase": "idle",
+      "valid": 0,
+      "ready": 0
+    },
+    {
+      "address": "10000000",
+      "operation": "read",
+      "mask": 1,
+      "data": "00000000",
+      "phase": "accept",
+      "valid": 1,
+      "ready": 1,
+      "error": false
+    },
+    {
+      "phase": "idle",
+      "valid": 0,
+      "ready": 0
+    }
+  ]
+}

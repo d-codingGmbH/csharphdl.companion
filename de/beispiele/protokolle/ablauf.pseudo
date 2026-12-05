@@ -1,0 +1,21 @@
+PSEUDOCODE EX-029 - Modell des Schnittstellenvertrags, kein ausführbares C# HDL
+Vor der aktiven Flanke:
+    out_valid = pending
+    out_data = stored_data  // Nutzwert nur bei out_valid gleich 1
+    in_ready = NOT pending OR out_ready
+An der aktiven Flanke:
+    wenn reset:
+        pending.next = 0       // ausstehenden Auftrag verwerfen; kein Transfer an dieser Flanke
+        stored_data.next = stored_data
+    sonst:
+        input_transfer = in_valid AND in_ready
+        output_transfer = out_valid AND out_ready
+        wenn input_transfer:
+            pending.next = 1
+            stored_data.next = in_data XOR 0xFF  // genau acht Bits
+        sonst wenn output_transfer:
+            pending.next = 0
+        sonst:
+            pending und stored_data halten
+// Bei gleichzeitigen Transfers das alte Wort ausgeben und das neue Ergebnis speichern.
+// Nimmt der leere Puffer ein Wort an, gibt er es an dieser Flanke noch nicht aus.

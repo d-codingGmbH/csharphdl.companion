@@ -1,0 +1,13 @@
+PSEUDOCODE EX-016 - Prüfung der Identität von Eingabedateien
+Lade das vorgesehene Manifest und die unabhängig festgelegte Sollkonfiguration.
+Prüfe die Beispielkennung, die Profilrevision und die Konfiguration.
+Für jede benötigte Eingabe:
+    Vergleiche Pfad und Rolle im Manifest mit den erwarteten Angaben.
+    Berechne SHA-256 über die tatsächlich gelesenen Dateibytes.
+    Vergleiche den berechneten Hashwert mit dem Hashwert im Manifest.
+Falls eine Prüfung fehlschlägt:
+    Melde die fehlgeschlagene Prüfung und brich mit einem Fehler ab.
+Andernfalls:
+    Melde, dass die Eingaben mit den Vorgaben übereinstimmen.
+# EDA-Läufe, Timingprüfung, Implementierung und Boardtest sind eigene Schritte.
+# Ein übereinstimmender Hashwert allein belegt weder die fachliche Korrektheit noch die Echtheit der Eingabe.

@@ -1,0 +1,13 @@
+{
+  "profile": "EX-090-fictional",
+  "contract": "LP-01-binary",
+  "roles": ["interface", "verification", "integration"],
+  "risk_categories": ["license", "libraries", "ports", "timing", "visibility", "verification"],
+  "checks": ["port-map", "reset", "stall", "simultaneous-transfer", "functional-oracle", "timing"],
+  "routes": [
+    {"name": "foreign-wrapper", "evidence": "not-run", "decision": "undecided"},
+    {"name": "semantic-target", "evidence": "not-run", "decision": "undecided"},
+    {"name": "netlist", "evidence": "not-run", "decision": "undecided"}
+  ],
+  "rollback_triggers": ["license-denied", "model-unavailable", "reset-mismatch", "stall-mismatch", "timing-failure"]
+}

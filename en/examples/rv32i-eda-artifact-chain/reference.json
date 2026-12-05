@@ -1,0 +1,18 @@
+{
+  "config": "f1",
+  "schema": "ex132-reference-v1",
+  "sha256": {
+    "asic": "9147606e7d6e9361f75bf8fc4e8640b73fa618fa1893692a2114e7c5216502e9",
+    "bitstream": "fd8ebe43dbababfbd389e21c68cf466570c13d03f38892013cc2e443e973d3c6",
+    "board": "bcd3479114d9a89635d3aed45864fcd68dd714bed3c7bd7cb2a4eb79798782d5",
+    "constraints": "380039157572295545b9b5efc3142eba7ae75def1d768afcb93e84a0ef0f1a0a",
+    "eei": "cccf525b1aa9ba3811a888353d88b72a66fc6fae23c732000b5e9dc596a31fdb",
+    "exporter": "8b5d74f3e3840700477bad0872e19c236297e4c3cdcaf8039062e2b20cec42a8",
+    "hdl": "6466674555944d96598d5f09335191447f41891b144befbbf586ec2c39dcbcb6",
+    "params": "605d4776f3c3bc96558def8aebfc881e16099b9a7443a4426da048b625bd45c6",
+    "source": "241e6d1fe77cbf1146240378c409f45735c6cc65764c606724729d32827638bd",
+    "synthesis": "68ae4c8a1cbfc0ee720fa1a8ad497d56cdc36c21e97c58374ad2eebe8b8e560d",
+    "timing": "4ee311ac60cb3f200abb0c34d9d40afef61a9561cad602bdf4c448d52efe02f9",
+    "vectors": "447e69d01426f77ddcdbc50e80ee5c530dc6296909de8066037f9dd1111f2efd"
+  }
+}

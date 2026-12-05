@@ -1,0 +1,26 @@
+// EX-019: Testplan für ein Board. Die Schritte beschreiben einen Versuch am realen Aufbau.
+// Ein realer Test erfordert einen synchronen Stimulusgeber und Monitor sowie ein passendes Taktprofil.
+// Zähle Eingangs- und Ausgangstransfers nur an steigenden Flanken mit reset == 0.
+
+Prüffall reset_and_empty:
+    Halte reset = 1 über eine steigende Flanke hinweg.
+    Erwarte out_valid = 0 nach der Flanke.
+    Erwarte, dass an dieser Flanke kein Transfer gezählt wird.
+    Gib Reset unter Einhaltung der Zeitvorgaben des Zielsystems frei.
+
+Prüffall transfer_and_stall:
+    Stelle den Zustand aus reset_and_empty her.
+    Biete in_valid = 1 und in_data = 0x12 bis zum Eingangstransfer an.
+    Nimm in_valid vor der nächsten steigenden Flanke zurück.
+    Halte out_ready = 0 über mehrere nachfolgende Flanken hinweg.
+    Erwarte während der gesamten Blockierung out_valid = 1 und out_data = 0xED.
+    Setze out_ready = 1 und zähle einen Ausgangstransfer mit 0xED.
+    Erwarte, dass dieselbe Transaktion kein zweites Mal am Ausgang erscheint.
+
+Prüffall reset_abort:
+    Stelle einen ausstehenden Ausgangstransfer her und stimme den Reset mit beiden Partnern ab.
+    Setze an einer Flanke reset = 1, während out_valid = 1 und out_ready = 1 gelten.
+    Erwarte an dieser Resetflanke weder einen Eingangs- noch einen Ausgangstransfer.
+    Erwarte out_valid = 0 nach der Flanke. Der ausstehende Ausgangstransfer wurde abgebrochen.
+
+// Für Pin-Timing, Metastabilität und physikalische E/A-Pegel sind eigene Nachweise erforderlich.

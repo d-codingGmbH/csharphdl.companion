@@ -1,0 +1,27 @@
+// EX-050: fachliches Modell; keine C#-HDL-Syntax
+// 3 x 8 bit RAM, one synchronous read port and one synchronous write port.
+// Addresses are two bits; only 0, 1, 2 are valid. One common rising edge.
+parameter collision_mode: READ_FIRST or WRITE_FIRST
+state M[0..2], out_data[8], out_valid[1]
+input reset, read_enable, write_enable
+input read_addr[2], write_addr[2], write_data[8]
+
+on rising edge, using pre-edge state and inputs:
+    if reset:
+        next out_valid := 0
+        retain out_data and all M words
+    else:
+        write_ok := write_enable AND write_addr < 3
+        read_ok  := read_enable  AND read_addr < 3
+        next out_valid := read_ok
+        if read_ok:
+            same_address := read_addr = write_addr
+            if collision_mode is WRITE_FIRST AND write_ok AND same_address:
+                next out_data := write_data
+            else:
+                next out_data := old M[read_addr]
+        else:
+            retain out_data
+        if write_ok:
+            next M[write_addr] := write_data
+// Invalid enabled accesses are individually ignored. No ready/backpressure.

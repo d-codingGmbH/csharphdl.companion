@@ -1,0 +1,7 @@
+{
+  "name": "EX086_FUNCTIONAL_FICTIONAL",
+  "cells": {
+    "AND_NOT_T": {"pins": {"A": "input", "B": "input", "Y": "output"}, "function": "A_AND_NOT_B"},
+    "MACRO_BB": {"pins": {"A": "input", "B": "input", "Y": "output"}, "function": "blackbox"}
+  }
+}

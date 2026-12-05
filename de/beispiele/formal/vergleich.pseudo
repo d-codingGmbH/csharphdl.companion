@@ -1,0 +1,12 @@
+PSEUDOCODE EX-014 - Endliche Modellprüfung ohne ausführbare HDL- oder Solver-Syntax
+Für jeden binären Zustand (pending, data):
+    Für jede binäre Eingabekombination (reset, in_valid, in_data, out_ready):
+        Vergleiche Schnittstellenbeobachtungen und Folgezustand von Referenz und Kandidat.
+Untersuche vom ausdrücklich als leer angenommenen Anfangszustand aus höchstens N Flanken:
+    Erkunde jede endliche Eingabefolge bis zur Länge N.
+    Vergleiche an jeder Flanke die entsprechenden Beobachtungen und Folgezustände.
+    Halte bei Abweichungen die kürzeste Eingabefolge fest, die einen Unterschied zeigt.
+
+# Der 1-Bit-Puffer invertiert jede angenommene Eingabe.
+# Ein fehlerhafter Kandidat überschreibt data während einer Blockierung ohne Eingangstransfer.
+# Bleibt innerhalb von N Flanken ein Gegenbeispiel aus, gilt das Ergebnis nur für diese Schranke.

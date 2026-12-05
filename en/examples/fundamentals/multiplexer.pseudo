@@ -1,0 +1,8 @@
+PSEUDOCODE EX-002 - conceptual model, not C# HDL
+inputs: select, a, b  (binary values)
+output: y
+
+if select is 0:
+    y := a
+otherwise:
+    y := b

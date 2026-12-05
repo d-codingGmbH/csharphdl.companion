@@ -1,0 +1,200 @@
+{
+  "cases": [
+    {
+      "name": "I minimum",
+      "format": "I",
+      "word": "80000013",
+      "bits": "FFFFF800",
+      "value": -2048
+    },
+    {
+      "name": "I maximum",
+      "format": "I",
+      "word": "7FF00013",
+      "bits": "000007FF",
+      "value": 2047
+    },
+    {
+      "name": "I mixed positive",
+      "format": "I",
+      "word": "5A500013",
+      "bits": "000005A5",
+      "value": 1445
+    },
+    {
+      "name": "I mixed negative",
+      "format": "I",
+      "word": "A5B00013",
+      "bits": "FFFFFA5B",
+      "value": -1445
+    },
+    {
+      "name": "S minimum",
+      "format": "S",
+      "word": "80000023",
+      "bits": "FFFFF800",
+      "value": -2048
+    },
+    {
+      "name": "S maximum",
+      "format": "S",
+      "word": "7E000FA3",
+      "bits": "000007FF",
+      "value": 2047
+    },
+    {
+      "name": "S mixed positive",
+      "format": "S",
+      "word": "5A0002A3",
+      "bits": "000005A5",
+      "value": 1445
+    },
+    {
+      "name": "S negative five",
+      "format": "S",
+      "word": "FE000DA3",
+      "bits": "FFFFFFFB",
+      "value": -5
+    },
+    {
+      "name": "B minimum",
+      "format": "B",
+      "word": "80000063",
+      "bits": "FFFFF000",
+      "value": -4096
+    },
+    {
+      "name": "B maximum",
+      "format": "B",
+      "word": "7E000FE3",
+      "bits": "00000FFE",
+      "value": 4094
+    },
+    {
+      "name": "B plus ten",
+      "format": "B",
+      "word": "00000563",
+      "bits": "0000000A",
+      "value": 10
+    },
+    {
+      "name": "B scattered positive",
+      "format": "B",
+      "word": "5A000563",
+      "bits": "000005AA",
+      "value": 1450
+    },
+    {
+      "name": "B scattered negative",
+      "format": "B",
+      "word": "BA0005E3",
+      "bits": "FFFFFBAA",
+      "value": -1110
+    },
+    {
+      "name": "J minimum",
+      "format": "J",
+      "word": "8000006F",
+      "bits": "FFF00000",
+      "value": -1048576
+    },
+    {
+      "name": "J maximum",
+      "format": "J",
+      "word": "7FFFF06F",
+      "bits": "000FFFFE",
+      "value": 1048574
+    },
+    {
+      "name": "J plus ten",
+      "format": "J",
+      "word": "00A0006F",
+      "bits": "0000000A",
+      "value": 10
+    },
+    {
+      "name": "J bit eleven",
+      "format": "J",
+      "word": "0010006F",
+      "bits": "00000800",
+      "value": 2048
+    },
+    {
+      "name": "J scattered positive",
+      "format": "J",
+      "word": "5AA5A06F",
+      "bits": "0005A5AA",
+      "value": 370090
+    },
+    {
+      "name": "J scattered negative",
+      "format": "J",
+      "word": "A57A506F",
+      "bits": "FFFA5A56",
+      "value": -370090
+    },
+    {
+      "name": "U upper bit set",
+      "format": "U",
+      "word": "FABCD037",
+      "bits": "FABCD000",
+      "value": 4206678016
+    },
+    {
+      "name": "U positive",
+      "format": "U",
+      "word": "12345037",
+      "bits": "12345000",
+      "value": 305418240
+    },
+    {
+      "name": "R has no immediate",
+      "format": "R",
+      "word": "00B50533",
+      "bits": null,
+      "value": null
+    }
+  ],
+  "mutations": [
+    {
+      "fault": "branch_bit11_from_8",
+      "case": "B plus ten",
+      "wrong": "0000080A"
+    },
+    {
+      "fault": "branch_missing_low_zero",
+      "case": "B plus ten",
+      "wrong": "00000005"
+    },
+    {
+      "fault": "jump_bit11_from_19",
+      "case": "J bit eleven",
+      "wrong": "00000000"
+    },
+    {
+      "fault": "jump_missing_low_zero",
+      "case": "J plus ten",
+      "wrong": "00000005"
+    },
+    {
+      "fault": "no_sign_extension",
+      "case": "I minimum",
+      "wrong": "00000800"
+    },
+    {
+      "fault": "no_sign_extension",
+      "case": "S negative five",
+      "wrong": "00000FFB"
+    },
+    {
+      "fault": "no_sign_extension",
+      "case": "B minimum",
+      "wrong": "00001000"
+    },
+    {
+      "fault": "no_sign_extension",
+      "case": "J minimum",
+      "wrong": "00100000"
+    }
+  ]
+}

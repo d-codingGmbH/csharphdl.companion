@@ -1,0 +1,22 @@
+PSEUDOCODE EX-003 - conceptual model, not C# HDL
+
+MODEL GateLane(W)
+  REQUIRE W >= 1
+  INPUT  D: W bits, E: 1 bit
+  OUTPUT Q: W bits
+  Q := D when E = 1, otherwise W zero bits
+END MODEL
+
+MODEL GateBank(N, W)
+  REQUIRE N >= 1 and W >= 1
+  INPUT  D: N*W bits, E: 1 bit
+  OUTPUT Q: N*W bits
+  FOR each i in 0 .. N-1 AT ELABORATION:
+    INSTANCE lane[i] OF GateLane(W)
+    CONNECT D[i*W .. (i+1)*W-1] TO lane[i].D
+    CONNECT E TO lane[i].E
+    CONNECT lane[i].Q TO Q[i*W .. (i+1)*W-1]
+  END FOR
+END MODEL
+
+TOP: one GateBank with N = 3 and W = 4

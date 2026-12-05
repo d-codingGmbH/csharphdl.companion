@@ -1,0 +1,8 @@
+# EX-036: Mathematischer Pseudocode zum Zustandsübergang
+# q in {0,1,2,3,4,5}; a,b,reset,enable in {0,1}
+# R=1 hat Vorrang. Alle Folgezustände ergeben sich aus demselben alten Zustand.
+
+IF reset = 1:     (q_next,a_next,b_next) := (0,0,0)
+ELSE IF enable=1: (q_next,a_next,b_next) := ((q+1) mod 6,b,a)
+ELSE:             (q_next,a_next,b_next) := (q,a,b)
+AT active_edge:   (q,a,b) := (q_next,a_next,b_next)

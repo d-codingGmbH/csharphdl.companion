@@ -1,0 +1,21 @@
+EX-041: Four-state resolution and AND, a language-neutral teaching contract
+
+Values := {0, 1, X, Z}. Resolution is a symmetric function:
+    resolve(Z, a) := a
+    resolve(a, Z) := a
+    resolve(X, a) := X for a != Z
+    resolve(a, X) := X for a != Z
+    resolve(0, 1) := X; resolve(1, 0) := X
+    resolve(0, 0) := 0; resolve(1, 1) := 1
+
+Resolve a finite set of drivers pairwise, starting from Z.
+An empty driver set also yields Z under this contract. The model
+omits drive strengths, physical signal levels, pull-ups and
+electrical properties.
+
+AND converts each Z input to X, then applies these rules:
+    0 AND anything := 0
+    1 AND 1 := 1
+    any other case := X
+Resolving multiple drivers and computing logical AND are distinct operations.
+These rules define the assumptions of this teaching model.

@@ -1,0 +1,13 @@
+PSEUDOCODE EX-023 - Modell des Zustandsübergangs, kein ausführbares C# HDL
+Zustand: q[8], y[8]  # kein Anfangswert vorausgesetzt
+an der steigenden Flanke:
+    wenn reset = 1:  # synchron und aktiv bei hohem Pegel
+        next_q := 00
+        next_y := 00
+    sonst:
+        old_q := q
+        next_q := x XOR FF
+        next_y := old_q
+    q und y gemeinsam mit next_q und next_y aktualisieren
+# Die Ausgänge beobachten, sobald die Werte nach der Flanke stabil sind.
+# Der Vertrag legt weder Deltazyklen des Simulators noch eine Abtast-API fest.

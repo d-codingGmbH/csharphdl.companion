@@ -1,0 +1,24 @@
+PSEUDOCODE EX-047: zweistufige Pipeline mit gemeinsamem Halt, kein C# HDL
+Vorzeichenlose Eingänge a[8], b[8], c[8]; Steuereingänge in_valid, out_ready, reset
+Zustand: v0[1], product0[16], addend0[8], v1[1], result1[17]
+Ausgang out_valid := v1
+Ausgang out_data := result1             # Nutzwert nur bei v1 = 1
+advance := (v1 = 0) OR (out_ready = 1)
+Ausgang in_ready := advance
+accept_in  := (reset = 0) AND in_valid AND in_ready
+accept_out := (reset = 0) AND out_valid AND out_ready
+
+an der steigenden Flanke, ausschließlich mit Vorflankenwerten:
+    wenn reset = 1:
+        next v0 := 0; next v1 := 0
+        # Datenregister dürfen ihre alten, jetzt ungültigen Werte behalten
+    sonst wenn advance = 1:
+        next v0 := in_valid
+        wenn in_valid = 1:
+            next product0 := unsigned16(a * b)
+            next addend0 := c
+        next v1 := v0
+        wenn v0 = 1:
+            next result1 := zero_extend17(product0) + zero_extend17(addend0)
+    sonst:
+        gesamten Zustand halten                  # Rückstau hält beide Stufen an

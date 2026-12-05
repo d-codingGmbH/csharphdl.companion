@@ -1,0 +1,13 @@
+EX-105 — Language-independent contracts for the following examples
+
+Value: four-bit pattern 1111 represents unsigned 15 or signed -1.
+When widening to 8 bits: sign_extend(1111) = FF; zero_extend(1111) = 0F.
+Two drivers: Z is neutral; opposing 0 and 1 resolve to X; X with an active driver gives X.
+Logical equality: binary operands give 0 or 1, otherwise X.
+Symbol equality: compare symbols exactly, including X and Z.
+
+Time: initial state q=0, a=1, b=0; a=NOT q, b=NOT a.
+S: q=0; R: q becomes 1; K1: a=0,b=0; K2: a=0,b=1;
+K3 confirms stability, B observes b=1.
+Each K round reads the preceding round and applies all updates simultaneously.
+Physical timing and simulator-specific scheduling phases are outside this model.

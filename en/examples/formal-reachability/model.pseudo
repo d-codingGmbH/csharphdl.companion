@@ -1,0 +1,14 @@
+# EX-065: binary teaching contract in language-neutral formal notation
+# State (p,b): p=1 means full, p=0 means empty; b is the data bit.
+# Choose inputs (reset, valid, x, ready) at each step.
+if reset:
+    next = (0, 0)
+else if p == 1 and ready == 0:
+    next = (p, b)
+else if valid == 1:
+    next = (1, 1 - x)
+else:
+    next = (0, 0)
+# Invariant I(p,b): p == 1 OR b == 0.
+# Search from initial state (0,0) under all binary inputs,
+# using unbounded breadth-first search until no new state is found.

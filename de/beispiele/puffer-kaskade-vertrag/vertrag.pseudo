@@ -1,0 +1,7 @@
+# Lehrsystem aus zwei getrennten LP-01-Eintragspuffern A und B.
+# A.in -> A -> B -> B.out; je angenommener Transfer invertiert ein Byte.
+# R_B = NOT pending_B OR out_ready; R_A = NOT pending_A OR R_B.
+# Vorflankenwerte bestimmen die drei Transfers; kein kombinatorischer Datenbypass.
+# Synchroner Reset unterdrueckt Transfers, leert beide Gueltigkeiten,
+# haelt die beiden Datenregister und bricht offene Woerter koordiniert ab.
+# EX-031 ist dagegen ein eigener Zwei-Eintrag-Kern; dies ist kein Ersatz.

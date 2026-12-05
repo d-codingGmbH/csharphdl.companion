@@ -1,0 +1,14 @@
+# EX-079: conceptual workflow. No C# HDL, HDL or tool invocation.
+# The host creates the file contents in a temporary directory.
+write fictional source A and fictional netlist A
+report A contains sha256(exact bytes of netlist A)
+job A contains sha256(exact bytes of source, netlist and report), one digest per file
+check the byte identity of each artifact against job A
+check whether the report references sha256(current netlist bytes)
+write netlist B; keep report A:
+  the old job detects the changed netlist bytes;
+  assuming the netlist identity has been updated, the binding check
+  independently detects and rejects the stale report
+write a new report B bound to B:
+  the old expected report digest detects the new report bytes
+# A hypothetically updated inventory does not by itself establish trusted approval.

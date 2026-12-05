@@ -1,0 +1,31 @@
+PSEUDOCODE LP-01 E1 - RTL-Modell ohne ausführbare C#-HDL-Syntax
+Eingänge: clock, reset, in_valid, in_data[8], out_ready
+Ausgänge: in_ready, out_valid, out_data[8]
+Zustand: pending[1], data[8]
+Alle Signale sind binär und an der steigenden Taktflanke stabil.
+reset wirkt synchron und ist bei High-Pegel aktiv.
+
+Für den aktuellen stabilen Zustand und die anliegenden Eingänge:
+    out_valid := pending
+    out_data  := data                # nur bei pending = 1 gültig
+    in_ready  := (pending = 0) OR (out_ready = 1)
+
+An jeder steigenden Flanke, ausgehend von den Werten vor dieser Flanke:
+    if reset = 1:
+        next pending := 0
+        next data := data
+    else:
+        accept_in  := in_valid AND in_ready
+        accept_out := out_valid AND out_ready
+        if accept_in:
+            next pending := 1
+            next data := bitweise Invertierung von in_data über genau 8 Bit
+        else if accept_out:
+            next pending := 0
+            next data := data
+        else:
+            next pending := pending
+            next data := data
+
+# accept_in und accept_out können gleichzeitig wahr sein. Das alte Ausgangswort wird übertragen,
+# und die invertierte neue Eingabe bildet den nächsten Pufferinhalt.

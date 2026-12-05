@@ -1,0 +1,175 @@
+{
+  "symbols": "UX01ZWLH-",
+  "pair_rows": [
+    "UUUUUUUUU",
+    "UXXXXXXXX",
+    "UX0X0000X",
+    "UXX11111X",
+    "UX01ZWLHX",
+    "UX01WWWWX",
+    "UX01LWLWX",
+    "UX01HWWHX",
+    "UXXXXXXXX"
+  ],
+  "examples": [
+    {
+      "id": "pullup-only",
+      "drivers": [
+        "H",
+        "Z",
+        "Z"
+      ],
+      "expected": "H"
+    },
+    {
+      "id": "strong-zero",
+      "drivers": [
+        "H",
+        "0",
+        "Z"
+      ],
+      "expected": "0"
+    },
+    {
+      "id": "strong-conflict",
+      "drivers": [
+        "H",
+        "0",
+        "1"
+      ],
+      "expected": "X"
+    },
+    {
+      "id": "weak-conflict",
+      "drivers": [
+        "H",
+        "Z",
+        "L"
+      ],
+      "expected": "W"
+    },
+    {
+      "id": "single-dash",
+      "drivers": [
+        "-"
+      ],
+      "expected": "-"
+    },
+    {
+      "id": "z-and-dash",
+      "drivers": [
+        "Z",
+        "-"
+      ],
+      "expected": "X"
+    },
+    {
+      "id": "empty-function-vector",
+      "drivers": [],
+      "expected": "Z"
+    }
+  ],
+  "nine_to_four": {
+    "U": {
+      "value": "X",
+      "symbol_changed": true
+    },
+    "X": {
+      "value": "X",
+      "symbol_changed": false
+    },
+    "0": {
+      "value": "0",
+      "symbol_changed": false
+    },
+    "1": {
+      "value": "1",
+      "symbol_changed": false
+    },
+    "Z": {
+      "value": "Z",
+      "symbol_changed": false
+    },
+    "W": {
+      "value": "X",
+      "symbol_changed": true
+    },
+    "L": {
+      "value": "0",
+      "symbol_changed": true
+    },
+    "H": {
+      "value": "1",
+      "symbol_changed": true
+    },
+    "-": {
+      "value": "X",
+      "symbol_changed": true
+    }
+  },
+  "four_to_two": {
+    "0": "0",
+    "1": "1",
+    "X": null,
+    "Z": null
+  },
+  "unresolved_cases": [
+    {
+      "id": "one-source",
+      "drivers": [
+        "-"
+      ],
+      "expected": "-"
+    },
+    {
+      "id": "no-source",
+      "drivers": [],
+      "expected": null
+    },
+    {
+      "id": "two-inactive",
+      "drivers": [
+        "Z",
+        "Z"
+      ],
+      "error": "StructureError"
+    },
+    {
+      "id": "pullup-and-inactive",
+      "drivers": [
+        "H",
+        "Z"
+      ],
+      "error": "StructureError"
+    },
+    {
+      "id": "two-agree",
+      "drivers": [
+        "0",
+        "0"
+      ],
+      "error": "StructureError"
+    },
+    {
+      "id": "three-sources",
+      "drivers": [
+        "H",
+        "Z",
+        "Z"
+      ],
+      "error": "StructureError"
+    }
+  ],
+  "mutation_outputs": {
+    "empty-zero": "0",
+    "fold-single": "X",
+    "strong-conflict": "1",
+    "weak-conflict": "0",
+    "count-only-active": "H",
+    "lose-z": [
+      "X",
+      true
+    ],
+    "replace-unknown": "0"
+  }
+}

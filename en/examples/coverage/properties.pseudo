@@ -1,0 +1,15 @@
+PSEUDOCODE EX-012 - specification, not executable C# HDL
+assume binary inputs and one agreed rising clock edge
+on each edge i, observe LP-01 before the edge and after its update:
+    if reset_before[i] == 1:
+        check pending_after[i] == 0
+    if reset_before[i] == 0 and pending_before[i] == 1
+       and out_ready_before[i] == 0:
+        check pending_after[i] == 1
+        check data_after[i] == data_before[i]
+    increment exactly one bin from reset, empty_idle, fill,
+        stall, replace, drain, classified using pre-edge values
+
+# Each check's trigger count is recorded: zero triggers is not a passed case.
+# Compare output data separately against independently derived expectations.
+# These are teaching rules, not C# HDL assertion syntax or scheduler phases.

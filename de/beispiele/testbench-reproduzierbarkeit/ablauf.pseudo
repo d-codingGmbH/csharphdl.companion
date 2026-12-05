@@ -1,0 +1,16 @@
+PSEUDOCODE EX-059 — Prüfplan für ein Hostmodell
+Profil lcg32-v1: state = seed aus [0, 2^32-1]
+count Mal wiederholen:
+    state = (1664525 * state + 1013904223) mod 2^32
+    floor(state / 2^24) an die Liste der Eingabewörter anhängen
+Profil, seed, Wörter und gewählte Variante (Normal- oder Fehlerfall) aufzeichnen
+Nach einem modellierten Reset einen leeren LP-01-Puffer mit einem Eintrag voraussetzen
+Für jedes aufgezeichnete Wort und danach für eine abschließende Leerlaufflanke:
+    gültiges Wort anbieten oder Eingang inaktiv lassen; Empfänger ready = 1; reset = 0
+    alten Ausgang und Handshake an der vereinbarten Flanke beobachten
+    Bei Ausgabeübernahme: mit ältestem Sollwort vergleichen und dieses entfernen
+    Bei Eingabeübernahme: 255 - input als eigenes Sollwort anhängen
+    Hostmodell aktualisieren; die Fehlervariante verändert gezielt Bit 0 der Invertierung
+Am Ende prüfen, dass Sollwarteschlange und Hostpuffer leer sind
+Bei Abweichung die genaue Flanke, Transfermerkmale, Sollwert und Istwert melden
+Zum Wiederholen die aufgezeichneten Wörter und die Variante verwenden; Zufallsfolge nicht neu erzeugen

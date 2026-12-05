@@ -1,0 +1,29 @@
+EX-039: hierarchische Kanalbank (sprachneutraler Pseudocode)
+
+Parameter N, K, W sind positive ganze Zahlen.
+Ein Top besitzt N Banken; jede Bank besitzt K Kanäle.
+Jeder Kanal besitzt D und Q mit je W Bits sowie E mit einem Bit.
+Für stabile binäre Werte gilt: bei E = 1 ist Q = D, sonst Q = 0.
+Jede Bank besitzt D und Q mit je K * W Bits sowie ein E-Bit.
+Top besitzt D und Q mit je N * K * W Bits sowie ein E-Bit.
+Banken und Kanäle erhalten eindeutige Indizes beginnend bei 0.
+
+für b von 0 bis N - 1:
+    instanziiere Bank bank[b] mit K Kanälen der Breite W
+    verbinde top.E mit bank[b].E
+    verbinde top.D[b * K * W .. (b + 1) * K * W - 1] mit bank[b].D
+    verbinde bank[b].Q mit top.Q[b * K * W .. (b + 1) * K * W - 1]
+    für k von 0 bis K - 1:
+        verbinde bank[b].E mit bank[b].lane[k].E
+        verbinde bank[b].D[k * W .. (k + 1) * W - 1]
+                mit bank[b].lane[k].D
+        verbinde bank[b].lane[k].Q
+                mit bank[b].Q[k * W .. (k + 1) * W - 1]
+
+Prüfe, dass alle Instanznamen eindeutig sind, die verbundenen Breiten
+übereinstimmen, alle Zielbits im Bereich liegen und keine Zielbits doppelt
+belegt oder ausgelassen sind. E wird an mehrere Eingänge verteilt.
+Eine verletzte Bedingung erzeugt eine modellhafte Diagnose.
+
+Beispielkonfigurationen: (N,K,W) = (2,3,4) und (3,2,8).
+Das Listing ist ein Lehrvertrag, keine C#-HDL-API oder Implementierung.

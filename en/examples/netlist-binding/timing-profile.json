@@ -1,0 +1,11 @@
+{
+  "profile": "EX086-fictional-delay-view",
+  "cell": "AND_NOT_T",
+  "corner": "fictional-nominal",
+  "units": "ns",
+  "arcs": [
+    {"from": "A", "to": "Y", "minimum": 0.4, "maximum": 1.2},
+    {"from": "B", "to": "Y", "minimum": 0.5, "maximum": 1.4}
+  ],
+  "warning": "Illustrative placeholders, not a timing calculation or a real cell library"
+}

@@ -1,0 +1,20 @@
+{
+  "bitstream": "TBD",
+  "clock": "TBD",
+  "config": "f1",
+  "electrical_compatibility": "TBD",
+  "executed": false,
+  "kind": "fictional-board-plan",
+  "observations": "TBD",
+  "parents": {
+    "bitstream": "fd8ebe43dbababfbd389e21c68cf466570c13d03f38892013cc2e443e973d3c6",
+    "constraints": "380039157572295545b9b5efc3142eba7ae75def1d768afcb93e84a0ef0f1a0a",
+    "vectors": "447e69d01426f77ddcdbc50e80ee5c530dc6296909de8066037f9dd1111f2efd"
+  },
+  "pins": "TBD",
+  "reset": "TBD",
+  "schema": "ex132-v1",
+  "stimuli": "TBD",
+  "target": "TBD",
+  "voltage": "TBD"
+}

@@ -1,0 +1,58 @@
+{
+  "profile": "EX-026 XOR8 binary",
+  "oracle": "255-x",
+  "rows": [
+    {
+      "id": "foreign-vhdl",
+      "width": 8,
+      "domain": "binary",
+      "clock": "none",
+      "reset": "none",
+      "host": "planned",
+      "real_hdl": "not-run",
+      "csharp_hdl": "not-run",
+      "real_netlist": "not-run",
+      "cosim": "not-run",
+      "timing": "not-run"
+    },
+    {
+      "id": "foreign-verilog",
+      "width": 8,
+      "domain": "binary",
+      "clock": "none",
+      "reset": "none",
+      "host": "planned",
+      "real_hdl": "not-run",
+      "csharp_hdl": "not-run",
+      "real_netlist": "not-run",
+      "cosim": "not-run",
+      "timing": "not-run"
+    },
+    {
+      "id": "semantic-host",
+      "width": 8,
+      "domain": "binary",
+      "clock": "none",
+      "reset": "none",
+      "host": "planned",
+      "real_hdl": "not-run",
+      "csharp_hdl": "not-run",
+      "real_netlist": "not-run",
+      "cosim": "not-run",
+      "timing": "not-run"
+    },
+    {
+      "id": "fictional-netlist",
+      "width": 8,
+      "domain": "binary",
+      "clock": "none",
+      "reset": "none",
+      "host": "planned",
+      "real_hdl": "not-run",
+      "csharp_hdl": "not-run",
+      "real_netlist": "not-run",
+      "cosim": "not-run",
+      "timing": "not-run"
+    }
+  ]
+}

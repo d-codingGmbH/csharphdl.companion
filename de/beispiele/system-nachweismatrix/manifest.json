@@ -1,0 +1,12 @@
+{
+  "description": "Fiktives Lehrmanifest; alle Nachweise geplant, keine EDA- oder Hardwarelaeufe",
+  "current": {"system": "demo-system-v1", "profile": "demo-profile-v1"},
+  "checks": [
+    {"requirement": "SYS-FUN", "scenario": "FIFO-Reihenfolge und gleichzeitiger Austausch", "role": "Funktionsverifikation", "category": "function", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-RST", "scenario": "Reset bricht wartende Werte ab", "role": "Funktionsverifikation", "category": "reset", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-CDC", "scenario": "Domänenkarte und Brücke bewerten", "role": "CDC-Fachprüfung", "category": "cdc", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-ANA", "scenario": "Optionales Analogfrontend und Abtastvertrag", "role": "Mixed-Signal-Fachprüfung", "category": "analog", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-FPGA", "scenario": "Zielprofil und Implementierung prüfen", "role": "Implementierung", "category": "fpga", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-TIM", "scenario": "Takt- und Ready-Pfad analysieren", "role": "Timing-Fachprüfung", "category": "timing", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null}
+  ]
+}

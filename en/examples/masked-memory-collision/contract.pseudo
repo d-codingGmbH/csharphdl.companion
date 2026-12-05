@@ -1,0 +1,15 @@
+PROFILE: 4 words x 8 bits, one synchronous read and one write port
+mask[0] selects bits 3:0; mask[1] selects bits 7:4
+at rising edge:
+  if reset:
+    read_output := 0; ignore reads and writes; memory holds
+  else:
+    if write_enable and mask != 0:
+      merged := merge(old_memory[write_address], write_data, mask)
+    if read_enable:
+      if same address and write_enable and mask != 0:
+        read_output := old / merged / previous_output according to mode
+      else:
+        read_output := old_memory[read_address]
+    if write_enable and mask != 0: memory[write_address] := merged
+observe new read_output after the edge; same-edge registers see old output

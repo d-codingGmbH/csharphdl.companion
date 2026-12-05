@@ -1,0 +1,11 @@
+// EX-018: Rechenmodell für Setup und Hold ohne STA-Werkzeug oder HDL-Simulation.
+// Alle Zeiten in ns. Der Taktankunftszeitpunkt am Startregister ist der Zeitnullpunkt.
+// skew = Taktankunft am Zielregister - Taktankunft am Startregister.
+setup_arrival  = clock_to_q_max + data_max
+setup_required = period + skew - setup_uncertainty - setup_time
+setup_slack    = setup_required - setup_arrival
+
+hold_arrival   = clock_to_q_min + data_min
+hold_required  = skew + hold_uncertainty + hold_time
+hold_slack     = hold_arrival - hold_required
+// Negativer Slack verletzt die jeweilige vereinfachte Zeitbedingung.

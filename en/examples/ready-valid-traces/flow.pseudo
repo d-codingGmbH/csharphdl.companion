@@ -1,0 +1,15 @@
+# API-independent handshake contract. Signals are sampled before the active edge.
+in_ready = not pending or out_ready
+out_valid = pending
+transfer_in  = not reset and in_valid and in_ready
+transfer_out = not reset and out_valid and out_ready
+
+on rising_edge:
+    if reset:
+        pending.next = false    # hold data and suppress transfers
+    else if transfer_in:
+        data.next = in_data XOR FF
+        pending.next = true    # also applies on simultaneous transfer_out
+    else if transfer_out:
+        pending.next = false
+    # data holds its value unless an input is accepted

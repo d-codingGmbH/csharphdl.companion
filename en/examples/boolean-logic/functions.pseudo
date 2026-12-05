@@ -1,0 +1,4 @@
+# EX-034: language-neutral logic, not C# HDL syntax
+# a, b, c and both outputs are binary values
+F := c OR (a AND b)
+G := (NOT c) OR ((NOT a) AND b)

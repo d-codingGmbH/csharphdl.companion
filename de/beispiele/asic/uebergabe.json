@@ -1,0 +1,30 @@
+{
+  "example": "EX-020",
+  "kind": "fictional-asic-handoff-plan",
+  "profile": "lp01-asic-plan-1",
+  "configuration": {
+    "project": "LP-01",
+    "data_width_bits": 8,
+    "clock_mhz": 100,
+    "pdk": null,
+    "library_set": null,
+    "external_input_min_max": null,
+    "external_output_min_max": null
+  },
+  "interface_contract": {
+    "project": "LP-01",
+    "data_width_bits": 8,
+    "clock_edge": "rising",
+    "reset": "synchronous-active-high",
+    "ready_path": "out_ready-to-in_ready",
+    "reset_transfer_policy": "abort-and-count-none"
+  },
+  "deliverables": [
+    {"role": "rtl-export", "status": "planned", "artifact": null},
+    {"role": "interface-contract", "status": "planned", "artifact": null},
+    {"role": "timing-constraints", "status": "planned", "artifact": null},
+    {"role": "technology-profile", "status": "planned", "artifact": null},
+    {"role": "verification-plan", "status": "planned", "artifact": null},
+    {"role": "report-index", "status": "planned", "artifact": null}
+  ]
+}

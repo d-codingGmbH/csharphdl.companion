@@ -1,0 +1,24 @@
+EX-137 -- unabhängige, begrenzte Wiederholung auf dem Host ohne C#-HDL- oder EDA-API
+
+Starte EX-136 als separaten Python-Prozess und lies das aufgezeichnete JSON-Objekt ein.
+Prüfe die Reihenfolge der fünf Arbeitsschritte, die drei erwarteten Ergebnisse der Fähigkeitsabfragen,
+die beiden Quelltext- und Spurenausschnitte mit je höchstens vier JSON-Einträgen, die fünf Aufrufkennungen und
+die Obergrenzen von einem Vorschlag, vier Abfragen und fünf Schritten. Vergleiche die aufgezeichneten UTF-8-Bytes
+mit den über die Prozessgrenze gelesenen Dateibytes und ihren SHA-256-Hash mit dem Sollwert der jeweiligen Eingabe.
+Die Sollwerte bilden die lokale Prüfgrundlage. Die Herkunft der Eingaben ist damit noch offen.
+
+Kopiere alle sechs Eingaben in ein neues temporäres Verzeichnis. Wiederhole die fiktive Abfrage auf dem Host,
+die Prüfung der Ausschnitte sowie die Plan- und Revisionsprüfung. Vergleiche die Ergebnisse.
+Führe unabhängig die einzige zulässige Änderung durch.
+Ändere in design.json ausschließlich ready_path_ns von 4.7 auf 4.2. Alle geschützten Dateien müssen
+bytegenau erhalten bleiben. Prüfe, dass keine Datei hinzukam und dass Bytes und Hashwert des Kandidaten den
+Sollwerten entsprechen. Berechne den fiktiven ready-Slack im Profil f1 erneut (-0.2 -> +0.3 ns).
+Wiederhole die XOR-Prüfung. Prüfe für den ausgewählten fiktiven Registerpfad den Setup-Slack +3.7
+und den Hold-Slack +0.3 getrennt. Vergleiche die Reihenfolge der ausgeführten Hostschritte und Aufrufe.
+
+Weise Zeitüberschreitungen, veraltete oder verfälschte Eingaben, fehlende oder gelöschte Tests, gelockerte Constraints,
+unzulässige Änderungen, erfundene Ergebnisse, negativen Hold-Slack, erfundene Boardläufe sowie fehlende oder
+erfundene Ausschnitte und Aufrufe zurück. Führe für jeden dieser Fehler einen Test aus.
+Wiederhole die in EX-136 festgelegten Negativfälle jeweils in einem separaten Python-Prozess.
+Die Wiederholung prüft aufgezeichnete Bytes und Aufrufe sowie die begrenzten Berechnungen. Künftige Entscheidungen
+eines probabilistischen Modells und reale EDA- oder Hardwareläufe lassen sich damit nicht reproduzieren.

@@ -1,0 +1,26 @@
+{
+  "baseline_sha256": {
+    "config.json": "9ddcaec784e75a1710c1d73e3331fac645ee3bfea067e19d311b4e23f1012003",
+    "constraints.json": "99c618131642764042cf676a66e91c8ec7ef551a30fc395f41bc01f3e3a1f790",
+    "design.json": "55782bc54bf856725a2c8deed8a59c460399a291ec53253589c137149e894eed",
+    "profile.json": "14b908d7174c2d9a16321a9cbdb9d5d87e235bcf4bd11dea73e7863da1efcb45",
+    "tests.json": "294fc5e8bf7cd62f9831774db30e71157c740851fadb005bbbc55eec3b8f0408",
+    "tool.json": "4cbcb9cc428cb28493652cce23751eef63ed47b5e497d127ae518c1c7efcf68a"
+  },
+  "candidate_sha256": "2e3924a318e95e4e19b826cebcfa2c107a20d569f772809f7a91ca8abd3a32db",
+  "replay_calls": [
+    "write_baseline_temp",
+    "validate_baseline",
+    "apply_patch",
+    "verify_protected",
+    "compare_candidate_bytes"
+  ],
+  "schema": "ex136-pinned-reference-v1",
+  "steps": [
+    "query",
+    "inspect",
+    "plan",
+    "apply",
+    "check"
+  ]
+}

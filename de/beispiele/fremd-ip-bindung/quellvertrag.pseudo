@@ -1,0 +1,13 @@
+# Schnittstellenvertrag als Pseudocode ohne ausführbare VHDL- oder C#-HDL-Syntax.
+# Die übersetzte Entwurfseinheit liegt in der Bibliothek teach_lib. Ihre Entity heißt xor_generic,
+# die Architektur rtl. In diesem Profil ist der generische Parameter WIDTH auf 8 gesetzt.
+entity xor_generic generic WIDTH
+  input  x: WIDTH binäre Bits
+  output y: WIDTH binäre Bits
+architecture rtl
+  y = x XOR all_ones(WIDTH)
+
+Der Wrapper bindet teach_lib.xor_generic(rtl) mit WIDTH = 8 ein.
+  Zielbit i <-> Quellbit i für x und y, i aus 0..7
+  LP-01-Transformation = y, ausgewertet bei angenommenem Eingangstransfer
+  Puffer mit einem Eintrag, ohne Durchgriff, mit synchronem High-aktivem Reset

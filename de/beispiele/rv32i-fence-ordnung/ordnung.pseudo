@@ -1,0 +1,15 @@
+# Fachlicher Pseudocode für ein isoliertes Lehrprofil, keine C#-HDL-API.
+# Requests vor FENCE sind bereits ausgegeben; VISIBLE ist profilspezifisch.
+# Klassen R/W = Speicher lesen/schreiben, I/O = Geräteeingabe/-ausgabe.
+# Reservekodierungen von fm und Mengen wie fm=0 behandeln; rs1/rd ignorieren.
+IF fm == 8 AND pred == RW AND succ == RW:
+    effective_pred = RW
+    effective_succ = RW  # konservativ stärker als FENCE.TSO
+ELSE:
+    effective_pred = pred
+    effective_succ = succ
+IF effective_succ IS NOT EMPTY:
+    WAIT UNTIL all issued predecessor actions selected by effective_pred are VISIBLE
+COMPLETE FENCE
+# In diesem lokalen Modell werden danach folgende Aktionen ausgegeben.
+# Die jeweils betrachtete Gegenstelle beobachtet VISIBLE vor neuen Aktionen.

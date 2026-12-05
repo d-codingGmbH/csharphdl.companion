@@ -1,0 +1,17 @@
+# EX-099: Sampling contract in pseudocode independent of C# HDL and analog solver APIs.
+# Analytic input x(t) = (t / 32 ns) V; edges t_k = 2*k ns.
+# Units: h in V, code dimensionless, code width 4.
+# The source experiences no backpressure: consumer_ready is always 1.
+at each rising edge:
+  before := (valid, code)
+  if reset:
+    no sample, no transfer
+    h := 0 V; valid := 0; code := 0
+  else:
+    if before.valid: transfer(before.code)
+    sample := x(t_k)
+    h := sample
+    code := clamp(floor(16*sample/V + 1/2), 0, 15)
+    valid := 1
+# h holds its value until the next sampling edge on which reset is inactive,
+# unless reset explicitly sets h to 0. Observe the output after the edge.

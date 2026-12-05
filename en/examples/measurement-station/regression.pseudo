@@ -1,0 +1,13 @@
+PSEUDOCODE EX-015 - host regression plan, not executable C# HDL
+for each documented normal or intentionally faulty host check:
+    execute it with the declared Python interpreter and arguments
+    compare its actual exit status with the expected status
+    compare its result text with the expected diagnostic signature
+    report a pass only when both comparisons agree
+if any command times out, fails to start, or gives an unexpected result:
+    exit with failure
+otherwise:
+    report the number of successful regression checks and exit successfully
+
+# An expected failing mutation is evidence that a specific defect is detected;
+# it is not a passing implementation or a C# HDL tool execution.

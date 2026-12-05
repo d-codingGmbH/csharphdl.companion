@@ -1,0 +1,17 @@
+LP-02 REGISTERBANK — PSEUDOCODE, KEINE PRODUKT-API
+
+32 Registeradressen, je 32 binäre Datenbits.
+Leseadresse 0 liefert immer 0. Schreibadresse 0 verändert keinen Zustand.
+Die gesetzten Eingänge wirken erst an der aktiven Taktflanke:
+  wenn reset: x1..x31 := 0                     // synchrone LP-02-Wahl
+  sonst wenn write_enable und write_address != 0:
+      x[write_address] := write_data
+  sonst: alle Register halten ihren Wert.
+
+Vor der aktiven Flanke liest jeder Port den bisherigen Zustand;
+nach der Flanke liest er den dadurch festgelegten neuen Zustand.
+Dieses Lehrprofil vereinbart keine zusätzliche Schreibdatenweiterleitung.
+Ein gesetzter Reset ohne Flanke verändert den Registerzustand noch nicht.
+
+Im LP-02-Gesamtprojekt setzt dieselbe Resetflanke auch PC := 0.
+Dieses isolierte Hostmodell enthält keinen PC und prüft diesen Teil nicht.

@@ -1,0 +1,53 @@
+{
+  "example": "EX-016",
+  "purpose": "didactic-plan-only",
+  "profile": {
+    "id": "conceptual-eda-1",
+    "revision": 1,
+    "tool": null,
+    "tool_version": null,
+    "device": null
+  },
+  "configuration": {
+    "id": "lp01-e0-8bit",
+    "project": "LP-01",
+    "contract": "E0",
+    "data_width_bits": 8,
+    "clock_edge": "rising",
+    "reset": "synchronous-active-high"
+  },
+  "inputs": [
+    {
+      "role": "pseudocode",
+      "path": "beispiele/lehrprojekt/basis.pseudo",
+      "sha256": "61bad0df593d238c7fd13a2c37d17397d4dfa3d2abdff4fdc2ff0391ef8de8da"
+    },
+    {
+      "role": "verification-plan",
+      "path": "beispiele/lehrprojekt/verifikation.md",
+      "sha256": "2b109089191ab9921e14520685335f15b43c890ea4ad766b0cddaec3a3d562af"
+    }
+  ],
+  "stages": [
+    {
+      "name": "elaboration-export",
+      "status": "planned",
+      "artifact": null
+    },
+    {
+      "name": "synthesis",
+      "status": "planned",
+      "artifact": null
+    },
+    {
+      "name": "implementation-timing",
+      "status": "planned",
+      "artifact": null
+    },
+    {
+      "name": "board-test",
+      "status": "planned",
+      "artifact": null
+    }
+  ]
+}

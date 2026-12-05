@@ -1,0 +1,17 @@
+PSEUDOCODE EX-008 - conceptual state machine, not C# HDL
+state[2]: IDLE=00, BUSY=01, DONE=10, INVALID=11
+inputs: reset, req, finish, ack (binary, stable at rising edge)
+reset is synchronous and active high
+
+outputs for stable state:
+    ready := 1 if state = IDLE, otherwise 0
+    valid := 1 if state = DONE, otherwise 0
+
+at each rising edge:
+    if reset = 1: next state := IDLE
+    else:
+        case state:
+            IDLE: next state := BUSY if req = 1 else IDLE
+            BUSY: next state := DONE if finish = 1 else BUSY
+            DONE: next state := IDLE if ack = 1 else DONE
+            INVALID: next state := IDLE

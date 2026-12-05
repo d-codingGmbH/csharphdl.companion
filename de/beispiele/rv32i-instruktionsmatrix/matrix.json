@@ -1,0 +1,511 @@
+{
+  "schema": "EX-114-v1",
+  "isa": "RV32I 2.1",
+  "source": "https://docs.riscv.org/reference/isa/v20250508/unpriv/rv32.html",
+  "source_release": "20250508",
+  "family_matrix": [
+    {
+      "mnemonic": "LUI",
+      "family": "upper",
+      "format": "U",
+      "test_category": "upper-pc",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "AUIPC",
+      "family": "upper",
+      "format": "U",
+      "test_category": "upper-pc",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "JAL",
+      "family": "jump-immediate",
+      "format": "J",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "JALR",
+      "family": "jump-register",
+      "format": "I",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "BEQ",
+      "family": "branch",
+      "format": "B",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "BNE",
+      "family": "branch",
+      "format": "B",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "BLT",
+      "family": "branch",
+      "format": "B",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "BGE",
+      "family": "branch",
+      "format": "B",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "BLTU",
+      "family": "branch",
+      "format": "B",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "BGEU",
+      "family": "branch",
+      "format": "B",
+      "test_category": "control-alignment",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "LB",
+      "family": "load",
+      "format": "I",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "LH",
+      "family": "load",
+      "format": "I",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "LW",
+      "family": "load",
+      "format": "I",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "LBU",
+      "family": "load",
+      "format": "I",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "LHU",
+      "family": "load",
+      "format": "I",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SB",
+      "family": "store",
+      "format": "S",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SH",
+      "family": "store",
+      "format": "S",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SW",
+      "family": "store",
+      "format": "S",
+      "test_category": "memory-access",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "ADDI",
+      "family": "alu-immediate",
+      "format": "I",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SLTI",
+      "family": "alu-immediate",
+      "format": "I",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SLTIU",
+      "family": "alu-immediate",
+      "format": "I",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "XORI",
+      "family": "alu-immediate",
+      "format": "I",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "ORI",
+      "family": "alu-immediate",
+      "format": "I",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "ANDI",
+      "family": "alu-immediate",
+      "format": "I",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SLLI",
+      "family": "shift-immediate",
+      "format": "I",
+      "test_category": "shift-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SRLI",
+      "family": "shift-immediate",
+      "format": "I",
+      "test_category": "shift-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SRAI",
+      "family": "shift-immediate",
+      "format": "I",
+      "test_category": "shift-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "ADD",
+      "family": "alu-register",
+      "format": "R",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SUB",
+      "family": "alu-register",
+      "format": "R",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SLT",
+      "family": "alu-register",
+      "format": "R",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SLTU",
+      "family": "alu-register",
+      "format": "R",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "XOR",
+      "family": "alu-register",
+      "format": "R",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "OR",
+      "family": "alu-register",
+      "format": "R",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "AND",
+      "family": "alu-register",
+      "format": "R",
+      "test_category": "alu-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SLL",
+      "family": "shift-register",
+      "format": "R",
+      "test_category": "shift-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SRL",
+      "family": "shift-register",
+      "format": "R",
+      "test_category": "shift-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "SRA",
+      "family": "shift-register",
+      "format": "R",
+      "test_category": "shift-boundary",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "FENCE",
+      "family": "fence",
+      "format": "I",
+      "test_category": "ordering",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "ECALL",
+      "family": "system",
+      "format": "I",
+      "test_category": "requested-trap",
+      "status": "planned"
+    },
+    {
+      "mnemonic": "EBREAK",
+      "family": "system",
+      "format": "I",
+      "test_category": "requested-trap",
+      "status": "planned"
+    }
+  ],
+  "boundary_vectors": {
+    "arithmetic-wrap": {
+      "instruction": "ADD x3,x1,x2",
+      "inputs": {
+        "x1": "FFFFFFFF",
+        "x2": "00000001"
+      },
+      "expected": {
+        "x3": "00000000",
+        "pc_delta": 4
+      }
+    },
+    "signed-compare": {
+      "instruction": "SLT x3,x1,x2",
+      "inputs": {
+        "x1": "FFFFFFFF",
+        "x2": "00000001"
+      },
+      "expected": {
+        "x3": "00000001",
+        "pc_delta": 4
+      }
+    },
+    "unsigned-compare": {
+      "instruction": "SLTU x3,x1,x2",
+      "inputs": {
+        "x1": "FFFFFFFF",
+        "x2": "00000001"
+      },
+      "expected": {
+        "x3": "00000000",
+        "pc_delta": 4
+      }
+    },
+    "sltiu-sign-extension": {
+      "instruction": "SLTIU x3,x1,-1",
+      "inputs": {
+        "x1": "00000001"
+      },
+      "expected": {
+        "x3": "00000001",
+        "pc_delta": 4
+      }
+    },
+    "register-shift-32": {
+      "instruction": "SLL x3,x1,x2",
+      "inputs": {
+        "x1": "00000001",
+        "x2": "00000020"
+      },
+      "expected": {
+        "x3": "00000001",
+        "pc_delta": 4
+      }
+    },
+    "register-shift-33": {
+      "instruction": "SLL x3,x1,x2",
+      "inputs": {
+        "x1": "00000001",
+        "x2": "00000021"
+      },
+      "expected": {
+        "x3": "00000002",
+        "pc_delta": 4
+      }
+    },
+    "shift-imm-31": {
+      "instruction": "SRAI x3,x1,31",
+      "inputs": {
+        "x1": "80000000"
+      },
+      "expected": {
+        "x3": "FFFFFFFF",
+        "pc_delta": 4
+      }
+    },
+    "branch-not-taken-misaligned-target": {
+      "instruction": "BEQ x1,x2,+2",
+      "inputs": {
+        "pc": "00000000",
+        "x1": "00000001",
+        "x2": "00000002"
+      },
+      "expected": {
+        "pc": "00000004",
+        "trap": "none"
+      }
+    },
+    "branch-taken-misaligned-target": {
+      "instruction": "BEQ x1,x2,+2",
+      "inputs": {
+        "pc": "00000000",
+        "x1": "00000001",
+        "x2": "00000001"
+      },
+      "expected": {
+        "trap": "instruction-address-misaligned",
+        "trap_pc": "00000000"
+      }
+    },
+    "jalr-clear-low-bit": {
+      "instruction": "JALR x3,1(x1)",
+      "inputs": {
+        "pc": "00000000",
+        "x1": "00000004"
+      },
+      "expected": {
+        "pc": "00000004",
+        "x3": "00000004",
+        "trap": "none"
+      }
+    },
+    "jalr-still-misaligned": {
+      "instruction": "JALR x3,1(x1)",
+      "inputs": {
+        "pc": "00000000",
+        "x1": "00000006",
+        "x3": "12345678"
+      },
+      "expected": {
+        "trap": "instruction-address-misaligned",
+        "trap_pc": "00000000",
+        "x3": "12345678"
+      }
+    },
+    "load-x0-access-fault": {
+      "instruction": "LW x0,0(x1)",
+      "inputs": {
+        "pc": "00000000",
+        "x1": "10010000"
+      },
+      "expected": {
+        "trap": "load-access-fault",
+        "trap_pc": "00000000",
+        "x0": "00000000"
+      }
+    },
+    "unaligned-load": {
+      "instruction": "LW x3,0(x1)",
+      "inputs": {
+        "pc": "00000000",
+        "x1": "10000002",
+        "x3": "12345678"
+      },
+      "expected": {
+        "trap": "load-address-misaligned",
+        "trap_pc": "00000000",
+        "x3": "12345678"
+      }
+    },
+    "nop": {
+      "instruction": "ADDI x0,x0,0",
+      "inputs": {
+        "pc": "00000000"
+      },
+      "expected": {
+        "pc": "00000004",
+        "x0": "00000000"
+      }
+    },
+    "requested-ecall": {
+      "instruction": "ECALL",
+      "inputs": {
+        "pc": "00000000"
+      },
+      "expected": {
+        "trap": "environment-call",
+        "trap_pc": "00000000"
+      }
+    },
+    "fence-tso": {
+      "instruction": "FENCE.TSO",
+      "inputs": {
+        "fm": "1000",
+        "pred": "RW",
+        "succ": "RW",
+        "rs1": 0,
+        "rd": 0
+      },
+      "expected": {
+        "ordering": "at-least-RW-before-RW",
+        "trap": "none"
+      }
+    },
+    "fence-reserved-mode": {
+      "instruction": "FENCE",
+      "inputs": {
+        "fm": "0010",
+        "pred": "RW",
+        "succ": "RW",
+        "rs1": 1,
+        "rd": 1
+      },
+      "expected": {
+        "ordering": "at-least-RW-before-RW",
+        "trap": "none",
+        "ignored": [
+          "rs1",
+          "rd"
+        ]
+      }
+    },
+    "illegal-insn": {
+      "instruction": "00000000",
+      "inputs": {
+        "pc": "00000000"
+      },
+      "expected": {
+        "trap": "illegal-instruction",
+        "trap_pc": "00000000"
+      }
+    }
+  },
+  "status": "planned",
+  "test_categories": {
+    "upper-pc": "M22 decode and datapath",
+    "control-alignment": "M22 control; M24 independent verification",
+    "memory-access": "M23 memory and EEI; M24 independent verification",
+    "alu-boundary": "M22 datapath; M24 independent verification",
+    "shift-boundary": "M22 decoder and datapath; M24 independent verification",
+    "ordering": "M23 EEI and memory ordering; M24 independent verification",
+    "requested-trap": "M23 system and trap handling; M24 independent verification"
+  }
+}

@@ -1,0 +1,21 @@
+// EX-028: illustrative pseudocode; not executable C# HDL.
+// RAM: one clock, one read port and one write port; four 8-bit words.
+// Check each enabled address is in 0..3 and write data is in 0..255.
+// An invalid enabled transaction is rejected without any state change.
+on rising edge:
+    old_output = output
+    if read_enable:
+        if write_enable and read_address == write_address:
+            output.next = choose_by_collision_mode(
+                old_memory[read_address], write_data, old_output)
+        else:
+            output.next = old_memory[read_address]
+    else:
+        output.next = old_output
+    if write_enable:
+        memory.next[write_address] = write_data
+// Collision modes select old data (read-first), new data (write-first),
+// or hold old output (no-change). No byte enables or dual-clock behavior.
+
+// ROM: on an enabled rising edge, update output from a fixed table.
+// An invalid enabled address is rejected; disabled reads hold the output.

@@ -1,0 +1,23 @@
+// EX-110: Language-independent resolution and conversion contract.
+// Values: U, X, 0, 1, Z, W, L, H, -. Here '-' denotes a value
+// and matches only itself in a symbol-for-symbol comparison.
+
+RESOLVE(contributions):
+  REQUIRE all contributions belong to the nine-value domain
+  IF count == 0: RETURN Z
+  IF count == 1: RETURN contributions[0]     // even '-' remains '-'
+  RETURN IEEE_1164_RESOLUTION_FOR_ALL(contributions)
+  // For two or more contributions, examples include U + 0 -> U,
+  // 0 + 1 -> X, H + L -> W, 0 + H -> 0 and Z + '-' -> X.
+
+// Compare a binary logic operator with driver resolution:
+// IEEE-1164 AND(U, 0) -> 0, whereas RESOLVE([U, 0]) -> U.
+
+// Lossy conversions chosen for this example:
+TO_FOUR(U | X | W | -) -> X
+TO_FOUR(0 | L) -> 0
+TO_FOUR(1 | H) -> 1
+TO_FOUR(Z) -> Z
+TO_BINARY(0) -> 0; TO_BINARY(1) -> 1
+TO_BINARY(X | Z) -> REJECT
+// Conversion loses distinctions between symbols and leaves X/Z without a binary replacement.

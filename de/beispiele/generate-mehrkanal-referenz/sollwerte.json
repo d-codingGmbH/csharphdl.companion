@@ -1,0 +1,50 @@
+{
+  "topologies": {
+    "0:COPY": {"groups": [], "lanes": [], "zero_slots": [0, 1, 2, 3]},
+    "0:INVERT": {"groups": [], "lanes": [], "zero_slots": [0, 1, 2, 3]},
+    "1:COPY": {
+      "groups": ["g[0]"],
+      "lanes": [
+        {"path": "g[0]/lane[0]", "branch": "COPY", "slot": 0, "bits": [0, 7]},
+        {"path": "g[0]/lane[1]", "branch": "COPY", "slot": 1, "bits": [8, 15]}
+      ],
+      "zero_slots": [2, 3]
+    },
+    "1:INVERT": {
+      "groups": ["g[0]"],
+      "lanes": [
+        {"path": "g[0]/lane[0]", "branch": "INVERT", "slot": 0, "bits": [0, 7]},
+        {"path": "g[0]/lane[1]", "branch": "INVERT", "slot": 1, "bits": [8, 15]}
+      ],
+      "zero_slots": [2, 3]
+    },
+    "2:COPY": {
+      "groups": ["g[0]", "g[1]"],
+      "lanes": [
+        {"path": "g[0]/lane[0]", "branch": "COPY", "slot": 0, "bits": [0, 7]},
+        {"path": "g[0]/lane[1]", "branch": "COPY", "slot": 1, "bits": [8, 15]},
+        {"path": "g[1]/lane[0]", "branch": "COPY", "slot": 2, "bits": [16, 23]},
+        {"path": "g[1]/lane[1]", "branch": "COPY", "slot": 3, "bits": [24, 31]}
+      ],
+      "zero_slots": []
+    },
+    "2:INVERT": {
+      "groups": ["g[0]", "g[1]"],
+      "lanes": [
+        {"path": "g[0]/lane[0]", "branch": "INVERT", "slot": 0, "bits": [0, 7]},
+        {"path": "g[0]/lane[1]", "branch": "INVERT", "slot": 1, "bits": [8, 15]},
+        {"path": "g[1]/lane[0]", "branch": "INVERT", "slot": 2, "bits": [16, 23]},
+        {"path": "g[1]/lane[1]", "branch": "INVERT", "slot": 3, "bits": [24, 31]}
+      ],
+      "zero_slots": []
+    }
+  },
+  "traces": {
+    "0:COPY": ["00000000", "00000000", "00000000"],
+    "0:INVERT": ["00000000", "00000000", "00000000"],
+    "1:COPY": ["00000000", "00000301", "00000302"],
+    "1:INVERT": ["00000000", "0000FCFE", "0000FCFD"],
+    "2:COPY": ["00000000", "BBAA0301", "BBAA0302"],
+    "2:INVERT": ["00000000", "4455FCFE", "4455FCFD"]
+  }
+}

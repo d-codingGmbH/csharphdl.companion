@@ -1,0 +1,17 @@
+PSEUDOCODE EX-031 - conceptual system, not executable C# HDL
+// One clock, two-entry result FIFO; all decisions use pre-edge values.
+out_valid = (count > 0)
+out_data = oldest_result if out_valid else unspecified
+in_ready = (count < 2) OR out_ready
+on rising edge:
+    if reset:
+        abort_all_queued_results()
+        count.next = 0
+    else:
+        take_out = out_valid AND out_ready
+        take_in = in_valid AND in_ready
+        if take_out: remove_oldest_result()
+        if take_in: append(in_data XOR 0xFF) // exactly 8 bits
+// Full + simultaneous take_out/take_in replaces a slot while preserving order.
+// Empty input is not sent through directly at the same edge.
+// Any separate-clock or analog source is outside this synchronous contract.

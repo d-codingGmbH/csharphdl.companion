@@ -1,0 +1,266 @@
+<Solution>
+  <Folder Name="/aktuelle-listings/">
+    <Project Path="beispiele/aktuelle-listings/Runner/Runner.csproj" />
+  </Folder>
+  <Folder Name="/csharp-hdl/">
+    <Project Path="beispiele/csharp-hdl/Harness/Harness.csproj" />
+  </Folder>
+  <Folder Name="/csharp-host/">
+    <Project Path="beispiele/csharp-host/HostKonfiguration.csproj" />
+  </Folder>
+  <Folder Name="/ide-arbeitsplatz/">
+    <Project Path="beispiele/ide-arbeitsplatz/Counter.csproj" />
+  </Folder>
+  <Folder Name="/praxis-listings/">
+    <Project Path="beispiele/praxis-listings/Runner/Runner.csproj" />
+  </Folder>
+  <Folder Name="/registertausch/">
+    <Project Path="beispiele/registertausch/Registertausch.csproj" />
+  </Folder>
+  <Folder Name="/rv32i-kern/">
+    <Project Path="beispiele/rv32i-kern/Runner/Runner.csproj" />
+  </Folder>
+  <Folder Name="/rv32i-eda/">
+    <Project Path="beispiele/rv32i-eda/Native/Native.csproj" />
+    <Project Path="beispiele/rv32i-eda/Runner/Runner.csproj" />
+  </Folder>
+  <Folder Name="/Sources/asic-scan-aequivalenz/">
+    <File Path="beispiele/asic-scan-aequivalenz/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/async-fifo-prinzip/">
+    <File Path="beispiele/async-fifo-prinzip/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/boolesche-logik/">
+    <File Path="beispiele/boolesche-logik/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/cdc-handshake-vertieft/">
+    <File Path="beispiele/cdc-handshake-vertieft/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/cdc-rdc/">
+    <File Path="beispiele/cdc-rdc/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/csharp-host/">
+    <File Path="beispiele/csharp-host/HostConfiguration.cs" />
+  </Folder>
+  <Folder Name="/Sources/festkomma/">
+    <File Path="beispiele/festkomma/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/festkomma-api/">
+    <File Path="beispiele/festkomma-api/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/formal-erreichbarkeit/">
+    <File Path="beispiele/formal-erreichbarkeit/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/formal-induktion/">
+    <File Path="beispiele/formal-induktion/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/fremd-ip/">
+    <File Path="beispiele/fremd-ip/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/generate-kanalbank/">
+    <File Path="beispiele/generate-kanalbank/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/generate-mehrkanal-referenz/">
+    <File Path="beispiele/generate-mehrkanal-referenz/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/gesamtsystem-datenfluss-vertieft/">
+    <File Path="beispiele/gesamtsystem-datenfluss-vertieft/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/grundlagen/">
+    <File Path="beispiele/grundlagen/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/hierarchie/">
+    <File Path="beispiele/hierarchie/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/lehrprojekt/">
+    <File Path="beispiele/lehrprojekt/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/lichtsteuerung/">
+    <File Path="beispiele/lichtsteuerung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/mehrtreiber-referenz/">
+    <File Path="beispiele/mehrtreiber-referenz/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/mmio-w1c-referenz/">
+    <File Path="beispiele/mmio-w1c-referenz/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/neunwert-aufloesung/">
+    <File Path="beispiele/neunwert-aufloesung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/praxis-listings/">
+    <File Path="beispiele/praxis-listings/Target.cs" />
+  </Folder>
+  <Folder Name="/Sources/prozesse/">
+    <File Path="beispiele/prozesse/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/puffer-kaskade-vertrag/">
+    <File Path="beispiele/puffer-kaskade-vertrag/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/referenz-kanalabbildung/">
+    <File Path="beispiele/referenz-kanalabbildung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/register-uebergaenge/">
+    <File Path="beispiele/register-uebergaenge/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/registertausch/">
+    <File Path="beispiele/registertausch/RegisterSwap.cs" />
+  </Folder>
+  <Folder Name="/Sources/resetfreigabe-domains/">
+    <File Path="beispiele/resetfreigabe-domains/BoardHardware.cs" />
+    <File Path="beispiele/resetfreigabe-domains/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-fsm/">
+    <File Path="beispiele/rtl-fsm/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-fsm-ablauf/">
+    <File Path="beispiele/rtl-fsm-ablauf/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-kodierungen/">
+    <File Path="beispiele/rtl-kodierungen/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-kombinatorik/">
+    <File Path="beispiele/rtl-kombinatorik/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-kombinatorik-entwurf/">
+    <File Path="beispiele/rtl-kombinatorik-entwurf/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-muster/">
+    <File Path="beispiele/rtl-muster/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-parameter-robust/">
+    <File Path="beispiele/rtl-parameter-robust/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-pipeline-entwurf/">
+    <File Path="beispiele/rtl-pipeline-entwurf/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-register/">
+    <File Path="beispiele/rtl-register/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-saettigung/">
+    <File Path="beispiele/rtl-saettigung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-speicher-vertraege/">
+    <File Path="beispiele/rtl-speicher-vertraege/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rtl-zaehler-entwurf/">
+    <File Path="beispiele/rtl-zaehler-entwurf/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-alu/">
+    <File Path="beispiele/rv32i-alu/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-byte-lanes/">
+    <File Path="beispiele/rv32i-byte-lanes/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-dekoder/">
+    <File Path="beispiele/rv32i-dekoder/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-fence-ordnung/">
+    <File Path="beispiele/rv32i-fence-ordnung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-immediate-referenz/">
+    <File Path="beispiele/rv32i-immediate-referenz/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-kern/">
+    <File Path="beispiele/rv32i-kern/Controller.cs" />
+    <File Path="beispiele/rv32i-kern/Core.cs" />
+    <File Path="beispiele/rv32i-kern/Execution.cs" />
+    <File Path="beispiele/rv32i-kern/Hardware.cs" />
+    <File Path="beispiele/rv32i-kern/InstructionControl.cs" />
+    <File Path="beispiele/rv32i-kern/MemoryAccess.cs" />
+    <File Path="beispiele/rv32i-kern/SystemBus.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-kontrollfluss-referenz/">
+    <File Path="beispiele/rv32i-kontrollfluss-referenz/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/rv32i-registersatz/">
+    <File Path="beispiele/rv32i-registersatz/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/simulation/">
+    <File Path="beispiele/simulation/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/simulation-ereignisse-vertieft/">
+    <File Path="beispiele/simulation-ereignisse-vertieft/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/speicher/">
+    <File Path="beispiele/speicher/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/speicher-kollision-maskiert/">
+    <File Path="beispiele/speicher-kollision-maskiert/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/struktur/">
+    <File Path="beispiele/struktur/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/synthese/">
+    <File Path="beispiele/synthese/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/synthese-annahmen/">
+    <File Path="beispiele/synthese-annahmen/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/synthese-optimierung/">
+    <File Path="beispiele/synthese-optimierung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/synthese-strukturvarianten/">
+    <File Path="beispiele/synthese-strukturvarianten/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/takt-zustand/">
+    <File Path="beispiele/takt-zustand/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/uebungsfall-integriert/">
+    <File Path="beispiele/uebungsfall-integriert/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/verilog-breiten-vertieft/">
+    <File Path="beispiele/verilog-breiten-vertieft/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/verilog-pipeline-vertieft/">
+    <File Path="beispiele/verilog-pipeline-vertieft/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/verilog-vierwert-vergleich/">
+    <File Path="beispiele/verilog-vierwert-vergleich/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/vhdl-bitabbildung/">
+    <File Path="beispiele/vhdl-bitabbildung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/vhdl-pipeline-vertieft/">
+    <File Path="beispiele/vhdl-pipeline-vertieft/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/vierwert-auflosung/">
+    <File Path="beispiele/vierwert-auflosung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/wandler-kontrolle/">
+    <File Path="beispiele/wandler-kontrolle/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/werte/">
+    <File Path="beispiele/werte/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/werte-breiten/">
+    <File Path="beispiele/werte-breiten/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/zahlendarstellung/">
+    <File Path="beispiele/zahlendarstellung/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/zeitverhalten/">
+    <File Path="beispiele/zeitverhalten/Hardware.cs" />
+  </Folder>
+  <Folder Name="/Sources/zuordnungen/">
+    <File Path="beispiele/zuordnungen/Hardware.cs" />
+  </Folder>
+  <Folder Name="/migration-vhdl/fifo-labor/">
+    <Project Path="beispiele/migration-vhdl/fifo-labor/Lab.csproj" />
+  </Folder>
+  <Folder Name="/Sources/rtl-pipeline-entwurf/zeitplan-labor/">
+    <File Path="beispiele/rtl-pipeline-entwurf/zeitplan-labor/Scheduled.cs" />
+  </Folder>
+  <Folder Name="/Sources/cdc-rdc/domaenen-labor/">
+    <File Path="beispiele/cdc-rdc/domaenen-labor/boundary.tcl" />
+  </Folder>
+  <Folder Name="/Sources/testbench-reproduzierbarkeit/replay-labor/">
+    <File Path="beispiele/testbench-reproduzierbarkeit/replay-labor/Fifo.cs" />
+  </Folder>
+  <Folder Name="/Sources/migration-vhdl/fifo-labor/">
+    <File Path="beispiele/migration-vhdl/fifo-labor/Fifo.cs" />
+    <File Path="beispiele/migration-vhdl/fifo-labor/fifo.vhd" />
+  </Folder>
+  <Folder Name="/Sources/mixed-signal-zeitvertrag/adc-labor/">
+    <File Path="beispiele/mixed-signal-zeitvertrag/adc-labor/controller.sv" />
+  </Folder>
+</Solution>

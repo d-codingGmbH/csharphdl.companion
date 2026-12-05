@@ -1,0 +1,24 @@
+// EX-111: Hypothetical migration record with expected values, independent of C# HDL or HDL execution.
+// Source: teaching_lib.SensorBank(rtl_generate), static parameters N=2,
+// W=8, MODE=COPY; generate instances gen[0], gen[1], selected branch COPY.
+// gen[0] -> lane[0] -> bits 0..7; gen[1] -> lane[1] -> bits 8..15.
+// The target description specializes this exact configuration.
+
+CONFIG A: N=2; W=8; MODE=COPY
+EACH rising edge: IF reset THEN q[i] NEXT=0
+                  ELSE IF enable[i] THEN q[i] NEXT=data.byte(i)
+                  ELSE q[i] NEXT=q[i]
+out[31:0] = 0x0000 || q[1] || q[0]
+// Expected values after reset and after signals settle following each edge,
+// using the same observation points for the source, target and re-export:
+EXPECT reset -> 00000000
+EXPECT data=[01,03,00,00], enable=0011 -> 00000301
+EXPECT data=[02,09,00,00], enable=0001 -> 00000302
+
+// A new static selection has its own record B with N=2, W=8, INVERT.
+// The first active edge gives 0000FCFE, the second 0000FCFD.
+// Changing N to 3 invalidates the report for the configuration recorded in A.
+// An unknown active construct, dynamic selection or width 0 blocks migration.
+// H->1, L->0, U/W/-->X in this nine-to-four-value conversion profile.
+// 4->2 rejects X/Z. A single '-' contribution resolves to
+// '-' under IEEE-1164, whereas [Z,'-'] resolves to X.

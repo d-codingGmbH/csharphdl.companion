@@ -1,0 +1,19 @@
+LP-02 CONTROL FLOW — BEHAVIORAL PSEUDOCODE
+REQUIRE pc is a known, aligned 32-bit pattern
+next = LOW32(pc + 4)
+BRANCH:
+    taken = BEQ/BNE or the appropriate signed/unsigned comparison of source operands
+    IF NOT taken: COMMIT pc = next; STOP
+    target = LOW32(pc + sign_extended_B_byte_offset)
+JAL:
+    target = LOW32(pc + sign_extended_J_byte_offset)
+JALR:
+    target = LOW32(pre_commit_source_value + sign_extended_I_immediate)
+    target = target AND FFFFFFFE
+IF target[1:0] != 0: TRAP(instruction_address_misaligned, pc, target); STOP
+IF JAL OR JALR: IF rd != x0: COMMIT register[rd] = next
+COMMIT pc = target
+
+A subsequent, separate instruction fetch at target may raise
+instruction_access_fault with faulting_pc = target. The jump's earlier
+commit stands even if this fetch faults.

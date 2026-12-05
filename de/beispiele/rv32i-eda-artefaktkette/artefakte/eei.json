@@ -1,0 +1,9 @@
+{
+  "alignment": 32,
+  "config": "f1",
+  "endianness": "little",
+  "isa": "RV32I 2.1",
+  "mmio": "MMIO-1",
+  "parents": {},
+  "schema": "ex132-v1"
+}

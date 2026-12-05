@@ -1,0 +1,20 @@
+LP-02-DECODER — FACHLICHER PSEUDOCODE, KEINE PRODUKT-API
+
+REQUIRE instruction is a known, binary 32-bit word
+fields := split opcode, rd, funct3, rs1, rs2, funct7
+SELECT opcode AND required function fields:
+    base ALU register: require matching funct3/funct7, return R fields
+    base ALU immediate: extract I immediate, OR
+                        validate shift funct7 and extract shamt[4:0]
+    branch: require supported condition; reconstruct B byte offset, sign-extend
+    store: require supported width; reconstruct S immediate, sign-extend
+    JAL: reconstruct J byte offset, sign-extend
+    LUI/AUIPC: upper bit pattern := instruction[31:12] concatenated with 12 zeros
+    FENCE with funct3=000:
+        ignore rs1 and rd; handle reserved fm/sets as normal fm=0000
+        FENCE.TSO may use stronger RW,RW per LP-02 choice
+    unsupported extension: diagnose; LP-02 delivers illegal-instruction trap
+    other reserved/illegal: LP-02 delivers illegal-instruction trap
+NOP and valid x0-HINT classification must not be mistaken for illegal encoding.
+DECODING IS NOT EXECUTION: source reads, PC, trap delivery, commit and side effects
+belong to distinct downstream contracts. No C# HDL syntax is implied above.

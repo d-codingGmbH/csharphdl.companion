@@ -1,0 +1,122 @@
+[
+  {
+    "Clock": "0",
+    "Clear": "1",
+    "Reset": "1",
+    "Run": "1",
+    "Read": "1",
+    "Store": "0",
+    "Index": "01",
+    "Data": "00000000",
+    "Active": "0",
+    "Result": "XXXXXXXX"
+  },
+  {
+    "Clock": "1",
+    "Clear": "1",
+    "Reset": "1",
+    "Run": "1",
+    "Read": "1",
+    "Store": "0",
+    "Index": "01",
+    "Data": "00000000",
+    "Active": "0",
+    "Result": "00000000"
+  },
+  {
+    "Clock": "0",
+    "Clear": "0",
+    "Reset": "0",
+    "Run": "1",
+    "Read": "1",
+    "Store": "1",
+    "Index": "01",
+    "Data": "00110101",
+    "Active": "0",
+    "Result": "00000000"
+  },
+  {
+    "Clock": "1",
+    "Clear": "0",
+    "Reset": "0",
+    "Run": "1",
+    "Read": "1",
+    "Store": "1",
+    "Index": "01",
+    "Data": "00110101",
+    "Active": "1",
+    "Result": "00110101"
+  },
+  {
+    "Clock": "0",
+    "Clear": "1",
+    "Reset": "0",
+    "Run": "1",
+    "Read": "1",
+    "Store": "1",
+    "Index": "01",
+    "Data": "01100010",
+    "Active": "0",
+    "Result": "00110101"
+  },
+  {
+    "Clock": "1",
+    "Clear": "1",
+    "Reset": "0",
+    "Run": "1",
+    "Read": "1",
+    "Store": "1",
+    "Index": "01",
+    "Data": "01100010",
+    "Active": "0",
+    "Result": "01100010"
+  },
+  {
+    "Clock": "0",
+    "Clear": "0",
+    "Reset": "1",
+    "Run": "1",
+    "Read": "1",
+    "Store": "1",
+    "Index": "01",
+    "Data": "10011001",
+    "Active": "0",
+    "Result": "01100010"
+  },
+  {
+    "Clock": "1",
+    "Clear": "0",
+    "Reset": "1",
+    "Run": "1",
+    "Read": "1",
+    "Store": "1",
+    "Index": "01",
+    "Data": "10011001",
+    "Active": "1",
+    "Result": "00000000"
+  },
+  {
+    "Clock": "0",
+    "Clear": "0",
+    "Reset": "0",
+    "Run": "1",
+    "Read": "1",
+    "Store": "0",
+    "Index": "01",
+    "Data": "00000000",
+    "Active": "1",
+    "Result": "00000000"
+  },
+  {
+    "Clock": "1",
+    "Clear": "0",
+    "Reset": "0",
+    "Run": "1",
+    "Read": "1",
+    "Store": "0",
+    "Index": "01",
+    "Data": "00000000",
+    "Active": "1",
+    "Result": "01100010"
+  }
+]

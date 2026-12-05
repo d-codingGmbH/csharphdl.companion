@@ -1,0 +1,1317 @@
+{
+  "cases": [
+    {
+      "name": "reset wait and nop",
+      "initial": {
+        "x1": 9,
+        "x2": 2
+      },
+      "edges": [
+        {
+          "reset": true,
+          "ready": true,
+          "word": 19
+        },
+        {
+          "ready": false,
+          "word": 19
+        },
+        {
+          "ready": true,
+          "word": 19
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 9,
+          "x2": 2,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": 19,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": 19,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": 19,
+          "pending": {
+            "next_pc": 4,
+            "rd": null,
+            "link": null
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "beq taken misaligned then reset",
+      "initial": {
+        "x1": 5,
+        "x2": 5
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 2130275
+        },
+        {},
+        {},
+        {
+          "reset": true
+        }
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 5,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 5,
+          "x3": 0,
+          "word": 2130275,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 5,
+          "x3": 0,
+          "word": 2130275,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "TRAP",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 5,
+          "x3": 0,
+          "word": 2130275,
+          "pending": null,
+          "trap": {
+            "cause": "instruction-address-misaligned",
+            "pc": 0,
+            "address": 2
+          }
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "beq not taken no target check",
+      "initial": {
+        "x1": 5,
+        "x2": 6
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 2130275
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 6,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 6,
+          "x3": 0,
+          "word": 2130275,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 6,
+          "x3": 0,
+          "word": 2130275,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 5,
+          "x2": 6,
+          "x3": 0,
+          "word": 2130275,
+          "pending": {
+            "next_pc": 4,
+            "rd": null,
+            "link": null
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 5,
+          "x2": 6,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "beq base is current pc",
+      "initial": {
+        "x1": 1,
+        "x2": 1
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 2130531
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": 2130531,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": 2130531,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": 2130531,
+          "pending": {
+            "next_pc": 4,
+            "rd": null,
+            "link": null
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "jal commit then target access fault",
+      "initial": {
+        "x1": 17
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 8388847
+        },
+        {},
+        {},
+        {},
+        {
+          "ready": true,
+          "fetch_fault": true
+        }
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 17,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 17,
+          "x2": 0,
+          "x3": 0,
+          "word": 8388847,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 17,
+          "x2": 0,
+          "x3": 0,
+          "word": 8388847,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 17,
+          "x2": 0,
+          "x3": 0,
+          "word": 8388847,
+          "pending": {
+            "next_pc": 8,
+            "rd": 1,
+            "link": 4
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 8,
+          "x0": 0,
+          "x1": 4,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "TRAP",
+          "pc": 8,
+          "x0": 0,
+          "x1": 4,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": {
+            "cause": "instruction-access-fault",
+            "pc": 8,
+            "address": 8
+          }
+        }
+      ]
+    },
+    {
+      "name": "jal x0",
+      "initial": {
+        "x1": 33
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 4194415
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 33,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 33,
+          "x2": 0,
+          "x3": 0,
+          "word": 4194415,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 33,
+          "x2": 0,
+          "x3": 0,
+          "word": 4194415,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 33,
+          "x2": 0,
+          "x3": 0,
+          "word": 4194415,
+          "pending": {
+            "next_pc": 4,
+            "rd": 0,
+            "link": 4
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 33,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "jalr aligned clear low",
+      "initial": {
+        "x1": 85,
+        "x3": 4
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 1147111
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": 1147111,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": 1147111,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": 1147111,
+          "pending": {
+            "next_pc": 4,
+            "rd": 1,
+            "link": 4
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 4,
+          "x2": 0,
+          "x3": 4,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "jalr bit1 remains misaligned",
+      "initial": {
+        "x1": 85,
+        "x3": 5
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 1147111
+        },
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 5,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 5,
+          "word": 1147111,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 5,
+          "word": 1147111,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "TRAP",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 5,
+          "word": 1147111,
+          "pending": null,
+          "trap": {
+            "cause": "instruction-address-misaligned",
+            "pc": 0,
+            "address": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "jalr negative offset",
+      "initial": {
+        "x3": 5
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 4294017255
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 5,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 5,
+          "word": 4294017255,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 5,
+          "word": 4294017255,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 5,
+          "word": 4294017255,
+          "pending": {
+            "next_pc": 4,
+            "rd": 1,
+            "link": 4
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 4,
+          "x2": 0,
+          "x3": 5,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "jalr address wraps",
+      "initial": {
+        "x3": 4294967295
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 1147111
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 4294967295,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 4294967295,
+          "word": 1147111,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 4294967295,
+          "word": 1147111,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 4294967295,
+          "word": 1147111,
+          "pending": {
+            "next_pc": 0,
+            "rd": 1,
+            "link": 4
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 4,
+          "x2": 0,
+          "x3": 4294967295,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "jal misaligned suppresses link",
+      "initial": {
+        "x1": 85
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 2097391
+        },
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 0,
+          "word": 2097391,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 0,
+          "word": 2097391,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "TRAP",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 0,
+          "word": 2097391,
+          "pending": null,
+          "trap": {
+            "cause": "instruction-address-misaligned",
+            "pc": 0,
+            "address": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "jalr x0 suppresses link",
+      "initial": {
+        "x1": 85,
+        "x3": 4
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 1146983
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": 1146983,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": 1146983,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 0,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": 1146983,
+          "pending": {
+            "next_pc": 4,
+            "rd": 0,
+            "link": 4
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 85,
+          "x2": 0,
+          "x3": 4,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "beq negative offset",
+      "initial": {
+        "pc": 4,
+        "x1": 1,
+        "x2": 1
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 4263546595
+        },
+        {},
+        {},
+        {}
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 4,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 4,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": 4263546595,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 4,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": 4263546595,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "COMMIT",
+          "pc": 4,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": 4263546595,
+          "pending": {
+            "next_pc": 0,
+            "rd": null,
+            "link": null
+          },
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 1,
+          "x2": 1,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "reset during fetch stall",
+      "initial": {
+        "x1": 9
+      },
+      "edges": [
+        {
+          "ready": false,
+          "word": 8388847
+        },
+        {
+          "reset": true,
+          "ready": false,
+          "word": 8388847
+        }
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 9,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 9,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    },
+    {
+      "name": "reset before execute cancels link",
+      "initial": {
+        "x1": 17
+      },
+      "edges": [
+        {
+          "ready": true,
+          "word": 8388847
+        },
+        {},
+        {
+          "reset": true
+        }
+      ],
+      "expected": [
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 17,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "DECODE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 17,
+          "x2": 0,
+          "x3": 0,
+          "word": 8388847,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "EXECUTE",
+          "pc": 0,
+          "x0": 0,
+          "x1": 17,
+          "x2": 0,
+          "x3": 0,
+          "word": 8388847,
+          "pending": null,
+          "trap": null
+        },
+        {
+          "state": "FETCH",
+          "pc": 0,
+          "x0": 0,
+          "x1": 0,
+          "x2": 0,
+          "x3": 0,
+          "word": null,
+          "pending": null,
+          "trap": null
+        }
+      ]
+    }
+  ],
+  "mutations": [
+    {
+      "fault": "advance_on_wait",
+      "case": "reset wait and nop",
+      "index": 2,
+      "wrong": {
+        "state": "FETCH",
+        "pc": 4,
+        "x0": 0,
+        "x1": 0,
+        "x2": 0,
+        "x3": 0,
+        "word": null,
+        "pending": null,
+        "trap": null
+      }
+    },
+    {
+      "fault": "latch_on_wait",
+      "case": "reset wait and nop",
+      "index": 2,
+      "wrong": {
+        "state": "FETCH",
+        "pc": 0,
+        "x0": 0,
+        "x1": 0,
+        "x2": 0,
+        "x3": 0,
+        "word": 19,
+        "pending": null,
+        "trap": null
+      }
+    },
+    {
+      "fault": "branch_uses_next_pc",
+      "case": "beq base is current pc",
+      "index": 3,
+      "wrong": {
+        "state": "COMMIT",
+        "pc": 0,
+        "x0": 0,
+        "x1": 1,
+        "x2": 1,
+        "x3": 0,
+        "word": 2130531,
+        "pending": {
+          "next_pc": 8,
+          "rd": null,
+          "link": null
+        },
+        "trap": null
+      }
+    },
+    {
+      "fault": "check_untaken_branch",
+      "case": "beq not taken no target check",
+      "index": 3,
+      "wrong": {
+        "state": "TRAP",
+        "pc": 0,
+        "x0": 0,
+        "x1": 5,
+        "x2": 6,
+        "x3": 0,
+        "word": 2130275,
+        "pending": null,
+        "trap": {
+          "cause": "instruction-address-misaligned",
+          "pc": 0,
+          "address": 2
+        }
+      }
+    },
+    {
+      "fault": "early_link",
+      "case": "jal commit then target access fault",
+      "index": 3,
+      "wrong": {
+        "state": "COMMIT",
+        "pc": 0,
+        "x0": 0,
+        "x1": 4,
+        "x2": 0,
+        "x3": 0,
+        "word": 8388847,
+        "pending": {
+          "next_pc": 8,
+          "rd": 1,
+          "link": 4
+        },
+        "trap": null
+      }
+    },
+    {
+      "fault": "fetch_trap_old_pc",
+      "case": "jal commit then target access fault",
+      "index": 5,
+      "wrong": {
+        "state": "TRAP",
+        "pc": 8,
+        "x0": 0,
+        "x1": 4,
+        "x2": 0,
+        "x3": 0,
+        "word": null,
+        "pending": null,
+        "trap": {
+          "cause": "instruction-access-fault",
+          "pc": 4,
+          "address": 8
+        }
+      }
+    },
+    {
+      "fault": "jalr_clears_two_bits",
+      "case": "jalr bit1 remains misaligned",
+      "index": 3,
+      "wrong": {
+        "state": "COMMIT",
+        "pc": 0,
+        "x0": 0,
+        "x1": 85,
+        "x2": 0,
+        "x3": 5,
+        "word": 1147111,
+        "pending": {
+          "next_pc": 4,
+          "rd": 1,
+          "link": 4
+        },
+        "trap": null
+      }
+    },
+    {
+      "fault": "link_on_trap",
+      "case": "jalr bit1 remains misaligned",
+      "index": 3,
+      "wrong": {
+        "state": "TRAP",
+        "pc": 0,
+        "x0": 0,
+        "x1": 4,
+        "x2": 0,
+        "x3": 5,
+        "word": 1147111,
+        "pending": null,
+        "trap": {
+          "cause": "instruction-address-misaligned",
+          "pc": 0,
+          "address": 6
+        }
+      }
+    },
+    {
+      "fault": "link_on_trap",
+      "case": "jal misaligned suppresses link",
+      "index": 3,
+      "wrong": {
+        "state": "TRAP",
+        "pc": 0,
+        "x0": 0,
+        "x1": 4,
+        "x2": 0,
+        "x3": 0,
+        "word": 2097391,
+        "pending": null,
+        "trap": {
+          "cause": "instruction-address-misaligned",
+          "pc": 0,
+          "address": 2
+        }
+      }
+    }
+  ]
+}

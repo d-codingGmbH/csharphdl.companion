@@ -1,0 +1,13 @@
+EX-085 -- conceptual target contract, NOT executable C# HDL
+state: q[8], y[8]  # unspecified until a reset edge
+on rising edge with stable binary reset and x:
+    old_q := q
+    if reset = 1:
+        next_q := 00
+        next_y := 00
+    else:
+        next_q := x XOR FF
+        next_y := old_q
+    update q and y together
+observe after the edge and completed propagation
+# Reset is synchronous and active high. No simulator API is specified.

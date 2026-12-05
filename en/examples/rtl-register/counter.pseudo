@@ -1,0 +1,12 @@
+PSEUDOCODE EX-007 - conceptual transition, not C# HDL
+state: count[3] interpreted unsigned
+inputs: reset, enable  (binary; stable at rising edge)
+reset is synchronous, active high
+
+at each rising edge:
+    if reset = 1:                  next count := 000
+    else if count is 110 or 111:  next count := 000
+    else if enable = 1:
+        if count = 101:           next count := 000
+        else:                     next count := count + 1
+    else:                         next count := count

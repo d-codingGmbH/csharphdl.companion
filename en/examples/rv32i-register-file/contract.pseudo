@@ -1,0 +1,17 @@
+LP-02 REGISTER FILE — PSEUDOCODE
+
+32 register addresses, each with 32 binary data bits.
+Read address 0 always returns 0. Write address 0 leaves all state unchanged.
+The applied inputs take effect at the active clock edge:
+  if reset: x1..x31 := 0                     // synchronous reset chosen for LP-02
+  else if write_enable and write_address != 0:
+      x[write_address] := write_data
+  else: all registers hold their values.
+
+Before the active edge each read port sees the old register state.
+After the edge it sees the new state established by that edge.
+The teaching profile has no additional write-data forwarding.
+Asserting reset without an edge leaves the register state unchanged.
+
+In the complete LP-02 system the same reset edge also sets PC := 0.
+This isolated host model has no PC and covers only the register file.

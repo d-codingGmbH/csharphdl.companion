@@ -1,0 +1,17 @@
+PSEUDOCODE EX-051: parameterized selection, not C# HDL
+configuration: integer N in the closed range 1..9
+configuration: W := max(1, ceil(log2(N)))  # mathematical local rule
+inputs: enable[1], index[W], data[0..N-1][8]  # binary unsigned
+outputs: valid[1], selected[8], mask[N]
+
+for each input evaluation:
+    valid := 0
+    selected := 0
+    mask := N zero bits
+    if enable = 1 AND index < N:
+        valid := 1
+        selected := data[index]
+        mask[index] := 1
+
+# An invalid configuration is rejected before building the model.
+# The zero data output with valid=0 is a filler, not a selected word.

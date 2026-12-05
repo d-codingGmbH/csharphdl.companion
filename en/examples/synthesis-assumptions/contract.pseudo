@@ -1,0 +1,8 @@
+EX-072: fictional binary function
+Inputs: a and enable, 1 bit each.
+Original: y := NOT a if enable = 1, otherwise y := 0.
+Specialization: y := NOT a, without reading enable.
+Comparison A: the environment guarantees enable = 1 for every case.
+Comparison B: the environment permits enable = 0 and 1.
+Compare only the specified outputs. Timing lies outside the model.
+Teaching pseudocode, independent of the C# HDL syntax or a synthesis run.

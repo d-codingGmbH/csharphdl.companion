@@ -1,0 +1,13 @@
+# EX-057 - timing convention for this exercise, written in pseudocode.
+# Inputs rst and en are stable before the edge. All values are binary.
+# D0: observe the old registers p,q and the previously settled outputs y,z.
+# D1: update both next states together from the old values:
+if rst:        next_p, next_q = 0, 0
+else if en:    next_p, next_q = 1, p
+else:          next_p, next_q = p, q
+p, q = next_p, next_q
+# D2: only now calculate y from the new register values.
+y = p XOR q
+# D3: only now calculate z from the new y.
+z = NOT y
+# Compare the settled values after D3.

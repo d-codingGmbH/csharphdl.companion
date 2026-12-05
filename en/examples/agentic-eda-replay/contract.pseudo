@@ -1,0 +1,24 @@
+EX-137 -- independent, bounded host replay; no C# HDL or EDA API
+
+Start EX-136 as a separate Python process; parse its recorded JSON object.
+Validate the five ordered workflow steps, exact three capability query results,
+the two bounded source/trace windows with at most four JSON entries each, the five replay call identifiers and
+one-proposal/four-query/five-step budget. Match each recorded input's UTF-8
+bytes to its own fixed SHA-256 literal and to the file read across the process
+boundary; treat these literals as a local pinned fixture, not provenance proof.
+
+Copy all six inputs into a fresh temporary directory. Re-execute fictional host
+query, window inspection and plan/revision validation and compare their outputs.
+Independently apply the
+one exact edit design.json: ready_path_ns 4.7 -> 4.2; require every protected
+file byte-identical, no extra files, and candidate bytes/hash equal the pinned
+value. Independently recompute the f1 fictitious ready slack -0.2 -> +0.3 ns;
+re-execute the XOR check, and check the selected fictional register setup +3.7
+and hold +0.3 separately. Compare actual ordered host steps and replay calls.
+
+Reject timeout, stale/contaminated input, missing/deleted test, relaxed constraints,
+unauthorized edit, fabricated result, negative hold, invented board run and
+missing/fabricated windows/calls; execute such cases rather than merely list them.
+Repeat EX-136's declared negative scenarios via separate real Python processes.
+Replay concerns recorded bytes, calls and bounded arithmetic only; it does not
+reproduce future probabilistic model decisions or actual EDA/hardware runs.

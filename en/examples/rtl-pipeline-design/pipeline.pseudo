@@ -1,0 +1,24 @@
+PSEUDOCODE EX-047: two-stage global-stall pipeline, not C# HDL
+unsigned input a[8], b[8], c[8]; input in_valid, out_ready, reset
+state: v0[1], product0[16], addend0[8], v1[1], result1[17]
+output out_valid := v1
+output out_data := result1             # meaningful only if v1 = 1
+advance := (v1 = 0) OR (out_ready = 1)
+output in_ready := advance
+accept_in  := (reset = 0) AND in_valid AND in_ready
+accept_out := (reset = 0) AND out_valid AND out_ready
+
+at the rising edge, using only pre-edge values:
+    if reset = 1:
+        next v0 := 0; next v1 := 0
+        # data registers may retain their prior values, now invalid
+    else if advance = 1:
+        next v0 := in_valid
+        if in_valid = 1:
+            next product0 := unsigned16(a * b)
+            next addend0 := c
+        next v1 := v0
+        if v0 = 1:
+            next result1 := zero_extend17(product0) + zero_extend17(addend0)
+    else:
+        retain all state                         # global backpressure

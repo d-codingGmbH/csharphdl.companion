@@ -1,0 +1,16 @@
+# EX-032: Lehrvertrag, Pseudocode - keine C#-HDL-Syntax
+# A: automatisch, E: manuell ein, U: manuell aus
+# press ist bereits aufbereitet; bei jeder Flanke mit press=1 ein Ereignis.
+# Reset wirkt synchron und hat Vorrang. Eingaben an der Flanke stabil.
+# Nachfolger(A) = E, Nachfolger(E) = U, Nachfolger(U) = A.
+
+an aktiver Taktflanke:
+    wenn reset = 1: nächster Modus := A
+    sonst wenn press = 1: nächster Modus := Nachfolger(aktueller Modus)
+    sonst: nächster Modus := aktueller Modus
+    übernimm nächsten Modus gemeinsam
+
+kombinatorischer Ausgang:
+    wenn Modus = A: light := dark
+    wenn Modus = E: light := 1
+    wenn Modus = U: light := 0

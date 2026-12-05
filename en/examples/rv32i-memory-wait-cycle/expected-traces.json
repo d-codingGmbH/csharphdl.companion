@@ -1,0 +1,371 @@
+{
+  "wait_store": {
+    "request": {
+      "op": "SW",
+      "address": 268435456,
+      "value": 2864434397,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": false
+      },
+      {
+        "ready": false
+      },
+      {
+        "ready": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 2864434397,
+        "accepted": false,
+        "trap": null,
+        "effects": 0,
+        "word": 305419896,
+        "pending": true,
+        "write": null,
+        "op": "SW"
+      },
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 2864434397,
+        "accepted": false,
+        "trap": null,
+        "effects": 0,
+        "word": 305419896,
+        "pending": true,
+        "write": null,
+        "op": "SW"
+      },
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 2864434397,
+        "accepted": true,
+        "trap": null,
+        "effects": 1,
+        "word": 2864434397,
+        "pending": false,
+        "write": null,
+        "op": "SW"
+      }
+    ]
+  },
+  "half_store": {
+    "request": {
+      "op": "SH",
+      "address": 268435458,
+      "value": 4660,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 12,
+        "data": 305397760,
+        "accepted": true,
+        "trap": null,
+        "effects": 1,
+        "word": 305419896,
+        "pending": false,
+        "write": null,
+        "op": "SH"
+      }
+    ]
+  },
+  "byte_store": {
+    "request": {
+      "op": "SB",
+      "address": 268435457,
+      "value": 128,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 2,
+        "data": 32768,
+        "accepted": true,
+        "trap": null,
+        "effects": 1,
+        "word": 305430648,
+        "pending": false,
+        "write": null,
+        "op": "SB"
+      }
+    ]
+  },
+  "error_store": {
+    "request": {
+      "op": "SW",
+      "address": 268435456,
+      "value": 2864434397,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": false
+      },
+      {
+        "ready": true,
+        "error": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 2864434397,
+        "accepted": false,
+        "trap": null,
+        "effects": 0,
+        "word": 305419896,
+        "pending": true,
+        "write": null,
+        "op": "SW"
+      },
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 2864434397,
+        "accepted": true,
+        "trap": "access",
+        "effects": 0,
+        "word": 305419896,
+        "pending": false,
+        "write": null,
+        "op": "SW"
+      }
+    ]
+  },
+  "reset_wait": {
+    "request": {
+      "op": "SW",
+      "address": 268435456,
+      "value": 2864434397,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": false
+      },
+      {
+        "ready": true,
+        "reset": true
+      },
+      {
+        "ready": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 2864434397,
+        "accepted": false,
+        "trap": null,
+        "effects": 0,
+        "word": 305419896,
+        "pending": true,
+        "write": null,
+        "op": "SW"
+      },
+      {
+        "valid": false,
+        "address": null,
+        "mask": null,
+        "data": null,
+        "accepted": false,
+        "trap": null,
+        "effects": 0,
+        "word": 305419896,
+        "pending": false,
+        "write": null,
+        "op": null
+      },
+      {
+        "valid": false,
+        "address": null,
+        "mask": null,
+        "data": null,
+        "accepted": false,
+        "trap": null,
+        "effects": 0,
+        "word": 305419896,
+        "pending": false,
+        "write": null,
+        "op": null
+      }
+    ]
+  },
+  "reset_after": {
+    "request": {
+      "op": "SW",
+      "address": 268435456,
+      "value": 2864434397,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": true
+      },
+      {
+        "ready": true,
+        "reset": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 2864434397,
+        "accepted": true,
+        "trap": null,
+        "effects": 1,
+        "word": 2864434397,
+        "pending": false,
+        "write": null,
+        "op": "SW"
+      },
+      {
+        "valid": false,
+        "address": null,
+        "mask": null,
+        "data": null,
+        "accepted": false,
+        "trap": null,
+        "effects": 1,
+        "word": 2864434397,
+        "pending": false,
+        "write": null,
+        "op": null
+      }
+    ]
+  },
+  "x0_load": {
+    "request": {
+      "op": "LW",
+      "address": 268435456,
+      "value": 0,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": false
+      },
+      {
+        "ready": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 0,
+        "accepted": false,
+        "trap": null,
+        "effects": 0,
+        "word": 305419896,
+        "pending": true,
+        "write": null,
+        "op": "LW"
+      },
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 0,
+        "accepted": true,
+        "trap": null,
+        "effects": 1,
+        "word": 305419896,
+        "pending": false,
+        "write": null,
+        "op": "LW"
+      }
+    ]
+  },
+  "x0_error": {
+    "request": {
+      "op": "LW",
+      "address": 268435456,
+      "value": 0,
+      "rd": 0
+    },
+    "edges": [
+      {
+        "ready": true,
+        "error": true
+      }
+    ],
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 15,
+        "data": 0,
+        "accepted": true,
+        "trap": "access",
+        "effects": 0,
+        "word": 305419896,
+        "pending": false,
+        "write": null,
+        "op": "LW"
+      }
+    ]
+  },
+  "signed_load": {
+    "request": {
+      "op": "LB",
+      "address": 268435456,
+      "value": 0,
+      "rd": 1
+    },
+    "edges": [
+      {
+        "ready": true
+      }
+    ],
+    "initial_word": 305419904,
+    "rows": [
+      {
+        "valid": true,
+        "address": 268435456,
+        "mask": 1,
+        "data": 0,
+        "accepted": true,
+        "trap": null,
+        "effects": 1,
+        "word": 305419904,
+        "pending": false,
+        "write": 4294967168,
+        "op": "LB"
+      }
+    ]
+  }
+}

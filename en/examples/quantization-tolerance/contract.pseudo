@@ -1,0 +1,9 @@
+PROFILE: ideal quantizer, voltage range 0 V through 2.56 V, 256 codes
+step = 0.01 V; binary 8-bit output represents integers 0 through 255
+code = clamp(floor(input_voltage / step), 0, 255)
+reconstruction = (code + 0.5) * step
+error = reconstruction - input_voltage
+for input in [0 V, 2.56 V]: abs(error) <= 0.005 V
+outside that interval: saturation applies but that bound does not
+comparison: pass when abs(measured - expected) <= tolerance
+with bounded measurement uncertainty: classify only if all allowed values agree

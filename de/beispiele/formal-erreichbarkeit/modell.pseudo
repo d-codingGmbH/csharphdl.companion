@@ -1,0 +1,14 @@
+# EX-065: binärer Lehrvertrag; keine formale Produktsyntax
+# Zustand (p,b): p=1 voll, p=0 leer; b ist das Datenbit.
+# Eingaben (reset, valid, x, ready) werden pro Schritt gewählt.
+if reset:
+    next = (0, 0)
+else if p == 1 and ready == 0:
+    next = (p, b)
+else if valid == 1:
+    next = (1, 1 - x)
+else:
+    next = (0, 0)
+# Invariante I(p,b): p == 1 OR b == 0.
+# Untersuchung: Anfang (0,0), alle binären Eingaben,
+# Breitensuche ohne Begrenzung bis kein neuer Zustand entsteht.

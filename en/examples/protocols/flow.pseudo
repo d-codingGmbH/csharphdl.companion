@@ -1,0 +1,21 @@
+PSEUDOCODE EX-029 - conceptual interface contract, not executable C# HDL
+Before the active edge:
+    out_valid = pending
+    out_data = stored_data  // valid only when out_valid is 1
+    in_ready = NOT pending OR out_ready
+At the active edge:
+    if reset:
+        pending.next = 0       // abort pending work; no transfers this edge
+        stored_data.next = stored_data
+    else:
+        input_transfer = in_valid AND in_ready
+        output_transfer = out_valid AND out_ready
+        if input_transfer:
+            pending.next = 1
+            stored_data.next = in_data XOR 0xFF  // exactly eight bits
+        else if output_transfer:
+            pending.next = 0
+        else:
+            retain pending and stored_data
+// On simultaneous transfers, send the old output and store the new result.
+// An input accepted into an empty buffer is not output on that same edge.

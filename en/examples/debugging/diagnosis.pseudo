@@ -1,0 +1,12 @@
+PSEUDOCODE EX-013 - debugging plan, not executable C# HDL
+establish the stated initial state and expected transaction queue
+for each recorded rising edge:
+    log reset, input valid/data, output ready and pre-edge buffer outputs
+    determine input/output transfers using valid AND ready AND NOT reset
+    update the model; log the stable post-edge state
+    compare the observation with the separately specified expected row
+report the earliest differing row and retain the following rows for diagnosis
+
+# Bad variant: while full and blocked, overwrite data from an unaccepted input.
+# Corrected rule: retain pending/data until output transfer or reset.
+# The textual trace describes a Python host model, not simulator waveforms.

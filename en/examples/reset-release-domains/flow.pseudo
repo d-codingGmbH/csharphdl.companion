@@ -1,0 +1,6 @@
+# Digital model of reset release in two clock domains, sampled on active edges.
+# Asserting the active-low external reset immediately clears both stages to 0.
+# Releasing reset leaves the state unchanged until a local clock edge.
+# On a local edge with ext_reset_n=1: s1_neu=1; s2_neu=s1_alt (old first stage).
+# local_reset_n=s2. Each domain has its own two stages and its own clock.
+# The model is API-independent and omits analog metastability.

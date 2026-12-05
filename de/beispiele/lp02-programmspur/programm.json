@@ -1,0 +1,15 @@
+[
+  {"pc":"00000000","word":"200000B7","assembly":"LUI x1,0x20000"},
+  {"pc":"00000004","word":"10000137","assembly":"LUI x2,0x10000"},
+  {"pc":"00000008","word":"03500193","assembly":"ADDI x3,x0,0x35"},
+  {"pc":"0000000C","word":"00308223","assembly":"SB x3,4(x1)"},
+  {"pc":"00000010","word":"0000A203","assembly":"LW x4,0(x1)"},
+  {"pc":"00000014","word":"00227213","assembly":"ANDI x4,x4,2"},
+  {"pc":"00000018","word":"FE020CE3","assembly":"BEQ x4,x0,-8"},
+  {"pc":"0000001C","word":"0080C283","assembly":"LBU x5,8(x1)"},
+  {"pc":"00000020","word":"00510023","assembly":"SB x5,0(x2)"},
+  {"pc":"00000024","word":"00014303","assembly":"LBU x6,0(x2)"},
+  {"pc":"00000028","word":"008003EF","assembly":"JAL x7,+8"},
+  {"pc":"0000002C","word":"00100393","assembly":"ADDI x7,x0,1"},
+  {"pc":"00000030","word":"00100073","assembly":"EBREAK"}
+]

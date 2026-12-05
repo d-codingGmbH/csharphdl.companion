@@ -1,0 +1,22 @@
+// EX-049: State-machine contract in pseudocode, independent of C# HDL syntax.
+// All inputs are binary and stable at each rising edge.
+// State: WAIT=00, BUSY=01, PRESENT=10, INVALID=11.
+// Moore outputs depend on the state before the edge:
+can_start := (state == WAIT)
+work      := (state == BUSY)
+valid     := (state == PRESENT)
+accept    := (reset == 0) and can_start and start
+transfer  := (reset == 0) and valid and ready
+
+on rising edge:
+    if reset: next_state := WAIT
+    else if state == WAIT:
+        if start: next_state := BUSY
+        else:     next_state := WAIT
+    else if state == BUSY:
+        if done:  next_state := PRESENT
+        else:     next_state := BUSY
+    else if state == PRESENT:
+        if ready: next_state := WAIT
+        else:     next_state := PRESENT
+    else: next_state := WAIT  // INVALID: explicit recovery rule for binary states

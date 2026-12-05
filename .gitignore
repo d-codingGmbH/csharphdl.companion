@@ -1,0 +1,7 @@
+**/.work/
+**/bin/
+**/obj/
+__pycache__/
+*.pyc
+.vs/
+.DS_Store

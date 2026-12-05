@@ -1,0 +1,19 @@
+PSEUDOCODE EX-009 B - counterexamples, not executable C# HDL
+LP-01: pending=1, data=ED, in_valid=1, in_data=34
+Binary controls and eight-bit data are stable at the rising edge.
+LP-01 inverts input data over exactly eight bits: 34 becomes CB.
+
+case 1: reset=0, out_ready=0                 # stall
+    expected: no input or output transfer; pending=1, data=ED
+    wrong:    overwrite data with CB although no input is accepted
+
+case 2: reset=1, out_ready=1                 # reset wins
+    expected: no transfers; pending=0, data=ED remains invalid
+    wrong:    count the visible ready/valid values as transfers
+
+case 3: reset=0, out_ready=1                 # simultaneous replacement
+    expected: old ED is output, 34 is accepted; pending=1, data=CB
+    wrong:    clear pending after accepting the replacement
+
+# All expected values are derived from the LP-01 E0 contract.
+# These are counterexamples and do not establish HDL execution or timing.

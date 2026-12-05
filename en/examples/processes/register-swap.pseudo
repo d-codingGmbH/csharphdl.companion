@@ -1,0 +1,17 @@
+PSEUDOCODE EX-005 - conceptual model, not C# HDL
+
+ASSUME binary state a, b; binary inputs reset, enable
+ASSUME reset is active high and synchronous
+ASSUME reset takes priority over enable
+
+ON the rising clock edge:
+    old_a := a before the edge
+    old_b := b before the edge
+    IF reset = 1:
+        next_a, next_b := 0, 0
+    ELSE IF enable = 0:
+        next_a, next_b := old_a, old_b
+    ELSE:
+        next_a, next_b := old_b, old_a
+    MAKE next_a, next_b visible together
+END EDGE

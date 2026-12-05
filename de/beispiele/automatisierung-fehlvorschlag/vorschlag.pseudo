@@ -1,0 +1,8 @@
+# Fiktiver Automatisierungsvorschlag außerhalb des festgelegten LP-01-Verhaltens und der Produkt-API.
+# Der Vorschlag soll den kombinatorischen Pfad out_ready -> in_ready entfernen.
+current:   in_ready = !pending || out_ready
+proposal:  in_ready = !pending
+# Für alle übrigen Regeln gelten in diesem Gedankenexperiment dieselben Annahmen.
+# Ein synchroner Reset unterdrückt beide Transfers, löscht pending und erhält data.
+# Der Puffer speichert die angenommene Eingabe XOR FF und gibt die vor der Flanke gespeicherten Daten aus.
+# Bei vollem Puffer, gültiger Eingabe und out_ready=1 unterscheiden sich die beiden Varianten.

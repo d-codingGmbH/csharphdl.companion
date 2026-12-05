@@ -1,0 +1,12 @@
+EX-052: State encodings for this binary model
+States: I (idle), A (working), D (result available).
+On a rising edge, reset has priority and selects I.
+Otherwise: I -> A if start, else I;
+           A -> D if ready, else A;
+           D -> I if ack, else D.
+An invalid binary code transitions to I on the next edge.
+Outputs: busy=(state is A), done=(state is D); invalid => both 0.
+Variant B: I=00, A=01, D=10, invalid 11.
+Variant H: I=001, A=010, D=100, all other codes invalid.
+Host checks cover all binary codes and inputs. X/Z behavior is unspecified.
+This pseudocode is independent of any API or synthesis tool.

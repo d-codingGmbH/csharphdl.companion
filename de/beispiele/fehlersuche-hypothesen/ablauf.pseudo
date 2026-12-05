@@ -1,0 +1,17 @@
+PSEUDOCODE EX-063 -- Diagnoseexperimente am Hostmodell ohne ausführbare C#-HDL-Syntax
+Beginne die Phasen- und Datenexperimente mit pending=0. Der ungültige Datenwert ist unbestimmt.
+Biete an einer Flanke das Eingangswort 12 mit valid=1 und reset=0 an. Der Empfänger setzt ready=1.
+Protokolliere out_valid vor der Flanke. Vergleiche out_data nur bei gültigem Ausgang.
+Der korrekte Kandidat speichert 12 XOR FF = ED, der fehlerhafte verwendet 12 XOR FE = EC.
+Vergleiche bei gültigem Ausgang nach der Aktualisierung und der vereinbarten Signalausbreitung.
+Die Beobachtung vor der Flanke und die Beobachtung des stabilen Zustands sind abstrakte Zeitpunkte.
+Sie setzen weder einen bestimmten Simulator-Scheduler noch eine bestimmte Sprach-API voraus.
+
+Beginne den Fall reset-monitor mit pending=1 und data=ED. Eine zuvor angenommene Eingabe 12 erklärt diesen Zustand.
+Setze an einer Flanke reset=1, in_valid=1, in_data=34 und out_ready=1.
+Die Referenz zählt 0/0 Transfers und setzt pending auf 0, da Reset Vorrang hat.
+Der fehlerhafte Monitor ignoriert Reset und zählt fälschlich 1/1 Eingangs- und Ausgangstransfers.
+Der gespeicherte Datenwert ist nach dem Reset ungültig und begründet keinen Ausgangstransfer.
+
+Prüfe für jeden Fall genau die separat festgelegten Sollwerte. Zeichne die drei
+Falldefinitionen auf und spiele sie mit demselben Profil und denselben Anfangsannahmen erneut ab.

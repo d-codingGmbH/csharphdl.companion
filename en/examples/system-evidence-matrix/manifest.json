@@ -1,0 +1,12 @@
+{
+  "description": "Example verification plan. All checks are planned. No EDA tools or hardware tests have been run.",
+  "current": {"system": "demo-system-v1", "profile": "demo-profile-v1"},
+  "checks": [
+    {"requirement": "SYS-FUN", "scenario": "Verify FIFO ordering during simultaneous input and output transfers", "role": "Functional verification team", "category": "function", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-RST", "scenario": "Verify that reset discards pending values", "role": "Functional verification team", "category": "reset", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-CDC", "scenario": "Review the clock-domain map and the crossing between domains", "role": "Clock-domain crossing reviewer", "category": "cdc", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-ANA", "scenario": "Review the optional analog front end and its sampling contract", "role": "Mixed-signal reviewer", "category": "analog", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-FPGA", "scenario": "Check the target profile and implementation", "role": "Implementation team", "category": "fpga", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null},
+    {"requirement": "SYS-TIM", "scenario": "Analyze the clock path and the ready path", "role": "Timing reviewer", "category": "timing", "status": "planned", "inputs": {"system": "demo-system-v1", "profile": "demo-profile-v1"}, "evidence": null}
+  ]
+}

@@ -1,0 +1,30 @@
+// EX-053: LP-01-Lehrvertrag. Sprachneutraler Pseudocode, kein C# HDL.
+// IF-03: gemeinsame steigende Flanke, Reset synchron und aktiv bei 1.
+// Zustand vor der Flanke: pending (1 Bit), data (8 Bit).
+// Ohne wirksame Resetflanke ist pending nicht als leer vorausgesetzt.
+input reset, in_valid, in_data[8], out_ready
+output in_ready, out_valid, out_data[8]
+
+// Kombinatorische Ausgaenge aus altem Zustand und aktuellen Eingaben:
+out_valid := pending
+out_data  := data                    // Nutzwert nur bei out_valid = 1
+in_ready  := (NOT pending) OR out_ready
+
+// IF-01 / IF-02: Ereignisse beziehen sich auf Werte vor der Flanke.
+take_in  := (NOT reset) AND in_valid AND in_ready
+take_out := (NOT reset) AND out_valid AND out_ready
+
+// Parallel definierte Folgezustaende; Daten ohne Aenderung als Default.
+next_pending := pending
+next_data := data
+if reset:
+    next_pending := 0                // R05: Abbruch, keine Transfers
+else if take_in:
+    next_pending := 1                // auch wenn take_out gleichzeitig 1 ist
+    next_data := in_data XOR 11111111  // R01: genau acht Bits
+else if take_out:
+    next_pending := 0                // R02: altes Wort allein abgegeben
+
+// Voll + !out_ready: in_ready=0, keine Transfers, Daten halten (R03).
+// Voll + out_ready + in_valid: altes data geht aus; neues wird gespeichert (R04).
+// Leer: out_valid=0, deshalb kein Durchreichen in derselben Flanke (R06).

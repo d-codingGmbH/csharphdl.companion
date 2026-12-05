@@ -1,0 +1,14 @@
+# Fictional teaching contract in pseudocode, independent of the executable C# HDL API.
+# q is a FIFO with capacity two. All actions use the same clock.
+out_valid = length(q) > 0
+in_ready = length(q) < 2 or out_ready
+input_transfer = not reset and in_valid and in_ready
+output_transfer = not reset and out_valid and out_ready
+
+on rising_edge:
+    if reset:
+        q.clear_valid_entries() # no need to clear the storage bits
+    else:
+        if output_transfer: deliver(q.remove_oldest())
+        if input_transfer: q.append(in_data XOR FF)
+# An empty output has no valid data word and no fall-through path.

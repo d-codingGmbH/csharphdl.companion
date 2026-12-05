@@ -1,0 +1,1010 @@
+{
+  "cases": [
+    {
+      "name": "x0 immutable",
+      "actions": [
+        {
+          "op": "read",
+          "address": 0
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 0,
+          "data": 3735928559
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 0
+        },
+        {
+          "op": "read",
+          "address": 1
+        }
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "read before and after write edge",
+      "actions": [
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 5,
+          "data": 287454020
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 5,
+          "data": 2864434397
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 5
+        }
+      ],
+      "expected": [
+        0,
+        0,
+        287454020,
+        287454020,
+        2864434397
+      ]
+    },
+    {
+      "name": "disabled write holds value",
+      "actions": [
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 7,
+          "data": 85
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": false,
+          "destination": 7,
+          "data": 170
+        },
+        {
+          "op": "read",
+          "address": 7
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 7
+        }
+      ],
+      "expected": [
+        85,
+        85
+      ]
+    },
+    {
+      "name": "independent register addresses",
+      "actions": [
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 3,
+          "data": 4660
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 12,
+          "data": 43981
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 3
+        },
+        {
+          "op": "read",
+          "address": 12
+        },
+        {
+          "op": "read",
+          "address": 1
+        }
+      ],
+      "expected": [
+        4660,
+        43981,
+        0
+      ]
+    },
+    {
+      "name": "reset wins write and clears independent values",
+      "actions": [
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 1,
+          "data": 1
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 31,
+          "data": 31
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 5,
+          "data": 99
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 1
+        },
+        {
+          "op": "read",
+          "address": 31
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "drive",
+          "reset": true,
+          "enable": true,
+          "destination": 5,
+          "data": 77
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 1
+        },
+        {
+          "op": "read",
+          "address": 31
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "read",
+          "address": 0
+        }
+      ],
+      "expected": [
+        1,
+        31,
+        99,
+        99,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "full 32-bit words",
+      "actions": [
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 1,
+          "data": 4294967295
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 31,
+          "data": 2147483648
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 1
+        },
+        {
+          "op": "read",
+          "address": 31
+        },
+        {
+          "op": "read",
+          "address": 0
+        }
+      ],
+      "expected": [
+        4294967295,
+        2147483648,
+        0
+      ]
+    },
+    {
+      "name": "all 32 register addresses and reset",
+      "actions": [
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 1,
+          "data": 16843009
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 2,
+          "data": 33686018
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 3,
+          "data": 50529027
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 4,
+          "data": 67372036
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 5,
+          "data": 84215045
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 6,
+          "data": 101058054
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 7,
+          "data": 117901063
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 8,
+          "data": 134744072
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 9,
+          "data": 151587081
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 10,
+          "data": 168430090
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 11,
+          "data": 185273099
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 12,
+          "data": 202116108
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 13,
+          "data": 218959117
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 14,
+          "data": 235802126
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 15,
+          "data": 252645135
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 16,
+          "data": 269488144
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 17,
+          "data": 286331153
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 18,
+          "data": 303174162
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 19,
+          "data": 320017171
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 20,
+          "data": 336860180
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 21,
+          "data": 353703189
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 22,
+          "data": 370546198
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 23,
+          "data": 387389207
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 24,
+          "data": 404232216
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 25,
+          "data": 421075225
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 26,
+          "data": 437918234
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 27,
+          "data": 454761243
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 28,
+          "data": 471604252
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 29,
+          "data": 488447261
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 30,
+          "data": 505290270
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "drive",
+          "reset": false,
+          "enable": true,
+          "destination": 31,
+          "data": 522133279
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 0
+        },
+        {
+          "op": "read",
+          "address": 1
+        },
+        {
+          "op": "read",
+          "address": 2
+        },
+        {
+          "op": "read",
+          "address": 3
+        },
+        {
+          "op": "read",
+          "address": 4
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "read",
+          "address": 6
+        },
+        {
+          "op": "read",
+          "address": 7
+        },
+        {
+          "op": "read",
+          "address": 8
+        },
+        {
+          "op": "read",
+          "address": 9
+        },
+        {
+          "op": "read",
+          "address": 10
+        },
+        {
+          "op": "read",
+          "address": 11
+        },
+        {
+          "op": "read",
+          "address": 12
+        },
+        {
+          "op": "read",
+          "address": 13
+        },
+        {
+          "op": "read",
+          "address": 14
+        },
+        {
+          "op": "read",
+          "address": 15
+        },
+        {
+          "op": "read",
+          "address": 16
+        },
+        {
+          "op": "read",
+          "address": 17
+        },
+        {
+          "op": "read",
+          "address": 18
+        },
+        {
+          "op": "read",
+          "address": 19
+        },
+        {
+          "op": "read",
+          "address": 20
+        },
+        {
+          "op": "read",
+          "address": 21
+        },
+        {
+          "op": "read",
+          "address": 22
+        },
+        {
+          "op": "read",
+          "address": 23
+        },
+        {
+          "op": "read",
+          "address": 24
+        },
+        {
+          "op": "read",
+          "address": 25
+        },
+        {
+          "op": "read",
+          "address": 26
+        },
+        {
+          "op": "read",
+          "address": 27
+        },
+        {
+          "op": "read",
+          "address": 28
+        },
+        {
+          "op": "read",
+          "address": 29
+        },
+        {
+          "op": "read",
+          "address": 30
+        },
+        {
+          "op": "read",
+          "address": 31
+        },
+        {
+          "op": "drive",
+          "reset": true,
+          "enable": false,
+          "destination": 0,
+          "data": 0
+        },
+        {
+          "op": "edge"
+        },
+        {
+          "op": "read",
+          "address": 0
+        },
+        {
+          "op": "read",
+          "address": 1
+        },
+        {
+          "op": "read",
+          "address": 2
+        },
+        {
+          "op": "read",
+          "address": 3
+        },
+        {
+          "op": "read",
+          "address": 4
+        },
+        {
+          "op": "read",
+          "address": 5
+        },
+        {
+          "op": "read",
+          "address": 6
+        },
+        {
+          "op": "read",
+          "address": 7
+        },
+        {
+          "op": "read",
+          "address": 8
+        },
+        {
+          "op": "read",
+          "address": 9
+        },
+        {
+          "op": "read",
+          "address": 10
+        },
+        {
+          "op": "read",
+          "address": 11
+        },
+        {
+          "op": "read",
+          "address": 12
+        },
+        {
+          "op": "read",
+          "address": 13
+        },
+        {
+          "op": "read",
+          "address": 14
+        },
+        {
+          "op": "read",
+          "address": 15
+        },
+        {
+          "op": "read",
+          "address": 16
+        },
+        {
+          "op": "read",
+          "address": 17
+        },
+        {
+          "op": "read",
+          "address": 18
+        },
+        {
+          "op": "read",
+          "address": 19
+        },
+        {
+          "op": "read",
+          "address": 20
+        },
+        {
+          "op": "read",
+          "address": 21
+        },
+        {
+          "op": "read",
+          "address": 22
+        },
+        {
+          "op": "read",
+          "address": 23
+        },
+        {
+          "op": "read",
+          "address": 24
+        },
+        {
+          "op": "read",
+          "address": 25
+        },
+        {
+          "op": "read",
+          "address": 26
+        },
+        {
+          "op": "read",
+          "address": 27
+        },
+        {
+          "op": "read",
+          "address": 28
+        },
+        {
+          "op": "read",
+          "address": 29
+        },
+        {
+          "op": "read",
+          "address": 30
+        },
+        {
+          "op": "read",
+          "address": 31
+        }
+      ],
+      "expected": [
+        0,
+        16843009,
+        33686018,
+        50529027,
+        67372036,
+        84215045,
+        101058054,
+        117901063,
+        134744072,
+        151587081,
+        168430090,
+        185273099,
+        202116108,
+        218959117,
+        235802126,
+        252645135,
+        269488144,
+        286331153,
+        303174162,
+        320017171,
+        336860180,
+        353703189,
+        370546198,
+        387389207,
+        404232216,
+        421075225,
+        437918234,
+        454761243,
+        471604252,
+        488447261,
+        505290270,
+        522133279,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "mutations": [
+    {
+      "fault": "writable_x0",
+      "case": "x0 immutable",
+      "wrong": [
+        0,
+        3735928559,
+        0
+      ]
+    },
+    {
+      "fault": "combinational_bypass",
+      "case": "read before and after write edge",
+      "wrong": [
+        0,
+        287454020,
+        287454020,
+        2864434397,
+        2864434397
+      ]
+    },
+    {
+      "fault": "ignore_enable",
+      "case": "disabled write holds value",
+      "wrong": [
+        85,
+        170
+      ]
+    },
+    {
+      "fault": "aliased_address",
+      "case": "independent register addresses",
+      "wrong": [
+        43981,
+        0,
+        0
+      ]
+    },
+    {
+      "fault": "write_over_reset",
+      "case": "reset wins write and clears independent values",
+      "wrong": [
+        1,
+        31,
+        99,
+        99,
+        0,
+        0,
+        77,
+        0
+      ]
+    },
+    {
+      "fault": "partial_reset",
+      "case": "reset wins write and clears independent values",
+      "wrong": [
+        1,
+        31,
+        99,
+        99,
+        0,
+        31,
+        99,
+        0
+      ]
+    }
+  ]
+}

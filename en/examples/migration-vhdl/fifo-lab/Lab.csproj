@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Practice Condition="'$(Practice)' == '' and Exists('../../practical-listings/Runner')">../../practical-listings</Practice>
+    <Practice Condition="'$(Practice)' == ''">../../praxis-listings</Practice>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Host.cs" />
+    <Compile Include="Boundary.cs" />
+    <Compile Include="$(Practice)/Runner/Design.cs" Link="Design.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CSharpHDL.Abstractions" />
+    <PackageReference Include="CSharpHDL.Generators" />
+    <PackageReference Include="CSharpHDL.Model" />
+    <PackageReference Include="CSharpHDL.Runtime" />
+    <PackageReference Include="CSharpHDL.Verilog" />
+    <PackageReference Include="CSharpHDL.Vhdl" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+  </ItemGroup>
+</Project>

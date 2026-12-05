@@ -1,0 +1,10 @@
+# Fictional scan comparison on the rising edge, with one bit each for q0 and q1.
+# Synchronous reset takes priority in both the specification and the candidate.
+normal_spec(reset, d0, d1):
+    if reset: q0, q1 = 0, 0
+    else:     q0, q1 = d0, d1
+scan_candidate(reset, scan_enable, scan_in, d0, d1):
+    if reset:             q0, q1 = 0, 0
+    else if scan_enable:  q0, q1 = scan_in, pre_edge(q0)
+    else:                 q0, q1 = d0, d1
+scan_out = pre_edge(q1)  # sampled on the shift edge

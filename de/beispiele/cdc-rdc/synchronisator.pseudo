@@ -1,0 +1,12 @@
+// EX-027: Pseudocode zur Veranschaulichung einer Synchronisierung.
+// Beide Stufen übernehmen einen Ein-Bit-Pegel und gehören zur Zieltaktdomäne.
+// Beide Stufen beginnen bei 0. Die Verteilung und die Freigabe des Resets sind eigene Entwurfsaufgaben.
+bei steigender Flanke des Zieltakts:
+    next_stage1 = asynchronous_level
+    next_stage2 = old_stage1
+    stage1 = next_stage1
+    stage2 = next_stage2
+
+// Der Empfänger liest stage2 in der Zieltaktdomäne.
+// Ein Impuls, der kürzer als das Abtastintervall ist, kann unbemerkt bleiben.
+// Metastabilität, MTBF, Timing und die Abnahme der Hardware erfordern eigene Untersuchungen.

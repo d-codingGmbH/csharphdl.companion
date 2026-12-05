@@ -1,0 +1,32 @@
+# MMIO-1: fachlicher Pseudocode; kein C#-HDL-API und kein standardisierter Bus.
+# Synchroner Reset ist zwischen CPU, Adapter und LP-01 koordiniert.
+PRE_EDGE:
+    bus_valid_effective = master_valid AND armed AND NOT reset
+    decode request and permitted mask/direction
+    out_ready = bus_valid_effective AND request_is_OUTPUT_read
+    in_ready = NOT lp_full OR out_ready
+    in_valid = bus_valid_effective AND request_is_INPUT_write
+    ready = bus_valid_effective AND (request_is_error OR STATUS_or_EVENTS_request OR
+            (request_is_INPUT_write AND in_ready) OR
+            (request_is_OUTPUT_read AND lp_full))
+    accepted = bus_valid_effective AND ready
+    # OUTPUT and EVENTS read pre-edge state; inactive lanes read as zero.
+    response = selected_read_data OR error
+ON_RISING_EDGE:
+    IF reset:
+        armed = false; lp_full = false; event_sticky = false
+    ELSE:
+        IF NOT master_valid: armed = true
+        IF accepted:
+            armed = false
+            IF request_is_error: REPORT_ERROR_WITHOUT_REQUEST_SIDE_EFFECT
+            ELSE IF request_is_INPUT_write:
+                lp_data = LOW8(write_data) XOR FF; lp_full = true
+            ELSE IF request_is_OUTPUT_read:
+                DELIVER_RESPONSE_EVEN_IF_DESTINATION_IS_X0
+                lp_full = false
+            ELSE IF request_is_EVENTS_write AND mask_lane0 AND write_data_bit0:
+                event_sticky = false
+        IF event_in: event_sticky = true  # hardware set wins over software clear
+# The sender holds fields unchanged while stalled and inserts valid=0 at an edge
+# after every acceptance. Core prechecks alignment before issuing any request.

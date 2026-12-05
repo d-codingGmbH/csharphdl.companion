@@ -1,0 +1,17 @@
+PSEUDOCODE EX-008 - Modell eines Zustandsautomaten, kein C# HDL
+state[2]: IDLE=00, BUSY=01, DONE=10, INVALID=11
+Eingänge: reset, req, finish, ack (binär, an der steigenden Flanke stabil)
+reset wirkt synchron und ist bei hohem Pegel aktiv
+
+Ausgänge bei stabilem Zustand:
+    ready := 1 wenn state = IDLE, sonst 0
+    valid := 1 wenn state = DONE, sonst 0
+
+an jeder steigenden Flanke:
+    wenn reset = 1: Folgezustand := IDLE
+    sonst:
+        je nach state:
+            IDLE: Folgezustand := BUSY wenn req = 1, sonst IDLE
+            BUSY: Folgezustand := DONE wenn finish = 1, sonst BUSY
+            DONE: Folgezustand := IDLE wenn ack = 1, sonst DONE
+            INVALID: Folgezustand := IDLE

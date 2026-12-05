@@ -1,0 +1,17 @@
+[
+  {
+    "id": "EX-142",
+    "source": "applied-listings/Runner/Converters.cs",
+    "kind": "executable-host-listing"
+  },
+  {
+    "id": "EX-143",
+    "source": "applied-listings/netlist.py",
+    "kind": "executable-eda-adapter"
+  },
+  {
+    "id": "EX-144",
+    "source": "applied-listings/Runner/MixedTraceExample.cs",
+    "kind": "executable-trace-adapter"
+  }
+]

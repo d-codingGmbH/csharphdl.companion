@@ -1,0 +1,17 @@
+PSEUDOCODE EX-063 -- conceptual host experiment; not executable C# HDL
+For phase and data experiments begin with pending=0 and unspecified invalid data.
+Offer input 12 with valid=1, reset=0, receiver ready=1 at one edge.
+Record pre-edge out_valid; never compare invalid out_data.
+Normal candidate stores 12 XOR FF = ED; faulty candidate uses 12 XOR FE = EC.
+After the functional update and agreed propagation, compare a valid output.
+The observation before the edge and the stable observation are abstract,
+not a concrete simulator scheduler or language API.
+
+For reset-monitor begin with pending=1, data=ED, justified by a prior input 12.
+At one edge set reset=1, in_valid=1, in_data=34 and out_ready=1.
+Reference transfers are 0/0 and next pending is 0 because reset has priority.
+Faulty monitor omits reset, incorrectly counts input/output transfers as 1/1.
+The stored data after reset is invalid and not an output transaction.
+
+Check exactly these separate expected results; record and replay the three
+case definitions, preserving profile and initial assumptions.

@@ -1,0 +1,728 @@
+[
+  {
+    "id": "EX-002",
+    "source": "grundlagen/Hardware.cs",
+    "model": "Book.EX002.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "grundlagen/multiplexer.pseudo"
+    ]
+  },
+  {
+    "id": "EX-004",
+    "source": "werte/Hardware.cs",
+    "model": "Book.EX004.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "werte/werte.pseudo"
+    ]
+  },
+  {
+    "id": "EX-005",
+    "source": "prozesse/Hardware.cs",
+    "model": "Book.EX005.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "prozesse/registertausch.pseudo"
+    ]
+  },
+  {
+    "id": "EX-006",
+    "source": "rtl-kombinatorik/Hardware.cs",
+    "model": "Book.EX006.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-kombinatorik/datenweg.pseudo"
+    ]
+  },
+  {
+    "id": "EX-007",
+    "source": "rtl-register/Hardware.cs",
+    "model": "Book.EX007.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-register/zaehler.pseudo"
+    ]
+  },
+  {
+    "id": "EX-008",
+    "source": "rtl-fsm/Hardware.cs",
+    "model": "Book.EX008.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-fsm/steuerung.pseudo"
+    ]
+  },
+  {
+    "id": "LP-01",
+    "source": "lehrprojekt/Hardware.cs",
+    "model": "Book.LP01.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "lehrprojekt/basis.pseudo"
+    ]
+  },
+  {
+    "id": "EX-034",
+    "source": "boolesche-logik/Hardware.cs",
+    "model": "Book.EX034.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "boolesche-logik/funktionen.pseudo"
+    ]
+  },
+  {
+    "id": "EX-032",
+    "source": "lichtsteuerung/Hardware.cs",
+    "model": "Book.EX032.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "lichtsteuerung/steuerung.pseudo"
+    ]
+  },
+  {
+    "id": "EX-033",
+    "source": "zahlendarstellung/Hardware.cs",
+    "model": "Book.EX033.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "zahlendarstellung/addierer.pseudo",
+      "zahlendarstellung/adder-en.pseudo"
+    ]
+  },
+  {
+    "id": "EX-042",
+    "source": "register-uebergaenge/Hardware.cs",
+    "model": "Book.EX042.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "register-uebergaenge/uebergaenge.pseudo"
+    ]
+  },
+  {
+    "id": "EX-049",
+    "source": "rtl-fsm-ablauf/Hardware.cs",
+    "model": "Book.EX049.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-fsm-ablauf/steuerung.pseudo"
+    ]
+  },
+  {
+    "id": "EX-052",
+    "source": "rtl-kodierungen/Hardware.cs",
+    "model": "Book.EX052.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-kodierungen/kodierung.pseudo"
+    ]
+  },
+  {
+    "id": "EX-108",
+    "source": "uebungsfall-integriert/Hardware.cs",
+    "model": "Book.EX108.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "uebungsfall-integriert/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-047",
+    "source": "rtl-pipeline-entwurf/Hardware.cs",
+    "model": "Book.EX047.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-pipeline-entwurf/pipeline.pseudo"
+    ]
+  },
+  {
+    "id": "EX-081",
+    "source": "vhdl-pipeline-vertieft/Hardware.cs",
+    "model": "Book.EX081.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "vhdl-pipeline-vertieft/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-085",
+    "source": "verilog-pipeline-vertieft/Hardware.cs",
+    "model": "Book.EX085.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "verilog-pipeline-vertieft/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-027",
+    "source": "cdc-rdc/Hardware.cs",
+    "model": "Book.EX027.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "cdc-rdc/synchronisator.pseudo"
+    ]
+  },
+  {
+    "id": "EX-080",
+    "source": "asic-scan-aequivalenz/Hardware.cs",
+    "model": "Book.EX080.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "asic-scan-aequivalenz/modell.pseudo"
+    ]
+  },
+  {
+    "id": "EX-043",
+    "source": "zuordnungen/Hardware.cs",
+    "model": "Book.EX043.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "zuordnungen/zuordnungen.pseudo"
+    ]
+  },
+  {
+    "id": "EX-088",
+    "source": "verilog-vierwert-vergleich/Hardware.cs",
+    "model": "Book.EX088.Hardware",
+    "profile": "m31-v1",
+    "old": [
+      "verilog-vierwert-vergleich/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-009",
+    "source": "rtl-muster/Hardware.cs",
+    "model": "Book.EX009.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-muster/breite.pseudo"
+    ]
+  },
+  {
+    "id": "EX-036",
+    "source": "takt-zustand/Hardware.cs",
+    "model": "Book.EX036.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "takt-zustand/transition.pseudo"
+    ]
+  },
+  {
+    "id": "EX-010",
+    "source": "simulation/Hardware.cs",
+    "model": "Book.EX010.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "simulation/ereignisfolge.pseudo"
+    ]
+  },
+  {
+    "id": "EX-057",
+    "source": "simulation-ereignisse-vertieft/Hardware.cs",
+    "model": "Book.EX057.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "simulation-ereignisse-vertieft/modell.pseudo"
+    ]
+  },
+  {
+    "id": "EX-072",
+    "source": "synthese-annahmen/Hardware.cs",
+    "model": "Book.EX072.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "synthese-annahmen/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-071",
+    "source": "synthese-optimierung/Hardware.cs",
+    "model": "Book.EX071.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "synthese-optimierung/modell.pseudo"
+    ]
+  },
+  {
+    "id": "EX-048",
+    "source": "rtl-saettigung/Hardware.cs",
+    "model": "Book.EX048.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rtl-saettigung/saettigung.pseudo",
+      "rtl-saettigung/saturation-en.pseudo"
+    ]
+  },
+  {
+    "id": "EX-084",
+    "source": "vhdl-bitabbildung/Hardware.cs",
+    "model": "Book.EX084.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "vhdl-bitabbildung/abbildung.pseudo"
+    ]
+  },
+  {
+    "id": "EX-087",
+    "source": "verilog-breiten-vertieft/Hardware.cs",
+    "model": "Book.EX087.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "verilog-breiten-vertieft/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-127",
+    "source": "mmio-w1c-referenz/Hardware.cs",
+    "model": "Book.EX127.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "mmio-w1c-referenz/events.pseudo"
+    ]
+  },
+  {
+    "id": "EX-101",
+    "source": "gesamtsystem-datenfluss-vertieft/Hardware.cs",
+    "model": "Book.EX101.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "gesamtsystem-datenfluss-vertieft/system.pseudo"
+    ]
+  },
+  {
+    "id": "EX-003",
+    "source": "struktur/Hardware.cs",
+    "model": "Book.EX003.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "struktur/hierarchie.pseudo"
+    ]
+  },
+  {
+    "id": "EX-109",
+    "source": "generate-kanalbank/Hardware.cs",
+    "model": "Book.EX109.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "generate-kanalbank/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-041",
+    "source": "vierwert-auflosung/Hardware.cs",
+    "model": "Book.EX041.Hardware",
+    "profile": "m31-v1",
+    "old": [
+      "vierwert-auflosung/auflosung.pseudo"
+    ]
+  },
+  {
+    "id": "EX-110",
+    "source": "neunwert-aufloesung/Hardware.cs",
+    "model": "Book.EX110.Hardware",
+    "profile": "m31-v1",
+    "old": [
+      "neunwert-aufloesung/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-113",
+    "source": "mehrtreiber-referenz/Hardware.cs",
+    "model": "Book.EX113.Hardware",
+    "profile": "m31-v1",
+    "old": [
+      "mehrtreiber-referenz/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-045",
+    "source": "rtl-kombinatorik-entwurf/Hardware.cs",
+    "model": "Book.EX045.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-kombinatorik-entwurf/entwurf.pseudo"
+    ]
+  },
+  {
+    "id": "EX-046",
+    "source": "rtl-zaehler-entwurf/Hardware.cs",
+    "model": "Book.EX046.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "rtl-zaehler-entwurf/zaehler.pseudo"
+    ]
+  },
+  {
+    "id": "EX-051",
+    "source": "rtl-parameter-robust/Hardware.cs",
+    "model": "Book.EX051.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rtl-parameter-robust/auswahl.pseudo"
+    ]
+  },
+  {
+    "id": "EX-094",
+    "source": "speicher-kollision-maskiert/Hardware.cs",
+    "model": "Book.EX094.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "speicher-kollision-maskiert/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-050",
+    "source": "rtl-speicher-vertraege/Hardware.cs",
+    "model": "Book.EX050.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rtl-speicher-vertraege/speicher.pseudo"
+    ]
+  },
+  {
+    "id": "EX-119",
+    "source": "rv32i-immediate-referenz/Hardware.cs",
+    "model": "Book.EX119.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rv32i-immediate-referenz/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-117",
+    "source": "rv32i-registersatz/Hardware.cs",
+    "model": "Book.EX117.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rv32i-registersatz/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-116",
+    "source": "rv32i-alu/Hardware.cs",
+    "model": "Book.EX116.Hardware",
+    "profile": "m17-v1",
+    "old": []
+  },
+  {
+    "id": "EX-031",
+    "source": "gesamtsystem-datenfluss-vertieft/Hardware.cs",
+    "model": "Book.EX101.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "gesamtsystem/system.pseudo"
+    ]
+  },
+  {
+    "id": "EX-112",
+    "source": "generate-mehrkanal-referenz/Hardware.cs",
+    "model": "Book.EX112.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "generate-mehrkanal-referenz/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-028",
+    "source": "speicher/Hardware.cs",
+    "model": "Book.EX028.Hardware",
+    "profile": "m16-v1",
+    "old": [
+      "speicher/speicher.pseudo"
+    ]
+  },
+  {
+    "id": "EX-104",
+    "source": "puffer-kaskade-vertrag/Hardware.cs",
+    "model": "Book.EX104.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "puffer-kaskade-vertrag/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-066",
+    "source": "formal-induktion/Hardware.cs",
+    "model": "Book.EX066.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "formal-induktion/modell.pseudo"
+    ]
+  },
+  {
+    "id": "EX-029",
+    "source": "lehrprojekt/Hardware.cs",
+    "model": "Book.LP01.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "protokolle/ablauf.pseudo"
+    ]
+  },
+  {
+    "id": "EX-053",
+    "source": "lehrprojekt/Hardware.cs",
+    "model": "Book.LP01.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "lp-architektur/architektur.pseudo"
+    ]
+  },
+  {
+    "id": "EX-054",
+    "source": "lehrprojekt/Hardware.cs",
+    "model": "Book.LP01.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "lp-transferspuren/spur.pseudo"
+    ]
+  },
+  {
+    "id": "EX-089",
+    "source": "lehrprojekt/Hardware.cs",
+    "model": "Book.LP01.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "migration-drei-wege/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-023",
+    "source": "vhdl-pipeline-vertieft/Hardware.cs",
+    "model": "Book.EX081.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "migration-vhdl/migration.pseudo"
+    ]
+  },
+  {
+    "id": "EX-024",
+    "source": "verilog-pipeline-vertieft/Hardware.cs",
+    "model": "Book.EX085.Hardware",
+    "profile": "m15-v1",
+    "old": [
+      "migration-verilog/migration.pseudo"
+    ]
+  },
+  {
+    "id": "EX-040",
+    "source": "werte-breiten/Hardware.cs",
+    "model": "Book.EX040.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "werte-breiten/werte-breiten.pseudo"
+    ]
+  },
+  {
+    "id": "EX-037",
+    "source": "zeitverhalten/Hardware.cs",
+    "model": "Book.EX037.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "zeitverhalten/takt-und-puffer.pseudo"
+    ]
+  },
+  {
+    "id": "EX-065",
+    "source": "formal-erreichbarkeit/Hardware.cs",
+    "model": "Book.EX065.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "formal-erreichbarkeit/modell.pseudo"
+    ]
+  },
+  {
+    "id": "EX-106",
+    "source": "referenz-kanalabbildung/Hardware.cs",
+    "model": "Book.EX106.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "referenz-kanalabbildung/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-070",
+    "source": "synthese-strukturvarianten/Hardware.cs",
+    "model": "Book.EX070.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "synthese-strukturvarianten/speicher.pseudo"
+    ]
+  },
+  {
+    "id": "EX-017",
+    "source": "synthese/Hardware.cs",
+    "model": "Book.EX017.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "synthese/export.pseudo"
+    ]
+  },
+  {
+    "id": "EX-118",
+    "source": "rv32i-dekoder/Hardware.cs",
+    "model": "Book.EX118.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rv32i-dekoder/dekodierung.pseudo"
+    ]
+  },
+  {
+    "id": "EX-125",
+    "source": "rv32i-fence-ordnung/Hardware.cs",
+    "model": "Book.EX125.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rv32i-fence-ordnung/ordnung.pseudo"
+    ]
+  },
+  {
+    "id": "EX-039",
+    "source": "hierarchie/Hardware.cs",
+    "model": "Book.EX039.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "hierarchie/kanalbank.pseudo"
+    ]
+  },
+  {
+    "id": "EX-093",
+    "source": "cdc-handshake-vertieft/Hardware.cs",
+    "model": "Book.EX093.Hardware",
+    "profile": "m30-v1",
+    "old": [
+      "cdc-handshake-vertieft/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-095",
+    "source": "async-fifo-prinzip/Hardware.cs",
+    "model": "Book.EX095.Hardware",
+    "profile": "m30-v1",
+    "old": [
+      "async-fifo-prinzip/vertrag.pseudo"
+    ]
+  },
+  {
+    "id": "EX-121",
+    "source": "rv32i-kontrollfluss-referenz/Hardware.cs",
+    "model": "Book.EX121.Hardware",
+    "profile": "m17-v1",
+    "old": [],
+    "specification": "rv32i-kontrollfluss-referenz/vertrag.pseudo",
+    "coverage": "native combinational component; architectural commit and bus execution remain integration contracts"
+  },
+  {
+    "id": "EX-122",
+    "source": "rv32i-byte-lanes/Hardware.cs",
+    "model": "Book.EX122.Hardware",
+    "profile": "m17-v1",
+    "old": [],
+    "specification": "rv32i-byte-lanes/zugriff.pseudo",
+    "coverage": "native combinational component; architectural commit and bus execution remain integration contracts"
+  },
+  {
+    "id": "EX-120",
+    "source": "rv32i-kern/Controller.cs",
+    "model": "Book.LP02.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "rv32i-steuerwerk/steuerwerk.pseudo",
+      "rv32i-kontrollfluss-referenz/vertrag.pseudo",
+      "rv32i-byte-lanes/zugriff.pseudo",
+      "rv32i-trap-abdeckung/trap.pseudo"
+    ],
+    "runner": "rv32i-kern",
+    "group": "core"
+  },
+  {
+    "id": "EX-126",
+    "source": "rv32i-kern/SystemBus.cs",
+    "model": "Book.LP02.SystemBus",
+    "profile": "m17-v1",
+    "old": [
+      "lp02-lp01-mmio/adapter.pseudo"
+    ],
+    "runner": "rv32i-kern",
+    "group": "bus"
+  },
+  {
+    "id": "EX-128",
+    "source": "rv32i-kern/Hardware.cs",
+    "model": "Book.LP02.Hardware",
+    "profile": "m17-v1",
+    "old": [],
+    "runner": "rv32i-kern",
+    "group": "book"
+  },
+  {
+    "id": "EX-035",
+    "source": "festkomma/Hardware.cs",
+    "model": "Book.FixedPoint.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "festkomma/sensor.pseudo"
+    ],
+    "runner": "praxis-listings",
+    "group": "fixed"
+  },
+  {
+    "id": "EX-022",
+    "source": "fremd-ip/Hardware.cs",
+    "model": "Book.Foreign.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "fremd-ip/wrapper.pseudo"
+    ],
+    "runner": "praxis-listings",
+    "group": "foreign"
+  },
+  {
+    "id": "EX-082",
+    "source": "fremd-ip/Hardware.cs",
+    "model": "Book.Foreign.Hardware",
+    "profile": "m17-v1",
+    "old": [
+      "fremd-ip-bindung/quellvertrag.pseudo"
+    ],
+    "runner": "praxis-listings",
+    "group": "foreign"
+  },
+  {
+    "id": "EX-111",
+    "source": "praxis-listings/Target.cs",
+    "model": "Book.MigrationCopy.Hardware",
+    "profile": "m17-v1",
+    "old": [],
+    "runner": "praxis-listings",
+    "group": "generate"
+  },
+  {
+    "id": "EX-096",
+    "source": "resetfreigabe-domains/Hardware.cs",
+    "model": "Book.ResetRelease.Hardware",
+    "profile": "async-register-reset-v1",
+    "old": [
+      "resetfreigabe-domains/ablauf.pseudo"
+    ],
+    "runner": "aktuelle-listings",
+    "group": "reset"
+  },
+  {
+    "id": "EX-140",
+    "source": "festkomma-api/Hardware.cs",
+    "model": "Book.FixedArithmetic.Hardware",
+    "profile": "fixed-point-v1",
+    "old": [],
+    "runner": "aktuelle-listings",
+    "group": "fixed"
+  },
+  {
+    "id": "EX-141",
+    "source": "wandler-kontrolle/Hardware.cs",
+    "model": "Book.SampledControl.Hardware",
+    "profile": "fixed-point-v1",
+    "old": [],
+    "runner": "aktuelle-listings",
+    "group": "adc"
+  }
+]

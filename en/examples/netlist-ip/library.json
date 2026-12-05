@@ -1,0 +1,12 @@
+{
+  "library": "EX025_FICTIONAL",
+  "cells": {
+    "INV_T1": {
+      "pins": {
+        "I": "input",
+        "Y": "output"
+      },
+      "function": "NOT"
+    }
+  }
+}

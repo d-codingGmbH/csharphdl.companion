@@ -1,0 +1,14 @@
+# EX-079: Lehrablauf, kein C#-HDL-, HDL- oder Werkzeugaufruf.
+# Dateibytes werden in einem temporaeren Verzeichnis erzeugt.
+schreibe fiktive Quelle A, fiktive Netzliste A
+bericht A enthaelt sha256(exakte Bytes von Netzliste A)
+auftrag A enthaelt sha256(exakte Bytes von Quelle, Netzliste und Bericht)
+pruefe Byteidentitaet jedes Artefakts gegen Auftrag A
+pruefe, ob Berichtsbezug gleich sha256(aktueller Netzlistenbytes) ist
+schreibe Netzliste B; behalte Bericht A:
+  alter Auftrag erkennt neue Netzlistenbytes;
+  bei angenommen aktualisierter Netzlistenkennung erkennt die Bindung
+  den alten Bericht separat und lehnt ihn ab
+schreibe neuen Bericht B mit Bindung an B:
+  alter Sollwert fuer den Bericht erkennt neue Berichtsbytes
+# Eine hypothetisch aktualisierte Liste ist noch keine vertrauenswuerdige Freigabe.

@@ -1,0 +1,20 @@
+{
+  "purpose": "Fictional provenance graph; no EDA tool was run",
+  "nodes": {
+    "source-1": {"kind": "source", "inputs": []},
+    "config-A": {"kind": "configuration", "inputs": []},
+    "config-B": {"kind": "configuration", "inputs": []},
+    "exporter-1": {"kind": "exporter", "inputs": []},
+    "synthesizer-1": {"kind": "synthesizer", "inputs": []},
+    "library-1": {"kind": "library", "inputs": []},
+    "constraints-1": {"kind": "constraints", "inputs": []},
+    "elab-A": {"kind": "elaboration", "inputs": ["source-1", "config-A"]},
+    "elab-B": {"kind": "elaboration", "inputs": ["source-1", "config-B"]},
+    "hdl-A": {"kind": "export", "inputs": ["elab-A", "exporter-1"]},
+    "hdl-B": {"kind": "export", "inputs": ["elab-B", "exporter-1"]},
+    "net-A": {"kind": "netlist", "inputs": ["hdl-A", "synthesizer-1", "library-1", "constraints-1"]},
+    "net-B": {"kind": "netlist", "inputs": ["hdl-B", "synthesizer-1", "library-1", "constraints-1"]},
+    "report-A": {"kind": "report", "inputs": ["net-A", "constraints-1"]},
+    "report-B": {"kind": "report", "inputs": ["net-B", "constraints-1"]}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "config": "f1",
+  "description": "LP-02 RV32I with LP-01 and MMIO-1; illustrative source only",
+  "kind": "fictional-design-description",
+  "parents": {},
+  "schema": "ex132-v1"
+}

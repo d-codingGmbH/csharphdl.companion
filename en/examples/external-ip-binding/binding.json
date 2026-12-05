@@ -1,0 +1,54 @@
+{
+  "schema": "book.foreign-binding.v1",
+  "language": "VHDL-2008",
+  "library": "teach_lib",
+  "entity": "xor_generic",
+  "architecture": "rtl",
+  "generics": {
+    "WIDTH": 8
+  },
+  "sourceOrder": [
+    {
+      "path": "external-ip-binding/xor_types.vhd",
+      "sha256": "6b4f2197a1384f2b485600ce397dd3f487150bd5d76db97438c2c5f665d9cbb6"
+    },
+    {
+      "path": "external-ip-binding/xor_generic.vhd",
+      "sha256": "a15c7c0eebeb5781183e6d63bbf38106e4b0af8a23a5d411dc8a61c51afaf0c9"
+    }
+  ],
+  "ports": {
+    "x": {
+      "width": 8,
+      "sourceBitForTargetBit": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "y": {
+      "width": 8,
+      "sourceBitForTargetBit": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "wrapper": "external-ip/Hardware.cs",
+  "connections": [
+    "InData -> ForeignX -> x",
+    "y -> ForeignY -> Data"
+  ],
+  "profile": "book-owned acyclic binary foreign boundary"
+}

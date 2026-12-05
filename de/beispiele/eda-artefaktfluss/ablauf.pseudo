@@ -1,0 +1,8 @@
+# EX-069: Pseudocode für den Artefaktfluss. Alle Kennungen sind fiktiv.
+Wähle source-1, config-A, exporter-1, synthesizer-1, library-1, constraints-1.
+elaborate(source-1, config-A) -> elab-A
+export(elab-A, exporter-1) -> hdl-A
+synthesize(hdl-A, synthesizer-1, library-1, constraints-1) -> net-A
+record(net-A, constraints-1) -> report-A
+# Erzeuge für config-B die Artefakte elab-B, hdl-B, net-B und report-B.
+# Ein über net-B erzeugter Bericht belegt keinen Auftrag, der config-A verwendet.

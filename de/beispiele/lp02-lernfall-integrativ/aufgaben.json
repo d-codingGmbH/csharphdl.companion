@@ -1,0 +1,76 @@
+{
+  "schema": "ex138-assignments-v1",
+  "decode": [
+    {
+      "id": "addi",
+      "word": "03500193",
+      "kind": "I"
+    },
+    {
+      "id": "sb",
+      "word": "00308223",
+      "kind": "S"
+    },
+    {
+      "id": "beq",
+      "word": "FE020CE3",
+      "kind": "B"
+    },
+    {
+      "id": "jal",
+      "word": "008003EF",
+      "kind": "J"
+    }
+  ],
+  "numbers": {
+    "a_u32": "FFFFFFFF",
+    "b_u32": "00000001",
+    "byte": "80"
+  },
+  "control": {
+    "branch_pc": "00000100",
+    "branch_displacement": 2,
+    "jump_pc": "00000100",
+    "jump_displacement": 8,
+    "fetch_target": "00010000",
+    "fetch_jump_pc": "0000FFFC",
+    "fetch_jump_displacement": 4
+  },
+  "lanes": {
+    "address": "10000001",
+    "before_word": "12345678",
+    "write_byte": "80"
+  },
+  "events": {
+    "initial": 1,
+    "write_one": 1,
+    "lane0": true,
+    "set_event": true,
+    "reset": false
+  },
+  "x0": {
+    "destination": 0,
+    "output_before": "CA",
+    "output_valid_before": true
+  },
+  "eda": {
+    "period_ns": 10.0,
+    "uncertainty_ns": 1.0,
+    "input_min_ns": 1.0,
+    "input_max_ns": 2.0,
+    "output_min_ns": 0.5,
+    "output_max_ns": 2.5,
+    "ready_logic_ns": 4.2,
+    "hold_slack_ns": 0.3,
+    "clock_present": true,
+    "endpoint_matched": true,
+    "broad_exception": false
+  },
+  "ordering": {
+    "predecessor_visible_at": 2,
+    "following_requested_at": 0,
+    "fence_predecessor": "W",
+    "fence_successor": "R",
+    "observer": "fictional-observer"
+  }
+}

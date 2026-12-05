@@ -1,0 +1,741 @@
+{
+  "cases": [
+    {
+      "name": "lui-upper",
+      "word": 2147483831,
+      "expected": {
+        "word": 2147483831,
+        "status": "modeled",
+        "mnemonic": "LUI",
+        "format": "U",
+        "rd": 1,
+        "imm": 2147483648
+      }
+    },
+    {
+      "name": "auipc-upper",
+      "word": 305418519,
+      "expected": {
+        "word": 305418519,
+        "status": "modeled",
+        "mnemonic": "AUIPC",
+        "format": "U",
+        "rd": 2,
+        "imm": 305418240
+      }
+    },
+    {
+      "name": "addi-min",
+      "word": 2147549587,
+      "expected": {
+        "word": 2147549587,
+        "status": "modeled",
+        "mnemonic": "ADDI",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "imm": -2048
+      }
+    },
+    {
+      "name": "addi-minus1",
+      "word": 4293984403,
+      "expected": {
+        "word": 4293984403,
+        "status": "modeled",
+        "mnemonic": "ADDI",
+        "format": "I",
+        "rd": 1,
+        "rs1": 2,
+        "imm": -1
+      }
+    },
+    {
+      "name": "slti-minus1",
+      "word": 4293992595,
+      "expected": {
+        "word": 4293992595,
+        "status": "modeled",
+        "mnemonic": "SLTI",
+        "format": "I",
+        "rd": 1,
+        "rs1": 2,
+        "imm": -1
+      }
+    },
+    {
+      "name": "sltiu-minus1",
+      "word": 4293996691,
+      "expected": {
+        "word": 4293996691,
+        "status": "modeled",
+        "mnemonic": "SLTIU",
+        "format": "I",
+        "rd": 1,
+        "rs1": 2,
+        "imm": -1
+      }
+    },
+    {
+      "name": "xori-minus1",
+      "word": 4294000787,
+      "expected": {
+        "word": 4294000787,
+        "status": "modeled",
+        "mnemonic": "XORI",
+        "format": "I",
+        "rd": 1,
+        "rs1": 2,
+        "imm": -1
+      }
+    },
+    {
+      "name": "ori-minus1",
+      "word": 4294008979,
+      "expected": {
+        "word": 4294008979,
+        "status": "modeled",
+        "mnemonic": "ORI",
+        "format": "I",
+        "rd": 1,
+        "rs1": 2,
+        "imm": -1
+      }
+    },
+    {
+      "name": "andi-minus1",
+      "word": 4294013075,
+      "expected": {
+        "word": 4294013075,
+        "status": "modeled",
+        "mnemonic": "ANDI",
+        "format": "I",
+        "rd": 1,
+        "rs1": 2,
+        "imm": -1
+      }
+    },
+    {
+      "name": "slli31",
+      "word": 32575891,
+      "expected": {
+        "word": 32575891,
+        "status": "modeled",
+        "mnemonic": "SLLI",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "shamt": 31,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "srli31",
+      "word": 32592275,
+      "expected": {
+        "word": 32592275,
+        "status": "modeled",
+        "mnemonic": "SRLI",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "shamt": 31,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "srai31",
+      "word": 1106334099,
+      "expected": {
+        "word": 1106334099,
+        "status": "modeled",
+        "mnemonic": "SRAI",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "shamt": 31,
+        "funct7": 32
+      }
+    },
+    {
+      "name": "add-reg",
+      "word": 3211443,
+      "expected": {
+        "word": 3211443,
+        "status": "modeled",
+        "mnemonic": "ADD",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 0,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "sub-reg",
+      "word": 1076953267,
+      "expected": {
+        "word": 1076953267,
+        "status": "modeled",
+        "mnemonic": "SUB",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 0,
+        "funct7": 32
+      }
+    },
+    {
+      "name": "sll-reg",
+      "word": 3215539,
+      "expected": {
+        "word": 3215539,
+        "status": "modeled",
+        "mnemonic": "SLL",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 1,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "slt-reg",
+      "word": 3219635,
+      "expected": {
+        "word": 3219635,
+        "status": "modeled",
+        "mnemonic": "SLT",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 2,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "sltu-reg",
+      "word": 3223731,
+      "expected": {
+        "word": 3223731,
+        "status": "modeled",
+        "mnemonic": "SLTU",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 3,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "xor-reg",
+      "word": 3227827,
+      "expected": {
+        "word": 3227827,
+        "status": "modeled",
+        "mnemonic": "XOR",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 4,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "srl-reg",
+      "word": 3231923,
+      "expected": {
+        "word": 3231923,
+        "status": "modeled",
+        "mnemonic": "SRL",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 5,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "sra-reg",
+      "word": 1076973747,
+      "expected": {
+        "word": 1076973747,
+        "status": "modeled",
+        "mnemonic": "SRA",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 5,
+        "funct7": 32
+      }
+    },
+    {
+      "name": "or-reg",
+      "word": 3236019,
+      "expected": {
+        "word": 3236019,
+        "status": "modeled",
+        "mnemonic": "OR",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 6,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "and-reg",
+      "word": 3240115,
+      "expected": {
+        "word": 3240115,
+        "status": "modeled",
+        "mnemonic": "AND",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 7,
+        "funct7": 0
+      }
+    },
+    {
+      "name": "lw-min",
+      "word": 2147557763,
+      "expected": {
+        "word": 2147557763,
+        "status": "modeled",
+        "mnemonic": "LW",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "imm": -2048
+      }
+    },
+    {
+      "name": "jalr-minus1",
+      "word": 4293984743,
+      "expected": {
+        "word": 4293984743,
+        "status": "modeled",
+        "mnemonic": "JALR",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "imm": -1
+      }
+    },
+    {
+      "name": "sw-min",
+      "word": 2150703139,
+      "expected": {
+        "word": 2150703139,
+        "status": "modeled",
+        "mnemonic": "SW",
+        "format": "S",
+        "rs1": 2,
+        "rs2": 3,
+        "imm": -2048
+      }
+    },
+    {
+      "name": "sb-max",
+      "word": 2117144483,
+      "expected": {
+        "word": 2117144483,
+        "status": "modeled",
+        "mnemonic": "SB",
+        "format": "S",
+        "rs1": 2,
+        "rs2": 3,
+        "imm": 2047
+      }
+    },
+    {
+      "name": "beq-min",
+      "word": 2150695011,
+      "expected": {
+        "word": 2150695011,
+        "status": "modeled",
+        "mnemonic": "BEQ",
+        "format": "B",
+        "rs1": 2,
+        "rs2": 3,
+        "imm": -4096
+      }
+    },
+    {
+      "name": "bne-max",
+      "word": 2117148643,
+      "expected": {
+        "word": 2117148643,
+        "status": "modeled",
+        "mnemonic": "BNE",
+        "format": "B",
+        "rs1": 2,
+        "rs2": 3,
+        "imm": 4094
+      }
+    },
+    {
+      "name": "beq-minus2",
+      "word": 4264628195,
+      "expected": {
+        "word": 4264628195,
+        "status": "modeled",
+        "mnemonic": "BEQ",
+        "format": "B",
+        "rs1": 2,
+        "rs2": 3,
+        "imm": -2
+      }
+    },
+    {
+      "name": "jal-min",
+      "word": 2147484399,
+      "expected": {
+        "word": 2147484399,
+        "status": "modeled",
+        "mnemonic": "JAL",
+        "format": "J",
+        "rd": 5,
+        "imm": -1048576
+      }
+    },
+    {
+      "name": "jal-max",
+      "word": 2147480303,
+      "expected": {
+        "word": 2147480303,
+        "status": "modeled",
+        "mnemonic": "JAL",
+        "format": "J",
+        "rd": 5,
+        "imm": 1048574
+      }
+    },
+    {
+      "name": "jal-minus2",
+      "word": 4294963951,
+      "expected": {
+        "word": 4294963951,
+        "status": "modeled",
+        "mnemonic": "JAL",
+        "format": "J",
+        "rd": 5,
+        "imm": -2
+      }
+    },
+    {
+      "name": "nop",
+      "word": 19,
+      "expected": {
+        "word": 19,
+        "status": "modeled",
+        "mnemonic": "ADDI",
+        "format": "I",
+        "rd": 0,
+        "rs1": 0,
+        "imm": 0,
+        "classification": "NOP"
+      }
+    },
+    {
+      "name": "hint",
+      "word": 3211315,
+      "expected": {
+        "word": 3211315,
+        "status": "modeled",
+        "mnemonic": "ADD",
+        "format": "R",
+        "rd": 0,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 0,
+        "funct7": 0,
+        "classification": "HINT"
+      }
+    },
+    {
+      "name": "fence-tso",
+      "word": 2200961039,
+      "expected": {
+        "word": 2200961039,
+        "status": "modeled",
+        "mnemonic": "FENCE",
+        "format": "I",
+        "fm": 8,
+        "pred": 3,
+        "succ": 3,
+        "ignored_rs1": 0,
+        "ignored_rd": 0,
+        "effective": "FENCE.RW.RW"
+      }
+    },
+    {
+      "name": "fence-reserved",
+      "word": 590413967,
+      "expected": {
+        "word": 590413967,
+        "status": "modeled",
+        "mnemonic": "FENCE",
+        "format": "I",
+        "fm": 2,
+        "pred": 3,
+        "succ": 3,
+        "ignored_rs1": 2,
+        "ignored_rd": 1,
+        "effective": "FENCE.fm0"
+      }
+    },
+    {
+      "name": "ecall",
+      "word": 115,
+      "expected": {
+        "word": 115,
+        "status": "modeled",
+        "mnemonic": "ECALL",
+        "format": "I"
+      }
+    },
+    {
+      "name": "ebreak",
+      "word": 1048691,
+      "expected": {
+        "word": 1048691,
+        "status": "modeled",
+        "mnemonic": "EBREAK",
+        "format": "I"
+      }
+    },
+    {
+      "name": "bad-shift-funct",
+      "word": 34673043,
+      "expected": {
+        "word": 34673043,
+        "status": "illegal",
+        "reason": "reserved-or-invalid",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "name": "bad-register-funct",
+      "word": 70320307,
+      "expected": {
+        "word": 70320307,
+        "status": "illegal",
+        "reason": "reserved-or-invalid",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "name": "extension-mul",
+      "word": 36765875,
+      "expected": {
+        "word": 36765875,
+        "status": "unsupported",
+        "reason": "M-extension",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "name": "extension-fencei",
+      "word": 4111,
+      "expected": {
+        "word": 4111,
+        "status": "unsupported",
+        "reason": "Zifencei",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "name": "extension-csr",
+      "word": 4211,
+      "expected": {
+        "word": 4211,
+        "status": "unsupported",
+        "reason": "Zicsr",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "name": "all-zero",
+      "word": 0,
+      "expected": {
+        "word": 0,
+        "status": "illegal",
+        "reason": "explicitly-illegal",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "name": "all-one",
+      "word": 4294967295,
+      "expected": {
+        "word": 4294967295,
+        "status": "illegal",
+        "reason": "explicitly-illegal",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "name": "fence-reserved-tso-fm",
+      "word": 2166358031,
+      "expected": {
+        "word": 2166358031,
+        "status": "modeled",
+        "mnemonic": "FENCE",
+        "format": "I",
+        "fm": 8,
+        "pred": 1,
+        "succ": 2,
+        "ignored_rs1": 0,
+        "ignored_rd": 0,
+        "effective": "FENCE.fm0"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "fault": "i_zeroextend",
+      "case": "addi-min",
+      "wrong": {
+        "word": 2147549587,
+        "status": "modeled",
+        "mnemonic": "ADDI",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "imm": 2048
+      }
+    },
+    {
+      "fault": "s_omit_low",
+      "case": "sb-max",
+      "wrong": {
+        "word": 2117144483,
+        "status": "modeled",
+        "mnemonic": "SB",
+        "format": "S",
+        "rs1": 2,
+        "rs2": 3,
+        "imm": 2016
+      }
+    },
+    {
+      "fault": "b_swap_11_12",
+      "case": "beq-min",
+      "wrong": {
+        "word": 2150695011,
+        "status": "modeled",
+        "mnemonic": "BEQ",
+        "format": "B",
+        "rs1": 2,
+        "rs2": 3,
+        "imm": 2048
+      }
+    },
+    {
+      "fault": "j_sign_ignored",
+      "case": "jal-min",
+      "wrong": {
+        "word": 2147484399,
+        "status": "modeled",
+        "mnemonic": "JAL",
+        "format": "J",
+        "rd": 5,
+        "imm": 0
+      }
+    },
+    {
+      "fault": "ignore_shift30",
+      "case": "srai31",
+      "wrong": {
+        "word": 1106334099,
+        "status": "modeled",
+        "mnemonic": "SRLI",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "shamt": 31,
+        "funct7": 32
+      }
+    },
+    {
+      "fault": "ignore_reg_shift30",
+      "case": "sra-reg",
+      "wrong": {
+        "word": 1076973747,
+        "status": "modeled",
+        "mnemonic": "SRL",
+        "format": "R",
+        "rd": 1,
+        "rs1": 2,
+        "rs2": 3,
+        "funct3": 5,
+        "funct7": 32
+      }
+    },
+    {
+      "fault": "trap_reserved_fence",
+      "case": "fence-reserved",
+      "wrong": {
+        "word": 590413967,
+        "status": "illegal",
+        "reason": "reserved-or-invalid",
+        "eei_action": "illegal-instruction-trap"
+      }
+    },
+    {
+      "fault": "ignore_shift_funct7",
+      "case": "bad-shift-funct",
+      "wrong": {
+        "word": 34673043,
+        "status": "modeled",
+        "mnemonic": "SLLI",
+        "format": "I",
+        "rd": 3,
+        "rs1": 2,
+        "shamt": 1,
+        "funct7": 1
+      }
+    },
+    {
+      "fault": "ignore_hint_classification",
+      "case": "nop",
+      "wrong": {
+        "word": 19,
+        "status": "modeled",
+        "mnemonic": "ADDI",
+        "format": "I",
+        "rd": 0,
+        "rs1": 0,
+        "imm": 0
+      }
+    },
+    {
+      "fault": "all_fm8_tso",
+      "case": "fence-reserved-tso-fm",
+      "wrong": {
+        "word": 2166358031,
+        "status": "modeled",
+        "mnemonic": "FENCE",
+        "format": "I",
+        "fm": 8,
+        "pred": 1,
+        "succ": 2,
+        "ignored_rs1": 0,
+        "ignored_rd": 0,
+        "effective": "FENCE.RW.RW"
+      }
+    }
+  ]
+}

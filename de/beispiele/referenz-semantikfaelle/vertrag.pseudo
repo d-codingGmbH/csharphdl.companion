@@ -1,0 +1,13 @@
+EX-105 — sprachunabhängige lokale Lehrverträge, keine C#-HDL-Syntax
+
+Wert: Vier-Bit-Muster 1111 = unsigned 15 oder signed -1.
+Bei Breitenänderung auf 8 Bit: sign_extend(1111) = FF; zero_extend(1111) = 0F.
+Zwei Treiber: Z neutral; 0 gegen 1 = X; X mit aktivem Treiber = X.
+Logische Gleichheit: binäre Operanden ergeben 0 oder 1, sonst X.
+Symbolgleichheit: vergleiche Zeichen identisch, auch X und Z.
+
+Zeit: Ausgangszustand q=0, a=1, b=0; a=NOT q, b=NOT a.
+S: q=0; R: q wird 1; K1: a=0,b=0; K2: a=0,b=1;
+K3 bestätigt die Stabilität, B beobachtet b=1.
+Alle K-Runden lesen die vorherige Runde und aktualisieren gleichzeitig.
+Kein physikalisches Timing, keine garantierten Produktschedulerphasen.

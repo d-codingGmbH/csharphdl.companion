@@ -1,0 +1,6 @@
+# Teaching model with one four-state input bit v.
+# Output contract: logical (v == 0). Only true selects y=1, otherwise y=0.
+# 0 == 0 -> 1; 1 == 0 -> 0; X == 0 -> X; Z == 0 -> X.
+# An X condition selects the else branch.
+# Migration target: binary inputs only, otherwise adapter_error.
+# This specifies behavior independently of a C# HDL API or simulation run.

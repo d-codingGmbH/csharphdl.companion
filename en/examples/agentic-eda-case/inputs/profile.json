@@ -1,0 +1,10 @@
+{
+  "hold_slack_ns": 0.3,
+  "id": "teaching-f1-v1",
+  "input_max_ns": 2.0,
+  "output_max_ns": 2.5,
+  "period_ns": 10.0,
+  "register_setup_slack_ns": 3.7,
+  "schema": "ex136-profile-v1",
+  "uncertainty_ns": 1.0
+}
