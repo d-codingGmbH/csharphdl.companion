@@ -1,0 +1,21 @@
+# EX-070, semantischer Pseudocode; keine C#-HDL- oder Werkzeugsyntax.
+# W >= 1, D >= 1; read_address und write_address müssen bei aktivem
+# Zugriff und inaktivem Reset im Intervall 0 .. D-1 liegen.
+# Anfangsinhalt der D Speicherwörter ist beliebig; Q anfangs beliebig.
+# Werte in allen rechten Ausdrücken sind unmittelbar vor derselben Flanke.
+
+# Gemeinsamer beobachtbarer Vertrag:
+wenn reset:
+    Q_next = 0
+    memory_next = memory
+sonst:
+    Q_next = memory[read_address] wenn read_enable sonst Q
+    memory_next = memory mit memory[write_address] := write_data
+                  wenn write_enable, sonst memory
+
+# Variante A: D separat adressierte W-Bit-Register, Decoder und Auswahl;
+# Q-Register übernimmt den ausgewählten VORHERIGEN Wortwert.
+# Variante B: fiktives 1R/1W-Array mit kombinatorischer Vorflanken-
+# Leseauswahl, flankengetaktetem Schreiben und externem Q-Register.
+# Das Q-Register erfasst bei Lese-Enable den alten Wert an der Flanke.
+# Die Primitive ist eine angenommene Modellfunktion, kein konkretes Gerät.

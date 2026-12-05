@@ -1,0 +1,20 @@
+PSEUDOCODE EX-011 - test plan, not executable C# HDL
+establish known initial buffer and independent expected queue
+for each scheduled rising edge:
+    drive reset, in_valid, in_data and out_ready before the edge
+    observe in_ready, out_valid and meaningful out_data before the edge
+    compare them with the queue-based interface expectation
+    if reset is active:
+        count no transfers; mark queued output as aborted; clear queue
+    else:
+        if out_valid and out_ready:
+            if queue is empty: FAIL (unexpected output)
+            compare output with queue head; remove it
+        if in_valid and in_ready: append in_data XOR FF to the queue
+    after the documented update and settling point:
+        compare the buffer validity and meaningful output with the queue
+    check the edge against the independent expected trace
+report first mismatch with edge, expected and actual values
+
+# A real implementation needs a versioned C# HDL stimulus and observation
+# contract. The host check is separate and does not execute this listing.

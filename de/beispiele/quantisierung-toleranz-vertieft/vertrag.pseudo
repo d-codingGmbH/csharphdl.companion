@@ -1,0 +1,9 @@
+PROFIL: idealer Quantisierer, Spannungsbereich von 0 V bis 2.56 V, 256 Codes
+step = 0.01 V; der binäre 8-Bit-Ausgang stellt die ganzen Zahlen von 0 bis 255 dar
+code = clamp(floor(input_voltage / step), 0, 255)
+reconstruction = (code + 0.5) * step
+error = reconstruction - input_voltage
+für input im Intervall [0 V, 2.56 V] gilt: abs(error) <= 0.005 V
+außerhalb des Intervalls greift die Sättigung; dort entfällt diese Fehlerschranke
+Vergleich bestanden, wenn abs(measured - expected) <= tolerance
+bei begrenzter Messunsicherheit nur entscheiden, wenn alle zulässigen Werte dieselbe Einstufung ergeben

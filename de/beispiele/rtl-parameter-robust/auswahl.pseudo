@@ -1,0 +1,17 @@
+PSEUDOCODE EX-051: parametrisierte Auswahl, kein C# HDL
+Konfiguration: ganze Zahl N im geschlossenen Intervall 1..9
+Konfiguration: W := max(1, ceil(log2(N)))  # mathematische Regel dieses Modells
+Eingänge: enable[1], index[W], data[0..N-1][8]  # binär und vorzeichenlos
+Ausgänge: valid[1], selected[8], mask[N]
+
+bei jeder Auswertung der Eingänge:
+    valid := 0
+    selected := 0
+    mask := N Nullbits
+    wenn enable = 1 AND index < N:
+        valid := 1
+        selected := data[index]
+        mask[index] := 1
+
+# Ungültige Konfigurationen vor dem Modellaufbau zurückweisen.
+# Bei valid=0 steht am Datenausgang eine Null als Füllwert, ohne gültige Auswahl.

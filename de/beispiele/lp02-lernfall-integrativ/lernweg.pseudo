@@ -1,0 +1,10 @@
+# EX-138: Fachlicher Lernauftrag, kein C#-HDL-Programm und keine Produkt-API
+1. Dekodiere vier fest vorgegebene RV32I-Befehlswörter und ihre Immediate-Felder.
+2. Vergleiche FFFFFFFF und 1 signed/unsigned; erweitere Byte 80 als LB und LBU.
+3. Entscheide Branch-Ausrichtung nur beim genommenen Pfad.
+4. Trenne eine angenommene Sprungwirkung von einem späteren Fetch-Fehler.
+5. Berechne Byte-Lane, gleichzeitig gesetztes W1C, Reset und OUTPUT-Read nach x0.
+6. Verfolge W vor R bei fiktivem FENCE und einem vereinbarten Beobachter.
+7. Prüfe synthetische Setup-/Holdzahlen und die unabhängigen Constraint-Tore.
+8. Vergleiche tatsächlich ausgegebene EX-128-Beobachtungen mit festen Sollwerten.
+9. Erzeuge für jede Kategorie einen Gegenfall und erkenne seine konkrete Abweichung.

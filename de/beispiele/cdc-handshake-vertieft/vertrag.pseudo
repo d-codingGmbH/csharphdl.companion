@@ -1,0 +1,21 @@
+# Didaktischer Pseudocode: Vorflankenwerte, kein API- oder Syntheseversprechen.
+# Reset wurde in beiden Domänen gemeinsam vereinbart und abgeschlossen.
+# Eine Transaktion, kein erneutes Angebot vor Abschluss der vier Phasen.
+source edge:
+    a1.next = ack
+    a2.next = a1
+    if ready and offer:
+        data.next = offered_word; req.next = 1; ready.next = false
+    else if req and a2:
+        req.next = 0
+    else if not req and not a2:
+        ready.next = true
+    # data remains stable at least until a2 is observed high
+
+destination edge:
+    r1.next = req
+    r2.next = r1
+    if r2 and not ack:
+        capture(data); ack.next = 1
+    else if not r2 and ack:
+        ack.next = 0

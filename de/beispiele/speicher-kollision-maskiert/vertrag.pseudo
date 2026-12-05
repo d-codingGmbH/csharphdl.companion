@@ -1,0 +1,15 @@
+Profil: 4 Wörter zu je 8 Bit, ein synchroner Leseport und ein Schreibport
+mask[0] wählt Bits 3:0; mask[1] wählt Bits 7:4
+An der steigenden Flanke:
+  if reset:
+    read_output := 0; Lese- und Schreibzugriffe verwerfen; Speicherinhalt halten
+  else:
+    if write_enable and mask != 0:
+      merged := merge(old_memory[write_address], write_data, mask)
+    if read_enable:
+      Falls die Adressen gleich sind und write_enable und mask != 0 gelten:
+        read_output := je nach Modus old / merged / previous_output
+      else:
+        read_output := old_memory[read_address]
+    if write_enable and mask != 0: memory[write_address] := merged
+Neues read_output nach der Flanke beobachten; Register an derselben Flanke übernehmen den alten Ausgang.

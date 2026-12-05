@@ -1,0 +1,9 @@
+# EX-091: Abstraktes Lehrmodell ohne HDL-Code oder Werkzeuglauf.
+# Eingaben: 8 Bits mit je zwei Werten. Ausgabe = angenommenes Wort XOR FF.
+# Der Puffer gilt anfangs als leer. Reset bleibt inaktiv.
+# Valid und Ready vor jeder steigenden Flanke bestimmen den Transfer.
+# Die Quelle bietet jedes Wort bis zur Annahme an. Die Senke ist stets bereit.
+# A: Ein Pufferplatz. Das Wort erscheint eine Flanke nach der Annahme am Ausgang.
+# B: Ein Pufferplatz. Das Wort erscheint zwei Flanken nach der Annahme am Ausgang.
+# Ausgabe und Annahme des Folgeworts sind an derselben Flanke erlaubt.
+# Ende nach Annahme aller Eingaben, sobald der Puffer leer ist.

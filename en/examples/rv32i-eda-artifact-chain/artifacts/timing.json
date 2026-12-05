@@ -1,0 +1,40 @@
+{
+  "clock": "clk",
+  "config": "f1",
+  "coverage": "selected-fictional-paths-only",
+  "hold_path": {
+    "end": "reg_capture",
+    "hold_ns": 0.3,
+    "logic_min_ns": 0.7,
+    "slack_ns": 0.4,
+    "start": "reg_launch",
+    "tcq_min_ns": 0.2,
+    "uncertainty_ns": 0.2
+  },
+  "input_max_ns": 2.0,
+  "input_min_ns": 1.0,
+  "kind": "fictional-sta-description",
+  "output_max_ns": 2.5,
+  "output_min_ns": 0.5,
+  "parents": {
+    "constraints": "380039157572295545b9b5efc3142eba7ae75def1d768afcb93e84a0ef0f1a0a",
+    "synthesis": "68ae4c8a1cbfc0ee720fa1a8ad497d56cdc36c21e97c58374ad2eebe8b8e560d"
+  },
+  "period_ns": 10.0,
+  "ready_path": {
+    "end": "sample_ready",
+    "logic_ns": 4.2,
+    "slack_ns": 0.3,
+    "start": "sink_ready"
+  },
+  "register_path": {
+    "end": "reg_capture",
+    "logic_ns": 4.2,
+    "setup_ns": 0.5,
+    "slack_ns": 3.7,
+    "start": "reg_launch",
+    "tcq_ns": 0.6
+  },
+  "schema": "ex132-v1",
+  "uncertainty_ns": 1.0
+}

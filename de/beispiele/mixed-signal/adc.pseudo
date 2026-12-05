@@ -1,0 +1,12 @@
+PSEUDOCODE EX-030 - Modell der Quantisierung, kein ausführbares C# HDL
+Parameter: bits = 3, ideale Referenzspanne = 1 V, delta = 1/8 V
+für jeden vorgegebenen Abtastzeitpunkt t:
+    sampled_voltage = prescribed_input(t)
+    unbounded_code = floor(sampled_voltage / delta + 1/2)
+    code = clamp(unbounded_code, 0, 7)
+    reconstructed_voltage = code * delta
+    quantization_component = unbounded_code * delta - sampled_voltage
+    clipping_component = (code - unbounded_code) * delta
+    total_error = quantization_component + clipping_component
+// Bei gleichem Abstand die größere ganze Zahl wählen. Die Abtastung ist ideal und augenblicklich.
+// Die Gleichungen erfassen weder analoge Dynamik noch Rauschen oder einen realen ADC.

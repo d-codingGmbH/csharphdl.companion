@@ -1,0 +1,35 @@
+# Fachlicher Pseudocode für den gewählten LP-02-Vertrag, keine Produkt-API.
+# Aus einer Instruktion vorbereitete Wirkungen werden erst nach Prüfungen übernommen.
+if FETCH_FORBIDDEN(pc):
+    EMIT_TRAP("fetch-access", pc, pc); HALT
+instruction = FETCH_AT(pc)
+if instruction is ECALL:
+    EMIT_TRAP("ecall", pc, no_fault_address); HALT
+if instruction is EBREAK:
+    EMIT_TRAP("ebreak", pc, no_fault_address); HALT
+if EXPLICITLY_ILLEGAL_OR_EEI_REJECTED(instruction):
+    EMIT_TRAP("illegal", pc, no_fault_address); HALT
+if instruction is taken branch and branch_target is misaligned:
+    EMIT_TRAP("instruction-alignment", pc, branch_target); HALT
+if instruction is jump:
+    target = COMPUTE_TARGET_USING_OLD_SOURCES(instruction)
+    if instruction is JALR: target = target AND 0xFFFFFFFE
+    if target is misaligned:
+        EMIT_TRAP("instruction-alignment", pc, target); HALT
+    COMMIT_LINK_IF_RD_NOT_ZERO(pc + 4)
+    COMMIT_PC(target)
+    # A subsequent forbidden fetch traps at target, after the jump committed.
+    STOP_THIS_INSTRUCTION
+if instruction is load or store:
+    address = COMPUTE_EFFECTIVE_ADDRESS(instruction)
+    if address is misaligned:
+        EMIT_TRAP("load-or-store-alignment", pc, address); HALT
+    if ACCESS_NOT_PERMITTED(address, instruction):
+        EMIT_TRAP("load-or-store-access", pc, address); HALT
+    REQUEST_AND_OBSERVE_RESPONSE()  # an error must have no device effect
+    if response_is_error:
+        EMIT_TRAP("load-or-store-access", pc, address); HALT
+    if instruction is load: COMMIT_LOAD_IF_RD_NOT_ZERO()
+    # The successful store has already taken effect; never issue it twice.
+    COMMIT_PC(pc + 4)
+# The operations here do not establish a full instruction engine.

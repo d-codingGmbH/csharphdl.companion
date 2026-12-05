@@ -1,0 +1,30 @@
+EX-131: Lehrbeispiel in Pseudocode, ohne C#-HDL-API oder Formalwerkzeug-Syntax
+
+PROFIL = Modell, Identität der Eigenschaft, steigende Taktflanke, synchroner aktiv-hoher Reset,
+         binäre Eingänge, Annahmen, Fairness, Flankenhorizont, erforderliche Cover-Ziele,
+         begrenztes Suchbudget, gewählte Mutation
+ANFANGSZUSTAND: seen_reset = false, done = false
+BEI JEDER BEOBACHTUNG UNMITTELBAR VOR DER STEIGENDEN FLANKE:
+    reset und ready lesen
+    valid = seen_reset AND NOT done AND NOT reset
+    transfer = valid AND ready AND NOT reset
+    accepted = transfer  # Normalmodell; internes Annahmeereignis
+    # Fehlermutation: valid = seen_reset AND NOT done; accepted = valid AND ready
+    EIGENSCHAFT: valid IMPLIES NOT (accepted AND reset)
+    COVER-ZIELE: reset wurde bereits beobachtet AND NOT reset;
+                 transfer;
+                 valid (Voraussetzung der Implikation und Auslöser der Eigenschaft)
+AN DER FLANKE:
+    seen_reset = seen_reset OR reset
+    done = false IF reset ELSE (done OR transfer)
+
+Alle zulässigen endlichen Eingabefolgen für reset und ready bis zum Horizont aufzählen.
+Auf den vollständig untersuchten Folgen die Sicherheitseigenschaft, die Widerspruchsfreiheit der
+Annahmen und jedes Cover-Ziel getrennt prüfen. Die Mutation mit unerreichbarem Auslöser ändert die Eigenschaft in
+(valid AND NOT valid) IMPLIES NOT (accepted AND reset); ihre Voraussetzung ist der zugehörige
+unerfüllbare Auslöser. Identität der Eigenschaft und Auslöser müssen zusammenpassen.
+Ein erreichtes Cover-Ziel bezeugt eine endliche Spur. Ein unbeschränkter Beweis erfordert mehr.
+Fehlende Pflicht-Cover, widersprüchliche Annahmen, ein verbotener Zustand oder ein erschöpftes
+Suchbudget führen zum Gesamtergebnis „fehlgeschlagen“ oder „unbekannt“. Erfolg ist dann ausgeschlossen.
+Fairness ist eine eigene Verpflichtung für unendliche Abläufe. Sie begründet keine
+endliche Obergrenze für die Zeit, bis ready aktiv wird.

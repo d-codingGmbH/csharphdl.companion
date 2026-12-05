@@ -1,0 +1,6 @@
+# Ideal teaching model. Time t is in seconds and frequency is in hertz.
+# Sampling frequency 1000 Hz, sample time t_n = n / 1000 for integer n.
+# u_100(t) = cos(2*pi*100*t); u_900(t) = cos(2*pi*900*t).
+# At each sample time, u_900(t_n) = u_100(t_n).
+# The sample sequence alone cannot distinguish the two input signals.
+# The model requires neither a converter API nor an analog solver.

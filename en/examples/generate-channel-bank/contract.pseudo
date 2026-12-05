@@ -1,0 +1,23 @@
+// EX-109: language-neutral teaching contract, independent of C# HDL syntax.
+// Static parameters: integer N in 0..4; MODE is COPY or INVERT.
+// clk, reset, enable[3:0], data[31:0], out[31:0]; byte i occupies bits 8*i+7..8*i.
+// out is always 32 bits wide, including when N = 0.
+
+STRUCTURE bank(N, MODE):
+  REQUIRE 0 <= N <= 4 AND MODE IN {COPY, INVERT}
+  FOR STATIC i IN 0 .. N-1:                 // N = 0 gives an empty range
+    INSTANCE lane[i]:
+      REGISTER q_i : unsigned[8]            // each child has its own state
+      IF STATIC MODE == COPY:
+        next_data = data.byte(i)             // selected structural branch
+      ELSE STATIC:
+        next_data = data.byte(i) XOR 0xFF
+      ON rising_edge(clk):
+        IF reset: q_i NEXT = 0               // reset takes priority
+        ELSE IF enable[i]: q_i NEXT = next_data
+        ELSE: q_i NEXT = q_i
+      CONNECT out.byte(i) = q_i
+  FOR STATIC i IN N .. 3:                   // each bit has a single driver
+    CONNECT out.byte(i) = 0
+  // All registers commit their NEXT values together after the edge.
+END

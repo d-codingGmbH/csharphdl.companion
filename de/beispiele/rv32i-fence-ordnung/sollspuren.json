@@ -1,0 +1,467 @@
+{
+  "base-immediate": {
+    "pred": 2,
+    "succ": 1,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-write",
+        "W",
+        0
+      ]
+    ],
+    "after": [
+      [
+        "new-read",
+        "R"
+      ]
+    ],
+    "expect": {
+      "finish": 0,
+      "events": [
+        [
+          0,
+          "old-write",
+          "W"
+        ],
+        [
+          0,
+          "new-read",
+          "R"
+        ]
+      ]
+    }
+  },
+  "buffered-memory": {
+    "pred": 2,
+    "succ": 1,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-write",
+        "W",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-read",
+        "R"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-write",
+          "W"
+        ],
+        [
+          2,
+          "new-read",
+          "R"
+        ]
+      ]
+    }
+  },
+  "device-output-input": {
+    "pred": 8,
+    "succ": 4,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-output",
+        "O",
+        3
+      ]
+    ],
+    "after": [
+      [
+        "new-input",
+        "I"
+      ]
+    ],
+    "expect": {
+      "finish": 3,
+      "events": [
+        [
+          3,
+          "old-output",
+          "O"
+        ],
+        [
+          3,
+          "new-input",
+          "I"
+        ]
+      ]
+    }
+  },
+  "device-input-output": {
+    "pred": 4,
+    "succ": 8,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-input",
+        "I",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-output",
+        "O"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-input",
+          "I"
+        ],
+        [
+          2,
+          "new-output",
+          "O"
+        ]
+      ]
+    }
+  },
+  "only-selected-before": {
+    "pred": 2,
+    "succ": 1,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-read",
+        "R",
+        4
+      ],
+      [
+        "old-write",
+        "W",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-read",
+        "R"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-write",
+          "W"
+        ],
+        [
+          2,
+          "new-read",
+          "R"
+        ],
+        [
+          4,
+          "old-read",
+          "R"
+        ]
+      ]
+    }
+  },
+  "unselected-successor": {
+    "pred": 2,
+    "succ": 1,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-write",
+        "W",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-output",
+        "O"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-write",
+          "W"
+        ],
+        [
+          2,
+          "new-output",
+          "O"
+        ]
+      ]
+    }
+  },
+  "tso-stronger": {
+    "pred": 3,
+    "succ": 3,
+    "fm": 8,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-write",
+        "W",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-read",
+        "R"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-write",
+          "W"
+        ],
+        [
+          2,
+          "new-read",
+          "R"
+        ]
+      ]
+    }
+  },
+  "ignored-registers": {
+    "pred": 2,
+    "succ": 1,
+    "fm": 0,
+    "rs1": 7,
+    "rd": 29,
+    "before": [
+      [
+        "old-write",
+        "W",
+        1
+      ]
+    ],
+    "after": [
+      [
+        "new-read",
+        "R"
+      ]
+    ],
+    "expect": {
+      "finish": 1,
+      "events": [
+        [
+          1,
+          "old-write",
+          "W"
+        ],
+        [
+          1,
+          "new-read",
+          "R"
+        ]
+      ]
+    }
+  },
+  "reserved-mode": {
+    "pred": 8,
+    "succ": 4,
+    "fm": 3,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-output",
+        "O",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-input",
+        "I"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-output",
+          "O"
+        ],
+        [
+          2,
+          "new-input",
+          "I"
+        ]
+      ]
+    }
+  },
+  "reserved-tso-shape": {
+    "pred": 8,
+    "succ": 4,
+    "fm": 8,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-output",
+        "O",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-input",
+        "I"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-output",
+          "O"
+        ],
+        [
+          2,
+          "new-input",
+          "I"
+        ]
+      ]
+    }
+  },
+  "hint-null-pred": {
+    "pred": 0,
+    "succ": 1,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-write",
+        "W",
+        4
+      ]
+    ],
+    "after": [
+      [
+        "new-read",
+        "R"
+      ]
+    ],
+    "expect": {
+      "finish": 0,
+      "events": [
+        [
+          0,
+          "new-read",
+          "R"
+        ],
+        [
+          4,
+          "old-write",
+          "W"
+        ]
+      ]
+    }
+  },
+  "hint-null-succ": {
+    "pred": 2,
+    "succ": 0,
+    "fm": 0,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-write",
+        "W",
+        4
+      ]
+    ],
+    "after": [
+      [
+        "new-read",
+        "R"
+      ]
+    ],
+    "expect": {
+      "finish": 0,
+      "events": [
+        [
+          0,
+          "new-read",
+          "R"
+        ],
+        [
+          4,
+          "old-write",
+          "W"
+        ]
+      ]
+    }
+  },
+  "tso-required-read-write": {
+    "pred": 3,
+    "succ": 3,
+    "fm": 8,
+    "rs1": 0,
+    "rd": 0,
+    "before": [
+      [
+        "old-read",
+        "R",
+        2
+      ]
+    ],
+    "after": [
+      [
+        "new-write",
+        "W"
+      ]
+    ],
+    "expect": {
+      "finish": 2,
+      "events": [
+        [
+          2,
+          "old-read",
+          "R"
+        ],
+        [
+          2,
+          "new-write",
+          "W"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+PSEUDOCODE EX-016 - didactic input identity check
+load the planned manifest and the independent expected configuration
+check the example identifier, profile revision, and configuration
+for each required input:
+    compare the manifest path and role with the expected inputs
+    compute SHA-256 over the actual file bytes
+    compare the actual hash with the manifest hash
+if any check fails:
+    report the failed check and stop with an error
+otherwise:
+    report that the planned inputs match
+# No EDA, timing, implementation, or board test is performed here.
+# A matching hash does not prove that the input is correct or authentic.

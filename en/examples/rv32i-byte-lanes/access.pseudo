@@ -1,0 +1,21 @@
+# Address calculation in pseudocode, independent of the C# HDL API and clock protocol.
+# SEXT12 takes the signed interpretation of the encoded 12-bit immediate.
+effective_address = LOW32(rs1 + SEXT12(imm12))
+IF effective_address MOD access_size != 0:
+    TRAP(load_or_store_address_misaligned, instruction_pc, effective_address)
+    STOP
+IF complete_byte_range_not_permitted(effective_address, access_size, operation):
+    TRAP(load_or_store_access_fault, instruction_pc, effective_address)
+    STOP
+aligned_address = effective_address AND 0xFFFFFFFC
+lane = effective_address AND 3
+byte_mask = ((1 << access_size) - 1) << lane
+IF operation is store:
+    positioned_data = (rs2 AND LOW_BITS(8 * access_size)) << (8 * lane)
+    WRITE_SELECTED_BYTES(aligned_address, byte_mask, positioned_data)
+ELSE:
+    word = READ_WORD(aligned_address, byte_mask)
+    selected = (word >> (8 * lane)) AND LOW_BITS(8 * access_size)
+    value = SIGN_OR_ZERO_EXTEND_AS_INSTRUCTION_REQUIRES(selected)
+    IF rd != 0: WRITE_REGISTER(rd, value)
+ADVANCE_PC_BY_4

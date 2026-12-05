@@ -1,0 +1,7 @@
+{
+  "profile": "EX-025 binary teaching profile",
+  "top": "xor8_net",
+  "library": "EX025_FICTIONAL",
+  "width": 8,
+  "bit_order": "lsb0"
+}

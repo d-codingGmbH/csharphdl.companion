@@ -1,0 +1,68 @@
+[
+  {
+    "archived": "testbench/testbench.pseudo",
+    "source": "praxis-listings/Runner/Testbench.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "testbench-scoreboard-vertieft/scoreboard.pseudo",
+    "source": "praxis-listings/Runner/Testbench.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "coverage/eigenschaften.pseudo",
+    "source": "praxis-listings/Runner/Coverage.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "coverage-matrix-vertieft/matrix.pseudo",
+    "source": "praxis-listings/Runner/Coverage.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "debugging/diagnose.pseudo",
+    "source": "praxis-listings/Runner/Diagnostics.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "formal/vergleich.pseudo",
+    "source": "praxis-listings/formal.py",
+    "section": "formal",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "eda-artefaktfluss/ablauf.pseudo",
+    "source": "praxis-listings/Runner/Design.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "eda-provenienz-vertieft/ablauf.pseudo",
+    "source": "praxis-listings/Runner/Provenance.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "lehrprojekt/regression.pseudo",
+    "source": "praxis-listings/check.py",
+    "section": "host",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "cosimulation-vertrag-vertieft/ablauf.pseudo",
+    "source": "praxis-listings/replay.py",
+    "section": "foreign",
+    "kind": "executable-host-listing"
+  },
+  {
+    "archived": "eigenschaften-vakuum/vertrag.pseudo",
+    "source": "praxis-listings/Runner/HoldMonitor.cs",
+    "section": "host",
+    "kind": "executable-host-listing"
+  }
+]

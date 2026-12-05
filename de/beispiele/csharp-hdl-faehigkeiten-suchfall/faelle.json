@@ -1,0 +1,42 @@
+[
+  {
+    "id":"generate-specialized", "construct":"generate", "variant":"specialized", "config":"f1-specialized-n2", "profile":"teaching-f1-v1",
+    "scope":"N=2 fixed hierarchy; no preservation of source generic is claimed", "binding":"one elaborated configuration", "parameter_preserved":false,
+    "native":"bounded", "ir":"bounded", "interpretation":"bounded", "vhdl_import":"bounded", "vhdl_export":"bounded", "verilog_import":"bounded", "verilog_export":"bounded", "fpga":"bounded", "physical":"not-evidenced"
+  },
+  {
+    "id":"generate-parameterized", "construct":"generate", "variant":"parameter-preserved", "config":"f1-param-n1-n2", "profile":"teaching-f1-v1",
+    "scope":"fictional preserved N in domain {1,2}, separate parameter evidence", "binding":"two elaborated configurations plus parameter metadata", "parameter_preserved":true,
+    "native":"bounded", "ir":"bounded", "interpretation":"bounded", "vhdl_import":"bounded", "vhdl_export":"bounded", "verilog_import":"not-evidenced", "verilog_export":"not-evidenced", "fpga":"not-evidenced", "physical":"not-evidenced"
+  },
+  {
+    "id":"nine-resolve", "construct":"logic9", "variant":"resolve", "config":"f1-ieee-value-profile", "profile":"teaching-f1-v1",
+    "scope":"selected std_logic-like resolution cases, not an unqualified implementation", "binding":"9-state two-driver digital model", "parameter_preserved":false,
+    "native":"bounded", "ir":"bounded", "interpretation":"bounded", "vhdl_import":"bounded", "vhdl_export":"bounded", "verilog_import":"rejected", "verilog_export":"rejected", "fpga":"not-applicable", "physical":"not-evidenced"
+  },
+  {
+    "id":"nine-four-conversion", "construct":"logic9", "variant":"convert-9-to-4", "config":"f1-explicit-lossy-map", "profile":"teaching-f1-v1",
+    "scope":"U/X/W/- to X; 0/L to 0; 1/H to 1; Z to Z, explicitly lossy", "binding":"declared teaching conversion", "parameter_preserved":false,
+    "native":"bounded", "ir":"bounded", "interpretation":"bounded", "vhdl_import":"bounded", "vhdl_export":"bounded", "verilog_import":"bounded", "verilog_export":"bounded", "fpga":"not-evidenced", "physical":"not-evidenced"
+  },
+  {
+    "id":"general-shift-40", "construct":"shift", "variant":"general-width", "config":"f1-width40-logical", "profile":"teaching-f1-v1",
+    "scope":"40-bit shift, no CLR shift masking assumed", "binding":"logical left, width 40, explicit shift 32", "parameter_preserved":false,
+    "native":"bounded", "ir":"bounded", "interpretation":"bounded", "vhdl_import":"bounded", "vhdl_export":"bounded", "verilog_import":"bounded", "verilog_export":"bounded", "fpga":"bounded", "physical":"not-evidenced"
+  },
+  {
+    "id":"rv32i-shift", "construct":"shift", "variant":"rv32i-low5", "config":"f1-rv32i-32", "profile":"teaching-f1-v1",
+    "scope":"RV32I register SLL uses low five bits of rs2", "binding":"RV32I 32-bit instruction profile", "parameter_preserved":false,
+    "native":"bounded", "ir":"bounded", "interpretation":"bounded", "vhdl_import":"not-applicable", "vhdl_export":"bounded", "verilog_import":"not-applicable", "verilog_export":"bounded", "fpga":"bounded", "physical":"not-evidenced"
+  },
+  {
+    "id":"fpga-source-only", "construct":"fpga", "variant":"source-accepted", "config":"f1-target-placeholder", "profile":"teaching-f1-v1",
+    "scope":"source subset accepted, no timing, board or physical qualification", "binding":"example target identity without real device", "parameter_preserved":false,
+    "native":"supported", "ir":"bounded", "interpretation":"bounded", "vhdl_import":"not-applicable", "vhdl_export":"bounded", "verilog_import":"not-applicable", "verilog_export":"bounded", "fpga":"bounded", "physical":"not-evidenced"
+  },
+  {
+    "id":"negative-unsupported-param", "construct":"generate", "variant":"unbound-runtime-loop", "config":"f1-reject-runtime", "profile":"teaching-f1-v1",
+    "scope":"unbounded run-time selection cannot establish fixed elaborated structure", "binding":"rejected profile instance", "parameter_preserved":false,
+    "native":"rejected", "ir":"rejected", "interpretation":"not-applicable", "vhdl_import":"not-applicable", "vhdl_export":"not-applicable", "verilog_import":"not-applicable", "verilog_export":"not-applicable", "fpga":"rejected", "physical":"not-evidenced"
+  }
+]

@@ -1,0 +1,8 @@
+Profile: one rising edge per step, synchronous active-high reset; assume initial (pending=1,data=A5)
+Before each edge: apply the stimulus and let combinational signals settle
+Before the edge: ready = !pending || out_ready; out_valid = pending
+At the edge: input = !reset && in_valid && ready; output = !reset && out_valid && out_ready
+Update: reset clears pending and holds data; otherwise an accepted input stores in_data XOR FF;
+        otherwise an output transfer clears pending; otherwise hold state
+After sufficient propagation: observe the stable output and state
+Compare transitions using pre-edge events and compare later outputs with the expected trace

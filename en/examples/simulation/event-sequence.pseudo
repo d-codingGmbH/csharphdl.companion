@@ -1,0 +1,11 @@
+PSEUDOCODE EX-010 - teaching scheduler, not executable C# HDL
+initial state: a = 0, b = 0, y = 0
+at each rising edge t:
+    delta 0: observe old (a, b, y)
+    compute next_a = 1; next_b = old a
+    delta 1: commit a and b together; y still has its old value
+    delta 2: commit y = a XOR b, then observe stable values
+
+# At t=10: (0,0,0) -> (1,0,0) -> (1,0,1)
+# At t=20: (1,0,1) -> (1,1,1) -> (1,1,0)
+# The delta positions are assumptions of this example, not product rules.

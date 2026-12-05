@@ -1,0 +1,6 @@
+# Two successive pre-edge snapshots (v, d, r, reset).
+# Binary model with one data bit and a common clock.
+# If v=1 and r=0 in the first snapshot and reset=0 in both,
+#   the second snapshot must have v=1 and the same d.
+# A coordinated reset may cancel the pending input.
+# transfer = !reset AND v AND r; the contract is independent of the HDL API.

@@ -1,0 +1,1154 @@
+{
+  "columns": [
+    "native",
+    "elab_ir",
+    "interpretation",
+    "vhdl_import",
+    "vhdl_export",
+    "verilog_import",
+    "verilog_export",
+    "fpga"
+  ],
+  "description_de": "Fiktives lokales Lehrprofil, keine Produktqualifikation.",
+  "description_en": "Fictional local teaching profile, no product qualification.",
+  "finite_oracles": {
+    "hierarchy": {
+      "0": [],
+      "2": [
+        "g[0]",
+        "g[1]"
+      ]
+    },
+    "nine_to_four": {
+      "-": "X",
+      "0": "0",
+      "1": "1",
+      "H": "1",
+      "L": "0",
+      "U": "X",
+      "W": "X",
+      "X": "X",
+      "Z": "Z"
+    },
+    "resolved_samples": {
+      "0+1": "X",
+      "H+L": "W",
+      "Z+-": "X",
+      "single--": "-"
+    },
+    "shift_u32_1": {
+      "0": 1,
+      "31": 2147483648,
+      "32": 0,
+      "33": 0
+    },
+    "unresolved_two": "invalid"
+  },
+  "rows": [
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Statische Generate-Auswahl; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Static generate selection; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "N=2;mode=COPY",
+      "id": "generate_static",
+      "label_de": "Statische Generate-Auswahl",
+      "label_en": "Static generate selection",
+      "latency": "unmeasured",
+      "observation": "hierarchy",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0/1",
+      "width": "8"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Laufzeit-Generate abweisen; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Reject runtime generate; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Dynamische Struktur beziehungsweise ungelöster Konflikt ist kein realisierbarer FPGA-Fall.",
+          "reason_en": "A runtime-changing structure or unresolved conflict is not a realizable FPGA case.",
+          "status": "not-applicable"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Laufzeit-Generate abweisen; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Reject runtime generate; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Laufzeit-Generate abweisen; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Reject runtime generate; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Laufzeit-Generate abweisen; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Reject runtime generate; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Laufzeit-Generate abweisen; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Reject runtime generate; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Laufzeit-Generate abweisen; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Reject runtime generate; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Laufzeit-Generate abweisen; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Reject runtime generate; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "runtime-select",
+      "id": "generate_dynamic",
+      "label_de": "Laufzeit-Generate abweisen",
+      "label_en": "Reject runtime generate",
+      "latency": "not-applicable",
+      "observation": "diagnostic",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "runtime",
+      "values": "0/1",
+      "width": "8"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "host-finite",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Nullkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Zero channels; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "N=0",
+      "id": "generate_zero",
+      "label_de": "Nullkanal",
+      "label_en": "Zero channels",
+      "latency": "unmeasured",
+      "observation": "empty-hierarchy",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0",
+      "width": "8"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "host-finite",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Mehrkanal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Multiple channels; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "N=2",
+      "id": "generate_multi",
+      "label_de": "Mehrkanal",
+      "label_en": "Multiple channels",
+      "latency": "unmeasured",
+      "observation": "two-independent-paths",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0/1",
+      "width": "8"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Spezialisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Specialized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für Spezialisierte Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Specialized migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Spezialisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Specialized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Spezialisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Specialized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Spezialisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Specialized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Spezialisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Specialized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Spezialisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Specialized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Spezialisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Specialized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "N=2 fixed",
+      "id": "migration_specialized",
+      "label_de": "Spezialisierte Migration",
+      "label_en": "Specialized migration",
+      "latency": "unmeasured",
+      "observation": "fixed-N-only",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0/1",
+      "width": "8"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Parametrisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Parameterized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für Parametrisierte Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Parameterized migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Parametrisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Parameterized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Parametrisierte Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Parameterized migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Für Parametrisierte Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Parameterized migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Für Parametrisierte Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Parameterized migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Für Parametrisierte Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Parameterized migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Für Parametrisierte Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Parameterized migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        }
+      },
+      "configuration": "N=0..2",
+      "id": "migration_parametric",
+      "label_de": "Parametrisierte Migration",
+      "label_en": "Parameterized migration",
+      "latency": "unmeasured",
+      "observation": "parameter-preservation",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0/1",
+      "width": "8"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neunwertiges Signal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-state signal; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für Neunwertiges Signal ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Nine-state signal is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neunwertiges Signal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-state signal; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neunwertiges Signal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-state signal; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Für Neunwertiges Signal ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Nine-state signal is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Für Neunwertiges Signal ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Nine-state signal is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neunwertiges Signal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-state signal; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neunwertiges Signal; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-state signal; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "IEEE-1164",
+      "id": "logic9",
+      "label_de": "Neunwertiges Signal",
+      "label_en": "Nine-state signal",
+      "latency": "unmeasured",
+      "observation": "driver-value",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "not-qualified",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "delta-cycle",
+      "values": "UX01ZWLH-",
+      "width": "1"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Aufgelöste Treiber; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Resolved drivers; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für Aufgelöste Treiber ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Resolved drivers is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "host-finite",
+          "reason_de": "Ziel des betrachteten Fertigstands für Aufgelöste Treiber; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Resolved drivers; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Aufgelöste Treiber; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Resolved drivers; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Für Aufgelöste Treiber ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Resolved drivers is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Für Aufgelöste Treiber ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Resolved drivers is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Aufgelöste Treiber; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Resolved drivers; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Aufgelöste Treiber; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Resolved drivers; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "two-drivers",
+      "id": "logic_resolved",
+      "label_de": "Aufgelöste Treiber",
+      "label_en": "Resolved drivers",
+      "latency": "unmeasured",
+      "observation": "resolved-value",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "not-qualified",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "delta-cycle",
+      "values": "H/L,0/1,Z/-",
+      "width": "1"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Ungelöster Konflikt; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Unresolved conflict; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Dynamische Struktur beziehungsweise ungelöster Konflikt ist kein realisierbarer FPGA-Fall.",
+          "reason_en": "A runtime-changing structure or unresolved conflict is not a realizable FPGA case.",
+          "status": "not-applicable"
+        },
+        "interpretation": {
+          "evidence": "host-finite",
+          "reason_de": "Ziel des betrachteten Fertigstands für Ungelöster Konflikt; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Unresolved conflict; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Ungelöster Konflikt; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Unresolved conflict; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Ungelöster Konflikt; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Unresolved conflict; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Ungelöster Konflikt; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Unresolved conflict; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Ungelöster Konflikt; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Unresolved conflict; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Ungelöster Konflikt; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Unresolved conflict; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "two-drivers",
+      "id": "logic_unresolved",
+      "label_de": "Ungelöster Konflikt",
+      "label_en": "Unresolved conflict",
+      "latency": "not-applicable",
+      "observation": "diagnostic",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "not-applicable",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0/1",
+      "width": "1"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neun- zu Vierwertabbildung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-to-four reduction; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für Neun- zu Vierwertabbildung ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Nine-to-four reduction is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "host-finite",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neun- zu Vierwertabbildung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-to-four reduction; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neun- zu Vierwertabbildung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-to-four reduction; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Für Neun- zu Vierwertabbildung ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Nine-to-four reduction is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Für Neun- zu Vierwertabbildung ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Nine-to-four reduction is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neun- zu Vierwertabbildung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-to-four reduction; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Neun- zu Vierwertabbildung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Nine-to-four reduction; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "local-map",
+      "id": "logic_reduction",
+      "label_de": "Neun- zu Vierwertabbildung",
+      "label_en": "Nine-to-four reduction",
+      "latency": "unmeasured",
+      "observation": "reduced-value",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "not-qualified",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "boundary",
+      "values": "UX01ZWLH-",
+      "width": "1"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "interpretation": {
+          "evidence": "host-finite",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Shift ohne CLR-Maskierung; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Shift without CLR masking; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "amount=0,31,32,33",
+      "id": "shift",
+      "label_de": "Shift ohne CLR-Maskierung",
+      "label_en": "Shift without CLR masking",
+      "latency": "unmeasured",
+      "observation": "result",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "combinational",
+      "values": "00000001",
+      "width": "32"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für LP-02 Binärprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for LP-02 binary profile; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "RV32I-MMIO-1",
+      "id": "lp02",
+      "label_de": "LP-02 Binärprofil",
+      "label_en": "LP-02 binary profile",
+      "latency": "unmeasured",
+      "observation": "retirement-and-bus",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "clock-edge",
+      "values": "0/1",
+      "width": "32"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FENCE-Sichtbarkeit; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FENCE visibility; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für FENCE-Sichtbarkeit ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for FENCE visibility is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FENCE-Sichtbarkeit; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FENCE visibility; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FENCE-Sichtbarkeit; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FENCE visibility; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "FENCE-Ordnung ist EEI-Vertrag statt Sprachschlüsselwort.",
+          "reason_en": "FENCE ordering is an EEI contract, not a language keyword.",
+          "status": "not-applicable"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "FENCE-Ordnung ist EEI-Vertrag statt Sprachschlüsselwort.",
+          "reason_en": "FENCE ordering is an EEI contract, not a language keyword.",
+          "status": "not-applicable"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "FENCE-Ordnung ist EEI-Vertrag statt Sprachschlüsselwort.",
+          "reason_en": "FENCE ordering is an EEI contract, not a language keyword.",
+          "status": "not-applicable"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "FENCE-Ordnung ist EEI-Vertrag statt Sprachschlüsselwort.",
+          "reason_en": "FENCE ordering is an EEI contract, not a language keyword.",
+          "status": "not-applicable"
+        }
+      },
+      "configuration": "pred/succ-RWIO",
+      "id": "fence",
+      "label_de": "FENCE-Sichtbarkeit",
+      "label_en": "FENCE visibility",
+      "latency": "unmeasured",
+      "observation": "observer-order",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "visibility-order",
+      "values": "classes-RWIO",
+      "width": "32"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FPGA-Lehrprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FPGA teaching profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für FPGA-Lehrprofil ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for FPGA teaching profile is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FPGA-Lehrprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FPGA teaching profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FPGA-Lehrprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FPGA teaching profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FPGA-Lehrprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FPGA teaching profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FPGA-Lehrprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FPGA teaching profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FPGA-Lehrprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FPGA teaching profile; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für FPGA-Lehrprofil; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for FPGA teaching profile; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "f1-clock-10ns",
+      "id": "fpga_profile",
+      "label_de": "FPGA-Lehrprofil",
+      "label_en": "FPGA teaching profile",
+      "latency": "unmeasured",
+      "observation": "timing-and-resource",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "640-LUT/380-FF/2-RAM/0-DSP-fictional",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "10ns-assumption",
+      "values": "0/1",
+      "width": "32"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für VHDL-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for VHDL migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für VHDL-Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for VHDL migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für VHDL-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for VHDL migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für VHDL-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for VHDL migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für VHDL-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for VHDL migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für VHDL-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for VHDL migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für VHDL-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for VHDL migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für VHDL-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for VHDL migration; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "VHDL-2008",
+      "id": "vhdl",
+      "label_de": "VHDL-Migration",
+      "label_en": "VHDL migration",
+      "latency": "unmeasured",
+      "observation": "language-boundary",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0/1",
+      "width": "8"
+    },
+    {
+      "cells": {
+        "elab_ir": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Verilog-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Verilog migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "fpga": {
+          "evidence": "none",
+          "reason_de": "Für Verilog-Migration ist diese Kombination im f1-Lehrprofil ohne konkrete Geräte- und Werkzeugdaten nicht qualifiziert.",
+          "reason_en": "This combination for Verilog migration is not qualified in fictional f1 without concrete device and tool data.",
+          "status": "not-qualified"
+        },
+        "interpretation": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Verilog-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Verilog migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "native": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Verilog-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Verilog migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Verilog-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Verilog migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "verilog_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Verilog-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Verilog migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_export": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Verilog-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Verilog migration; no concrete API or product evidence is established.",
+          "status": "target"
+        },
+        "vhdl_import": {
+          "evidence": "none",
+          "reason_de": "Ziel des betrachteten Fertigstands für Verilog-Migration; konkrete API und Produktnachweis nicht festgelegt.",
+          "reason_en": "Intended completed capability for Verilog migration; no concrete API or product evidence is established.",
+          "status": "target"
+        }
+      },
+      "configuration": "Verilog-2001",
+      "id": "verilog",
+      "label_de": "Verilog-Migration",
+      "label_en": "Verilog migration",
+      "latency": "unmeasured",
+      "observation": "language-boundary",
+      "profile": {
+        "fpga": "f1-fictional-not-qualified",
+        "future": "hypothetical-csharp-hdl-future",
+        "hdl": "VHDL-2008 / Verilog-2001",
+        "isa": "RV32I-2.1"
+      },
+      "resources": "unknown",
+      "syntax": "pseudocode-not-confirmed",
+      "time": "elaboration",
+      "values": "0/1/X/Z",
+      "width": "8"
+    }
+  ],
+  "schema": "ex134-v1"
+}

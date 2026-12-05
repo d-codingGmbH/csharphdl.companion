@@ -1,0 +1,8 @@
+# Fictional automation proposal, NOT accepted LP-01 behavior or a product API.
+# Claimed intent: remove the combinational out_ready -> in_ready path.
+current:   in_ready = !pending || out_ready
+proposal:  in_ready = !pending
+# Everything else stays fixed in this thought experiment:
+# sync reset suppresses both transfers and clears pending, not data;
+# accepted input becomes input XOR FF; output uses pre-edge stored data.
+# A full entry with valid input and out_ready=1 exposes the behavioral difference.

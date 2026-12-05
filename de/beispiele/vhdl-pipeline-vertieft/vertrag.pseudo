@@ -1,0 +1,12 @@
+EX-081 — Sprachunabhängiger Vertrag für die Migration
+Eingänge: clock, reset, x[8]; Ausgang: y[8]; interner Zustand: q[8], y[8]
+Vor der steigenden Flanke bei stabilen binären Werten für reset und x:
+  old_q := q
+  if reset = 1:
+    next_q := 00; next_y := 00
+  else:
+    next_q := x XOR FF; next_y := old_q
+  q und y nach der steigenden Flanke gleichzeitig aktualisieren
+Beobachten, sobald die Zustandsänderungen und die kombinatorische Ausbreitung abgeschlossen sind.
+Der Anfangszustand bleibt offen. Der Reset ist synchron und aktiv high.
+Die Simulator-API und die genaue Scheduling-Region sind frei wählbar, solange der Beobachtungspunkt stimmt.

@@ -1,0 +1,21 @@
+// EX-028: Pseudocode zum Speicherverhalten.
+// RAM mit einem Takt, einem Lese- und einem Schreibport sowie vier 8-Bit-Wörtern.
+// Bei aktivem Zugriff Adressen auf 0..3 und Schreibdaten auf 0..255 prüfen.
+// Ungültige aktive Transaktionen werden verworfen. Der Zustand bleibt dabei erhalten.
+on rising edge:
+    old_output = output
+    if read_enable:
+        if write_enable and read_address == write_address:
+            output.next = choose_by_collision_mode(
+                old_memory[read_address], write_data, old_output)
+        else:
+            output.next = old_memory[read_address]
+    else:
+        output.next = old_output
+    if write_enable:
+        memory.next[write_address] = write_data
+// Im Kollisionsfall die alten Daten (read-first) oder die neuen Daten (write-first) ausgeben
+// oder den alten Ausgang halten (no-change). Byte-Freigaben und getrennte Takte sind hier ausgeklammert.
+
+// ROM: Bei aktiver Lesefreigabe an der steigenden Flanke den Tabellenwert ausgeben.
+// Ungültige aktive Adressen zurückweisen. Bei inaktiver Lesefreigabe den Ausgang halten.

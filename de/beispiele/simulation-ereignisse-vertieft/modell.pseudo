@@ -1,0 +1,13 @@
+# EX-057 - lokaler Lehrvertrag; keine C#-HDL-Syntax
+# Eingaben rst und en sind vor der Flanke stabil, Werte sind binär.
+# D0: alte Register p,q und bisher stabile Ausgänge y,z beobachten.
+# D1: Folgezustände gleichzeitig aus alten Werten übernehmen:
+if rst:        next_p, next_q = 0, 0
+else if en:    next_p, next_q = 1, p
+else:          next_p, next_q = p, q
+p, q = next_p, next_q
+# D2: ausschließlich danach y aus den neuen Registern berechnen.
+y = p XOR q
+# D3: ausschließlich danach z aus dem neuen y berechnen.
+z = NOT y
+# Erst nach D3 den stabilen Vergleich durchführen.

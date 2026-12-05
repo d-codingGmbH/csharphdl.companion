@@ -1,0 +1,16 @@
+{
+  "config": "f1",
+  "core_count": 1,
+  "description": "pseudo HDL for LP-02 + LP-01 + MMIO",
+  "kind": "placeholder-not-compiled-hdl",
+  "lp01_width": 8,
+  "parents": {
+    "eei": "cccf525b1aa9ba3811a888353d88b72a66fc6fae23c732000b5e9dc596a31fdb",
+    "exporter": "8b5d74f3e3840700477bad0872e19c236297e4c3cdcaf8039062e2b20cec42a8",
+    "params": "605d4776f3c3bc96558def8aebfc881e16099b9a7443a4426da048b625bd45c6",
+    "source": "241e6d1fe77cbf1146240378c409f45735c6cc65764c606724729d32827638bd",
+    "vectors": "447e69d01426f77ddcdbc50e80ee5c530dc6296909de8066037f9dd1111f2efd"
+  },
+  "schema": "ex132-v1",
+  "xlen": 32
+}

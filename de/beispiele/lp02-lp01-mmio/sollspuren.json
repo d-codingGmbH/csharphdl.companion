@@ -1,0 +1,1616 @@
+{
+  "input-output": {
+    "initial": {
+      "armed": false,
+      "full": false,
+      "data": null,
+      "event": false
+    },
+    "edges": [
+      {
+        "reset": true,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870916,
+          "mask": 1,
+          "data": 53,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870916,
+          "mask": 1,
+          "data": 53,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870912,
+          "mask": 15,
+          "data": 0,
+          "rd": 1
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870920,
+          "mask": 1,
+          "data": 0,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870920,
+          "mask": 1,
+          "data": 0,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870920,
+          "mask": 1,
+          "data": 0,
+          "rd": 0
+        }
+      },
+      {
+        "reset": true,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870920,
+          "mask": 1,
+          "data": 0,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      }
+    ],
+    "expected": [
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          true,
+          202,
+          false,
+          1,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          true,
+          202,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          false,
+          true,
+          202,
+          false,
+          1,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          true,
+          202,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          true,
+          202,
+          false,
+          1,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          true,
+          202,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          2
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          true,
+          202,
+          false,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "before": [
+          false,
+          true,
+          202,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          true,
+          202,
+          false,
+          1,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          true,
+          202,
+          false,
+          true,
+          true,
+          false,
+          true,
+          false,
+          202
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          1,
+          1,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          1,
+          1,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          false,
+          1,
+          1,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          false,
+          1,
+          1,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          1,
+          1,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          false,
+          1,
+          1,
+          0,
+          null
+        ]
+      }
+    ]
+  },
+  "full-stall-reset": {
+    "initial": {
+      "armed": true,
+      "full": true,
+      "data": 202,
+      "event": false
+    },
+    "edges": [
+      {
+        "reset": false,
+        "event_in": true,
+        "request": {
+          "op": "W",
+          "address": 536870916,
+          "mask": 1,
+          "data": 53,
+          "rd": 0
+        }
+      },
+      {
+        "reset": true,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870916,
+          "mask": 1,
+          "data": 53,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      }
+    ],
+    "expected": [
+      {
+        "before": [
+          true,
+          true,
+          202,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          true,
+          202,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          true,
+          202,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      }
+    ]
+  },
+  "events": {
+    "initial": {
+      "armed": true,
+      "full": false,
+      "data": null,
+      "event": true
+    },
+    "edges": [
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870924,
+          "mask": 2,
+          "data": 257,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": true,
+        "request": {
+          "op": "W",
+          "address": 536870924,
+          "mask": 1,
+          "data": 1,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870924,
+          "mask": 1,
+          "data": 1,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": true,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870924,
+          "mask": 1,
+          "data": 0,
+          "rd": 0
+        }
+      }
+    ],
+    "expected": [
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      }
+    ]
+  },
+  "errors": {
+    "initial": {
+      "armed": true,
+      "full": false,
+      "data": null,
+      "event": false
+    },
+    "edges": [
+      {
+        "reset": false,
+        "event_in": true,
+        "request": {
+          "op": "W",
+          "address": 536870912,
+          "mask": 15,
+          "data": 0,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870912,
+          "mask": 15,
+          "data": 0,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870916,
+          "mask": 15,
+          "data": 0,
+          "rd": 1
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": true,
+        "event_in": true,
+        "request": null
+      }
+    ],
+    "expected": [
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          1,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          1,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          1,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          2,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          2,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          0,
+          0,
+          2,
+          null
+        ]
+      }
+    ]
+  },
+  "events-read": {
+    "initial": {
+      "armed": true,
+      "full": false,
+      "data": null,
+      "event": false
+    },
+    "edges": [
+      {
+        "reset": false,
+        "event_in": true,
+        "request": {
+          "op": "R",
+          "address": 536870924,
+          "mask": 1,
+          "data": 0,
+          "rd": 1
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870924,
+          "mask": 2,
+          "data": 0,
+          "rd": 1
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870924,
+          "mask": 1,
+          "data": 0,
+          "rd": 1
+        }
+      }
+    ],
+    "expected": [
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          0
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          0
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          1
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "wide-lanes": {
+    "initial": {
+      "armed": true,
+      "full": false,
+      "data": null,
+      "event": true
+    },
+    "edges": [
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870924,
+          "mask": 12,
+          "data": 1,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870924,
+          "mask": 3,
+          "data": 0,
+          "rd": 1
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870924,
+          "mask": 15,
+          "data": 1,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "W",
+          "address": 536870916,
+          "mask": 15,
+          "data": 305419829,
+          "rd": 0
+        }
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": null
+      },
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870920,
+          "mask": 15,
+          "data": 0,
+          "rd": 1
+        }
+      }
+    ],
+    "expected": [
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          1
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          true,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false,
+          null
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          true,
+          202,
+          false,
+          1,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          false,
+          true,
+          202,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          null
+        ],
+        "accepted": false,
+        "after": [
+          true,
+          true,
+          202,
+          false,
+          1,
+          0,
+          0,
+          null
+        ]
+      },
+      {
+        "before": [
+          true,
+          true,
+          202,
+          false,
+          true,
+          true,
+          false,
+          true,
+          false,
+          202
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          1,
+          1,
+          0,
+          202
+        ]
+      }
+    ]
+  },
+  "read-ignores-write-data": {
+    "initial": {
+      "armed": true,
+      "full": false,
+      "data": null,
+      "event": false
+    },
+    "edges": [
+      {
+        "reset": false,
+        "event_in": false,
+        "request": {
+          "op": "R",
+          "address": 536870912,
+          "mask": 15,
+          "data": 3735928559,
+          "rd": 1
+        }
+      }
+    ],
+    "expected": [
+      {
+        "before": [
+          true,
+          false,
+          null,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          1
+        ],
+        "accepted": true,
+        "after": [
+          false,
+          false,
+          null,
+          false,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

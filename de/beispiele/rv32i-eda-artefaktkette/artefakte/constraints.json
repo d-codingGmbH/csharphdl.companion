@@ -1,0 +1,72 @@
+{
+  "clock": {
+    "name": "clk",
+    "period_ns": 10.0,
+    "uncertainty_ns": 1.0
+  },
+  "config": "f1",
+  "description": "virtual clock and simplified I/O conventions",
+  "exceptions": [],
+  "io": {
+    "event_in": {
+      "direction": "in",
+      "max_ns": 2.0,
+      "min_ns": 1.0
+    },
+    "reset": {
+      "direction": "in",
+      "max_ns": 2.0,
+      "min_ns": 1.0
+    },
+    "sample_data": {
+      "direction": "in",
+      "max_ns": 2.0,
+      "min_ns": 1.0
+    },
+    "sample_ready": {
+      "direction": "out",
+      "max_ns": 2.5,
+      "min_ns": 0.5
+    },
+    "sample_valid": {
+      "direction": "in",
+      "max_ns": 2.0,
+      "min_ns": 1.0
+    },
+    "sink_data": {
+      "direction": "out",
+      "max_ns": 2.5,
+      "min_ns": 0.5
+    },
+    "sink_ready": {
+      "direction": "in",
+      "max_ns": 2.0,
+      "min_ns": 1.0
+    },
+    "sink_valid": {
+      "direction": "out",
+      "max_ns": 2.5,
+      "min_ns": 0.5
+    }
+  },
+  "parents": {
+    "hdl": "6466674555944d96598d5f09335191447f41891b144befbbf586ec2c39dcbcb6"
+  },
+  "ports": {
+    "event_in": "in",
+    "reset": "in",
+    "sample_data": "in",
+    "sample_ready": "out",
+    "sample_valid": "in",
+    "sink_data": "out",
+    "sink_ready": "in",
+    "sink_valid": "out"
+  },
+  "schema": "ex132-v1",
+  "selected_objects": [
+    "reg_launch",
+    "reg_capture",
+    "sink_ready",
+    "sample_ready"
+  ]
+}

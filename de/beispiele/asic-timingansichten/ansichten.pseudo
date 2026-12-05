@@ -1,0 +1,15 @@
+# EX-078: frei erfundene Konfiguration, keine Werkzeug- oder C#-HDL-Syntax.
+# Setup-/Holdpfade pro Szenario koennen verschiedene Endpunkte haben.
+for mode in [functional, scan-shift]:
+    select constraints C-mode-02
+    for pvt in [slow, fast]:
+        select netlist NL-02 and cell_library LIB-pvt-02
+        choose RC-MAX-02 for the assumed late path
+        choose RC-MIN-02 for the assumed early path
+        setup_slack = period + capture_skew - setup - setup_uncertainty
+                      - cq_max - data_path_max
+        hold_slack = cq_min + data_path_min
+                     - capture_skew - hold - hold_uncertainty
+        report identity, endpoints, edges, assumptions, slack and coverage
+# Fehlende Sicht oder veralteter Auftrag: Ergebnis nicht als aktuell ausgeben.
+# Kein Werkzeuglauf und keine Aussage ueber eine reale PDK/Technologie.

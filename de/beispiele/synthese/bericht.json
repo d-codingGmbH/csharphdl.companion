@@ -1,0 +1,19 @@
+{
+  "example": "EX-017",
+  "kind": "fictional-teaching-report",
+  "source": "export.pseudo",
+  "tool": null,
+  "target": null,
+  "cases": [
+    {
+      "width": 4,
+      "declared_state_bits": 5,
+      "diagnostics": ["COMBINATIONAL_READY_PATH", "SYNCHRONOUS_VALID_RESET"]
+    },
+    {
+      "width": 8,
+      "declared_state_bits": 9,
+      "diagnostics": ["COMBINATIONAL_READY_PATH", "SYNCHRONOUS_VALID_RESET"]
+    }
+  ]
+}

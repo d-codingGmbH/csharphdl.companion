@@ -1,0 +1,12 @@
+EX-067 -- Prüfplan als Pseudocode, keine C#-HDL-Syntax
+for each LP-T01 ... LP-T06:
+    run specified positive host trace
+    require exit 0 and exact expected PASS line
+    run its specified faulty host model on the identical trace
+    require exit 1 and its exact, independently documented FAIL line
+if any actual status or complete diagnostic differs:
+    report which subrun failed; aggregate exit 1
+else:
+    report 12 expected subruns; aggregate exit 0
+# A mismatch between expected and observed FAIL text is itself a failure.
+# The executed model and reference traces are Python, not this pseudocode.

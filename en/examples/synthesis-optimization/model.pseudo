@@ -1,0 +1,13 @@
+# EX-071: fictional binary teaching model expressed in pseudocode.
+# q and d are 2 bits wide. h, reset and enable are each 1 bit wide.
+# q and h update together at the active edge.
+source output y := q XOR (if h then 0b00 else 0b00)
+source next q := if reset then 0b00 else if enable then d else q
+source next h := if reset then 0 else if enable then NOT h else h
+
+# Candidate: only the settled output y is observable.
+optimized output y := q
+optimized next q := if reset then 0b00 else if enable then d else q
+
+# Fault case: keep one of the source model's two 0b00 branches intact.
+# The mutant changes only the h=1 branch to 0b11, making h observable.

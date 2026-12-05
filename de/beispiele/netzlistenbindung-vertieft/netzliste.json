@@ -1,0 +1,8 @@
+{
+  "format": "EX086-fictional-v1",
+  "top": "filter_bit",
+  "ports": {"a": "input", "b": "input", "y": "output"},
+  "instances": [
+    {"name": "gate0", "cell": "AND_NOT_T", "pins": {"A": "a", "B": "b", "Y": "y"}}
+  ]
+}

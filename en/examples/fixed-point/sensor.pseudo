@@ -1,0 +1,14 @@
+EX-035: sensor conversion, mathematical pseudocode
+input: integer ADC value a, 0 <= a <= 1023
+output: signed 16-bit raw value q, scale 1/16 degree
+
+n := 1056 * a - 163680
+d := 1023
+k := floor(n / d)
+r := n - k * d                 // 0 <= r < d
+if 2 * r < d: q := k
+else if 2 * r > d: q := k + 1
+else if k is even: q := k
+else: q := k + 1
+require -32768 <= q <= 32767
+return q

@@ -1,0 +1,17 @@
+PSEUDOCODE EX-005 - Zustandsmodell, kein C# HDL
+
+ANNAHME: binäre Zustandsbits a, b und binäre Eingänge reset, enable
+ANNAHME: reset wirkt synchron und ist bei hohem Pegel aktiv
+ANNAHME: reset hat Vorrang vor enable
+
+AN der steigenden Taktflanke:
+    old_a := a vor der Flanke
+    old_b := b vor der Flanke
+    WENN reset = 1:
+        next_a, next_b := 0, 0
+    SONST WENN enable = 0:
+        next_a, next_b := old_a, old_b
+    SONST:
+        next_a, next_b := old_b, old_a
+    next_a und next_b gemeinsam sichtbar machen
+ENDE der Flanke

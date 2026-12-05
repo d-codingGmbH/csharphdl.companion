@@ -1,0 +1,30 @@
+// EX-053: LP-01 teaching contract in language-neutral pseudocode.
+// IF-03: shared rising edge; reset is synchronous and active at 1.
+// Pre-edge state: pending (1 bit), data (8 bits).
+// Before an effective reset edge, pending cannot be assumed clear.
+input reset, in_valid, in_data[8], out_ready
+output in_ready, out_valid, out_data[8]
+
+// Combinational outputs depend on the old state and current inputs:
+out_valid := pending
+out_data  := data                    // payload valid only when out_valid = 1
+in_ready  := (NOT pending) OR out_ready
+
+// IF-01 / IF-02: events use pre-edge values.
+take_in  := (NOT reset) AND in_valid AND in_ready
+take_out := (NOT reset) AND out_valid AND out_ready
+
+// Define next states in parallel; default to holding data.
+next_pending := pending
+next_data := data
+if reset:
+    next_pending := 0                // R05: cancel, no transfers
+else if take_in:
+    next_pending := 1                // also when take_out is 1 on this edge
+    next_data := in_data XOR 11111111  // R01: exactly eight bits
+else if take_out:
+    next_pending := 0                // R02: old word delivered without replacement
+
+// Full + !out_ready: in_ready=0, no transfers, hold data (R03).
+// Full + out_ready + in_valid: deliver old data and store the new word (R04).
+// Empty: out_valid=0, so no fall-through transfer on this edge (R06).

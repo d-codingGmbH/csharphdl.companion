@@ -1,0 +1,10 @@
+# Fiktiver Scanvergleich, aktive steigende Flanke, je ein Bit q0 und q1.
+# Sowohl Spezifikation als auch Kandidat: synchroner Reset hat Prioritaet.
+normal_spec(reset, d0, d1):
+    wenn reset: q0, q1 = 0, 0
+    sonst:      q0, q1 = d0, d1
+scan_candidate(reset, scan_enable, scan_in, d0, d1):
+    wenn reset:              q0, q1 = 0, 0
+    sonst wenn scan_enable:  q0, q1 = scan_in, vorflanke(q0)
+    sonst:                   q0, q1 = d0, d1
+scan_out = vorflanke(q1)  # beim Schieben an der Flanke beobachtet

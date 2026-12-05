@@ -1,0 +1,10 @@
+# EX-073: fictional timing arithmetic; all inputs are in the same time unit.
+# Skew = destination clock arrival - source clock arrival.
+# Launch at 0; setup capture at T + skew; hold capture at skew.
+setup_arrival = cq_max + data_max
+setup_required = T + skew - setup_time - setup_uncertainty
+setup_slack = setup_required - setup_arrival
+hold_arrival = cq_min + data_min
+hold_required = skew + hold_time + hold_uncertainty
+hold_slack = hold_arrival - hold_required
+# Nonnegative slack satisfies the stated single modeled inequality only.

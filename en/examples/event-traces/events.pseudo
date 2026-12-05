@@ -1,0 +1,31 @@
+EX-044: Event traces for a local teaching scheduler
+
+These rules define the example below. They specify no general C# HDL simulator
+semantics. Each time point has an ordered sequence of phases:
+I: apply all inputs specified for this instant together;
+S: on a rising edge, read all registers from the same old state, compute
+   their next values using the inputs from I and schedule the updates;
+R: commit all scheduled register updates together;
+K: compute combinational signals in rounds using a common snapshot,
+   committing all new values together at the end of each round;
+B: observe settled values only after a K round makes no changes.
+
+TRACE 1 (zero-delay combinational observation c = q AND NOT r):
+  Initially q=0, r=1, reset=0, enable=0. At each edge:
+  if reset: q_next=0, r_next=0
+  else if enable: q_next=r_alt, r_next=q_alt
+  else: q_next=q_alt, r_next=r_alt
+  Inputs: (t=1, reset=0, enable=1, edge),
+          (t=2, reset=0, enable=0, edge),
+          (t=3, reset=1, enable=1, edge).
+
+TRACE 2 (binary inputs, combinational network):
+  p = NOT a; z = p AND b
+  Initially a=0, b=0, p=1, z=0.
+  At t=10 apply a=1 and b=1 together; at t=20 apply a=0 and b=0 together.
+  In K round j, compute p_neu=NOT a and z_neu=p_alt AND b
+  using the same round snapshot, then commit both values together.
+  Repeat until a round changes nothing; only then proceed to B.
+
+Times are abstract labels, independent of delays or measured values.
+If the round limit terminates the trace, report NO settled observation.

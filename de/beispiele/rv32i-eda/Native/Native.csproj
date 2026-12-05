@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../rv32i-kern/Runner/Program.cs" Link="Program.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CSharpHDL.Abstractions" />
+    <PackageReference Include="CSharpHDL.Compiler" />
+    <PackageReference Include="CSharpHDL.Generators" />
+    <PackageReference Include="CSharpHDL.Model" />
+    <PackageReference Include="CSharpHDL.Protocol" />
+    <PackageReference Include="CSharpHDL.Runtime" />
+    <PackageReference Include="CSharpHDL.Verilog" />
+    <PackageReference Include="CSharpHDL.Verilog.Physical" />
+    <PackageReference Include="CSharpHDL.Vhdl" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+  </ItemGroup>
+</Project>

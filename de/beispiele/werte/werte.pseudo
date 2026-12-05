@@ -1,0 +1,19 @@
+PSEUDOCODE EX-004 — Modell für Bitmuster und Zahlen
+
+Annahme für diese Beispiele: binäre Eingaben und explizite Bitbreiten
+
+A4 := Bitmuster 1101, vorzeichenlos interpretiert
+B4 := Bitmuster 1101, im Zweierkomplement interpretiert
+A8 := A4 durch Auffüllen mit Nullen von 4 Bit auf 8 Bit erweitern
+B8 := B4 mit Vorzeichenerweiterung von 4 Bit auf 8 Bit erweitern
+
+C4 := Bitmuster 0111, im Zweierkomplement interpretiert
+D4 := Bitmuster 0011, im Zweierkomplement interpretiert
+SUM4 := die unteren 4 Bit der mathematischen Summe C4 + D4
+
+E8 := Bitmuster 00011101
+LOW4 := die unteren 4 Bit von E8
+
+F4 := Bitmuster 1111
+G4 := Bitmuster 0001
+F4 und G4 zuerst vorzeichenlos, dann im Zweierkomplement vergleichen

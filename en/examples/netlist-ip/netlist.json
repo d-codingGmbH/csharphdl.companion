@@ -1,0 +1,89 @@
+{
+  "top": "xor8_net",
+  "inputs": [
+    "x0",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7"
+  ],
+  "outputs": [
+    "y0",
+    "y1",
+    "y2",
+    "y3",
+    "y4",
+    "y5",
+    "y6",
+    "y7"
+  ],
+  "instances": [
+    {
+      "name": "u0",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x0",
+        "Y": "y0"
+      }
+    },
+    {
+      "name": "u1",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x1",
+        "Y": "y1"
+      }
+    },
+    {
+      "name": "u2",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x2",
+        "Y": "y2"
+      }
+    },
+    {
+      "name": "u3",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x3",
+        "Y": "y3"
+      }
+    },
+    {
+      "name": "u4",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x4",
+        "Y": "y4"
+      }
+    },
+    {
+      "name": "u5",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x5",
+        "Y": "y5"
+      }
+    },
+    {
+      "name": "u6",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x6",
+        "Y": "y6"
+      }
+    },
+    {
+      "name": "u7",
+      "cell": "INV_T1",
+      "pins": {
+        "I": "x7",
+        "Y": "y7"
+      }
+    }
+  ]
+}

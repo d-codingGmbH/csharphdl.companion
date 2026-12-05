@@ -1,0 +1,20 @@
+EX-040: Bit widths and two's complement, a language-neutral teaching contract
+
+n is a positive integer and bits is an n-bit pattern.
+unsigned(bits) := value of the pattern in the range 0 .. 2^n - 1
+signed(bits) := unsigned(bits) if the top bit is 0
+                otherwise unsigned(bits) - 2^n
+encode_n(integer) := integer modulo 2^n as an n-bit pattern
+
+Zero extension from n to m > n bits: prepend m-n zeros.
+Sign extension from n to m > n bits: prepend m-n copies of the top bit.
+Truncation to m < n bits retains the m least significant bits.
+Discarded bits do not imply rounding or saturation.
+
+Addition and subtraction with an n-bit result:
+    result := encode_n(unsigned(a) + unsigned(b))
+    result := encode_n(unsigned(a) - unsigned(b))
+The bit operations are the same for both interpretations. The numeric
+interpretation of the result and the question of mathematical overflow
+must be considered separately. This teaching contract defines the arithmetic
+independently of any particular C# HDL API.

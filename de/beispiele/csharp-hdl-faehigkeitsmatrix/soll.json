@@ -1,0 +1,230 @@
+{
+  "hierarchy": {
+    "0": [],
+    "2": [
+      "g[0]",
+      "g[1]"
+    ]
+  },
+  "nine_to_four": {
+    "-": "X",
+    "0": "0",
+    "1": "1",
+    "H": "1",
+    "L": "0",
+    "U": "X",
+    "W": "X",
+    "X": "X",
+    "Z": "Z"
+  },
+  "queries": [
+    {
+      "filters": {
+        "id": "generate_static",
+        "profile.future": "hypothetical-csharp-hdl-future"
+      },
+      "ids": [
+        "generate_static"
+      ]
+    },
+    {
+      "filters": {
+        "configuration": "VHDL-2008",
+        "profile.hdl": "VHDL-2008 / Verilog-2001"
+      },
+      "ids": [
+        "vhdl"
+      ]
+    },
+    {
+      "filters": {
+        "observation": "timing-and-resource",
+        "profile.fpga": "f1-fictional-not-qualified"
+      },
+      "ids": [
+        "fpga_profile"
+      ]
+    },
+    {
+      "filters": {
+        "configuration": "N=0"
+      },
+      "ids": [
+        "generate_zero"
+      ]
+    },
+    {
+      "filters": {
+        "observation": "result",
+        "width": "32"
+      },
+      "ids": [
+        "shift"
+      ]
+    },
+    {
+      "filters": {
+        "observation": "reduced-value",
+        "values": "UX01ZWLH-"
+      },
+      "ids": [
+        "logic_reduction"
+      ]
+    },
+    {
+      "filters": {
+        "time": "runtime"
+      },
+      "ids": [
+        "generate_dynamic"
+      ]
+    },
+    {
+      "filters": {
+        "observation": "diagnostic"
+      },
+      "ids": [
+        "generate_dynamic",
+        "logic_unresolved"
+      ]
+    },
+    {
+      "filters": {
+        "resources": "640-LUT/380-FF/2-RAM/0-DSP-fictional"
+      },
+      "ids": [
+        "fpga_profile"
+      ]
+    },
+    {
+      "filters": {
+        "latency": "not-applicable"
+      },
+      "ids": [
+        "generate_dynamic",
+        "logic_unresolved"
+      ]
+    },
+    {
+      "filters": {
+        "cells.native.status": "target",
+        "configuration": "N=2;mode=COPY"
+      },
+      "ids": [
+        "generate_static"
+      ]
+    },
+    {
+      "filters": {
+        "cells.vhdl_import.status": "not-qualified"
+      },
+      "ids": [
+        "migration_parametric"
+      ]
+    },
+    {
+      "filters": {
+        "cells.verilog_import.status": "not-qualified"
+      },
+      "ids": [
+        "migration_parametric",
+        "logic9",
+        "logic_resolved",
+        "logic_reduction"
+      ]
+    },
+    {
+      "filters": {
+        "cells.fpga.status": "not-applicable"
+      },
+      "ids": [
+        "generate_dynamic",
+        "logic_unresolved"
+      ]
+    },
+    {
+      "filters": {
+        "cells.elab_ir.evidence": "host-finite"
+      },
+      "ids": [
+        "generate_zero",
+        "generate_multi"
+      ]
+    },
+    {
+      "filters": {
+        "cells.vhdl_export.status": "not-applicable"
+      },
+      "ids": [
+        "fence"
+      ]
+    },
+    {
+      "filters": {
+        "cells.verilog_export.status": "not-applicable"
+      },
+      "ids": [
+        "fence"
+      ]
+    },
+    {
+      "filters": {
+        "cells.interpretation.evidence": "host-finite"
+      },
+      "ids": [
+        "logic_resolved",
+        "logic_unresolved",
+        "logic_reduction",
+        "shift"
+      ]
+    },
+    {
+      "filters": {
+        "configuration": "RV32I-MMIO-1",
+        "profile.isa": "RV32I-2.1"
+      },
+      "ids": [
+        "lp02"
+      ]
+    },
+    {
+      "filters": {
+        "observation": "parameter-preservation"
+      },
+      "ids": [
+        "migration_parametric"
+      ]
+    }
+  ],
+  "resolved_samples": {
+    "0+1": "X",
+    "H+L": "W",
+    "Z+-": "X",
+    "single--": "-"
+  },
+  "schema": "ex134-reference-v1",
+  "shift": {
+    "0": 1,
+    "31": 2147483648,
+    "32": 0,
+    "33": 0
+  },
+  "status_rows": {
+    "fence": "TTTNNNNQ",
+    "fpga_profile": "TTTTTTTQ",
+    "generate_dynamic": "TTTTTTTN",
+    "generate_multi": "TTTTTTTT",
+    "generate_static": "TTTTTTTT",
+    "generate_zero": "TTTTTTTT",
+    "logic9": "TTTTTQQQ",
+    "logic_reduction": "TTTTTQQQ",
+    "logic_resolved": "TTTTTQQQ",
+    "logic_unresolved": "TTTTTTTN",
+    "lp02": "TTTTTTTT",
+    "migration_parametric": "TTTQQQQQ",
+    "migration_specialized": "TTTTTTTQ",
+    "shift": "TTTTTTTT",
+    "verilog": "TTTTTTTQ",
+    "vhdl": "TTTTTTTQ"
+  }
+}

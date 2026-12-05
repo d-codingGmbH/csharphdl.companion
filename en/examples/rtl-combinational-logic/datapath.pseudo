@@ -1,0 +1,12 @@
+PSEUDOCODE EX-006 - conceptual equations, not C# HDL
+inputs: select[2], d0[4], d1[4], d2[4], d3[4], a[4], b[4]
+outputs: y[4], onehot[4], sum[5]
+all input bits are binary; a and b are unsigned
+
+case select:
+    00: y := d0; onehot := 0001
+    01: y := d1; onehot := 0010
+    10: y := d2; onehot := 0100
+    11: y := d3; onehot := 1000
+
+sum := the five-bit representation of (unsigned(a) + unsigned(b))

@@ -1,0 +1,25 @@
+LEHRPROFIL LP-02-EEI — PSEUDOCODE, KEINE PRODUKT-API
+
+Ein einzelner Hart führt Zugriffe in Programmreihenfolge aus.
+ROM = 0x00000000..0x0000FFFF: Lesen und Instruktionszugriff erlaubt, Schreiben verboten.
+RAM = 0x10000000..0x1000FFFF: Lesen und Schreiben erlaubt, Ausführen verboten.
+Sonst: Zugriffsfehler. Speicher ist byteadressiert und little-endian.
+Synchrone Resetabtastung an der aktiven Flanke: PC = 0; x1..x31 = 0.
+Das ist eine LP-02-Wahl. x0 liest stets 0; Schreibversuche auf x0 werden verworfen.
+
+Bei Datenzugriff mit Breite 2 oder 4 prüfe zuerst die Ausrichtung.
+Prüfe danach alle Byteadressen auf Adressraumbereich und Zugriffsrecht.
+Bei Fehler: kein Speicherzugriff und kein Zielregister-Schreiben;
+  melde der Umgebung einen präzisen Trap mit auslösendem PC, Grund und Adresse.
+Auch wenn ein Load x0 als Ziel hat: prüfe und führe den Zugriff aus;
+  mögliche Fehler und vereinbarte Beobachtungseffekte bleiben erhalten.
+
+Dieses Modell schreibt Speicher unmittelbar und puffert oder spekuliert nicht.
+Sein externer Lesezähler beobachtet erfolgreiche Lesevorgänge, ohne eine
+MMIO-Adresse, einen weiteren Hart oder ein Gerät zu definieren.
+FENCE erzeugt zwischen Vorgängern und Nachfolgern einen sichtbaren
+Ordnungspunkt; in diesem Profil bleibt die Reihenfolge vor und nach ihm erhalten.
+FENCE.TSO darf hier die stärkere Ordnung von FENCE RW,RW bereitstellen.
+
+Das Modell dekodiert keine Instruktion und definiert keinen CSR-Trapmechanismus,
+keinen privilegierten Modus, keine Sprungzielprüfung und keinen Taktgenerator.

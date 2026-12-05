@@ -1,0 +1,17 @@
+# EX-099: expliziter Lehrvertrag, keine C#-HDL- oder Analogsolver-API
+# Analytisches x(t) = (t / 32 ns) V; edges t_k = 2*k ns.
+# Einheiten: h in V, code dimensionslos, code width 4.
+# Sender ohne Rückstau: consumer_ready immer 1.
+at each rising edge:
+  before := (valid, code)
+  if reset:
+    no sample, no transfer
+    h := 0 V; valid := 0; code := 0
+  else:
+    if before.valid: transfer(before.code)
+    sample := x(t_k)
+    h := sample
+    code := clamp(floor(16*sample/V + 1/2), 0, 15)
+    valid := 1
+# h bleibt bis zur nächsten nicht durch Reset unterdrückten Abtastflanke konstant,
+# außer dass Reset h ausdrücklich auf 0 setzt; Ausgabe erfolgt nach der Flanke.

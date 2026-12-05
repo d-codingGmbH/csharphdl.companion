@@ -1,0 +1,7 @@
+{
+  "clock": "clk",
+  "id": "f1",
+  "profile": "teaching-f1-v1",
+  "schema": "ex136-config-v1",
+  "target": "fictional-fpga"
+}

@@ -1,0 +1,12 @@
+# EX-061: teaching contract in language-neutral notation rather than C# HDL or SVA.
+# Samples i and i+1 are taken before consecutive active edges.
+for each pair (current, next):
+    if current.reset == 0 and current.valid == 1 and current.ready == 0:
+        count activation
+        if next.reset == 1:
+            count reset cancellation
+        else:
+            count completed check
+            require next.valid == 1 and next.data == current.data
+# A final sample with no successor leaves the observation open.
+# Progress requires a separate environmental assumption and is outside this check.

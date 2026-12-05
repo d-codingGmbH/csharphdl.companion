@@ -1,0 +1,15 @@
+EX-043: Vollständige kombinatorische Zuweisung im sprachunabhängigen Lehrmodell
+Stabile binäre Eingaben s, a, b; erwartet wird y = a bei s = 0, sonst y = b.
+
+VOLLSTÄNDIGE BERECHNUNG (hier festgelegte Zuweisungsreihenfolge):
+    y := a               // Vorgabewert für das lokale Ergebnis
+    IF s = 1: y := b    // spätere lokale Zuweisung überschreibt die Vorgabe
+    OUTPUT y
+
+UNVOLLSTÄNDIGE VARIANTE mit ausdrücklich vereinbartem Werterhalt:
+    y := zuletzt beobachtetes y
+    IF s = 1: y := b
+    OUTPUT y
+
+Der unvollständige Zweig behält bei s = 0 den alten Wert nur in diesem
+gewählten Fehlermodell. Das Verhalten ist keine allgemeine C#-HDL- oder Syntheseregel.

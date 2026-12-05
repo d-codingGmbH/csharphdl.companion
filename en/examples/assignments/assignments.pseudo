@@ -1,0 +1,15 @@
+EX-043: combinational completeness, language-neutral teaching contract
+Binary stable inputs s, a, b; expected y = a if s = 0, else y = b.
+
+COMPLETE CALCULATION (locally agreed assignment order):
+    y := a               // default for local result
+    IF s = 1: y := b    // later local assignment overwrites default
+    OUTPUT y
+
+INCOMPLETE ALTERNATIVE under an explicit retention assumption:
+    y := previous observed y
+    IF s = 1: y := b
+    OUTPUT y
+
+The incomplete branch retains the prior value when s = 0 only under this
+chosen fault model. It is not a general C# HDL or synthesis rule.

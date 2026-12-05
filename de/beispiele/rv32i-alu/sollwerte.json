@@ -1,0 +1,317 @@
+{
+  "profile": "binary-32-RV32I-selected-ALU",
+  "status": "host-model",
+  "cases": [
+    {
+      "name": "add-wrap",
+      "op": "ADD",
+      "a": 4294967295,
+      "b": 1,
+      "expected": 0
+    },
+    {
+      "name": "add-signed-overflow",
+      "op": "ADD",
+      "a": 2147483647,
+      "b": 1,
+      "expected": 2147483648
+    },
+    {
+      "name": "add-zero",
+      "op": "ADD",
+      "a": 0,
+      "b": 0,
+      "expected": 0
+    },
+    {
+      "name": "sub-wrap",
+      "op": "SUB",
+      "a": 0,
+      "b": 1,
+      "expected": 4294967295
+    },
+    {
+      "name": "sub-equal",
+      "op": "SUB",
+      "a": 2147483648,
+      "b": 2147483648,
+      "expected": 0
+    },
+    {
+      "name": "and-mixed",
+      "op": "AND",
+      "a": 4278255360,
+      "b": 252645135,
+      "expected": 251662080
+    },
+    {
+      "name": "or-mixed",
+      "op": "OR",
+      "a": 4278255360,
+      "b": 252645135,
+      "expected": 4279238415
+    },
+    {
+      "name": "xor-mixed",
+      "op": "XOR",
+      "a": 4278255360,
+      "b": 252645135,
+      "expected": 4027576335
+    },
+    {
+      "name": "slt-negative",
+      "op": "SLT",
+      "a": 4294967295,
+      "b": 1,
+      "expected": 1
+    },
+    {
+      "name": "slt-positive-negative",
+      "op": "SLT",
+      "a": 1,
+      "b": 4294967295,
+      "expected": 0
+    },
+    {
+      "name": "slt-min-max",
+      "op": "SLT",
+      "a": 2147483648,
+      "b": 2147483647,
+      "expected": 1
+    },
+    {
+      "name": "sltu-high",
+      "op": "SLTU",
+      "a": 4294967295,
+      "b": 1,
+      "expected": 0
+    },
+    {
+      "name": "sltu-low-high",
+      "op": "SLTU",
+      "a": 1,
+      "b": 4294967295,
+      "expected": 1
+    },
+    {
+      "name": "sltu-min-max",
+      "op": "SLTU",
+      "a": 2147483648,
+      "b": 2147483647,
+      "expected": 0
+    },
+    {
+      "name": "sltiu-negative-minus-one",
+      "op": "SLTIU",
+      "a": 1,
+      "b": 4095,
+      "expected": 1
+    },
+    {
+      "name": "sltiu-minus-one-equal",
+      "op": "SLTIU",
+      "a": 4294967295,
+      "b": 4095,
+      "expected": 0
+    },
+    {
+      "name": "sltiu-negative-minus-2048",
+      "op": "SLTIU",
+      "a": 4096,
+      "b": 2048,
+      "expected": 1
+    },
+    {
+      "name": "sltiu-positive",
+      "op": "SLTIU",
+      "a": 2047,
+      "b": 2047,
+      "expected": 0
+    },
+    {
+      "name": "sll-0",
+      "op": "SLL",
+      "a": 1,
+      "b": 0,
+      "expected": 1
+    },
+    {
+      "name": "sll-31",
+      "op": "SLL",
+      "a": 1,
+      "b": 31,
+      "expected": 2147483648
+    },
+    {
+      "name": "sll-32",
+      "op": "SLL",
+      "a": 1,
+      "b": 32,
+      "expected": 1
+    },
+    {
+      "name": "sll-33",
+      "op": "SLL",
+      "a": 1,
+      "b": 33,
+      "expected": 2
+    },
+    {
+      "name": "sll-64",
+      "op": "SLL",
+      "a": 1,
+      "b": 64,
+      "expected": 1
+    },
+    {
+      "name": "sll-low-five",
+      "op": "SLL",
+      "a": 1,
+      "b": 4294967295,
+      "expected": 2147483648
+    },
+    {
+      "name": "srl-negative-31",
+      "op": "SRL",
+      "a": 2147483648,
+      "b": 31,
+      "expected": 1
+    },
+    {
+      "name": "srl-32",
+      "op": "SRL",
+      "a": 2147483648,
+      "b": 32,
+      "expected": 2147483648
+    },
+    {
+      "name": "srl-33",
+      "op": "SRL",
+      "a": 2147483648,
+      "b": 33,
+      "expected": 1073741824
+    },
+    {
+      "name": "sra-negative-1",
+      "op": "SRA",
+      "a": 2147483648,
+      "b": 1,
+      "expected": 3221225472
+    },
+    {
+      "name": "sra-negative-31",
+      "op": "SRA",
+      "a": 2147483648,
+      "b": 31,
+      "expected": 4294967295
+    },
+    {
+      "name": "sra-negative-32",
+      "op": "SRA",
+      "a": 2147483648,
+      "b": 32,
+      "expected": 2147483648
+    },
+    {
+      "name": "sra-positive-31",
+      "op": "SRA",
+      "a": 2147483647,
+      "b": 31,
+      "expected": 0
+    },
+    {
+      "name": "slli-0",
+      "op": "SLLI",
+      "a": 1,
+      "b": 0,
+      "expected": 1,
+      "funct7": 0
+    },
+    {
+      "name": "slli-31",
+      "op": "SLLI",
+      "a": 1,
+      "b": 31,
+      "expected": 2147483648,
+      "funct7": 0
+    },
+    {
+      "name": "srli-31",
+      "op": "SRLI",
+      "a": 2147483648,
+      "b": 31,
+      "expected": 1,
+      "funct7": 0
+    },
+    {
+      "name": "srai-31",
+      "op": "SRAI",
+      "a": 2147483648,
+      "b": 31,
+      "expected": 4294967295,
+      "funct7": 32
+    },
+    {
+      "name": "srai-0",
+      "op": "SRAI",
+      "a": 2147483648,
+      "b": 0,
+      "expected": 2147483648,
+      "funct7": 32
+    },
+    {
+      "name": "sltiu-minus-one-distinguishes",
+      "op": "SLTIU",
+      "a": 4096,
+      "b": 4095,
+      "expected": 1
+    }
+  ],
+  "mutations": [
+    {
+      "fault": "unbounded_add",
+      "case": "add-wrap",
+      "wrong": 4294967296
+    },
+    {
+      "fault": "saturating_sub",
+      "case": "sub-wrap",
+      "wrong": 0
+    },
+    {
+      "fault": "slt_unsigned",
+      "case": "slt-negative",
+      "wrong": 0
+    },
+    {
+      "fault": "sltu_signed",
+      "case": "sltu-high",
+      "wrong": 1
+    },
+    {
+      "fault": "sltiu_zeroextend",
+      "case": "sltiu-minus-one-distinguishes",
+      "wrong": 0
+    },
+    {
+      "fault": "unmasked_register_shift",
+      "case": "sll-32",
+      "wrong": 0
+    },
+    {
+      "fault": "unmasked_register_shift",
+      "case": "sll-33",
+      "wrong": 0
+    },
+    {
+      "fault": "sra_as_srl",
+      "case": "sra-negative-31",
+      "wrong": 1
+    },
+    {
+      "fault": "srl_as_sra",
+      "case": "srl-negative-31",
+      "wrong": 4294967295
+    }
+  ]
+}

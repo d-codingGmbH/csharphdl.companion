@@ -1,0 +1,72 @@
+{
+  "alu": {
+    "model": "Book.EX116.Hardware",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-alu/Hardware.cs"
+    ]
+  },
+  "registers": {
+    "model": "Book.EX117.Hardware",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-registersatz/Hardware.cs"
+    ]
+  },
+  "decoder": {
+    "model": "Book.EX118.Hardware",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-dekoder/Hardware.cs"
+    ]
+  },
+  "immediates": {
+    "model": "Book.EX119.Hardware",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-immediate-referenz/Hardware.cs"
+    ]
+  },
+  "flow": {
+    "model": "Book.EX121.Hardware",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-kontrollfluss-referenz/Hardware.cs"
+    ]
+  },
+  "control": {
+    "model": "Book.LP02.InstructionControl",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-kern/InstructionControl.cs"
+    ]
+  },
+  "memory": {
+    "model": "Book.LP02.MemoryAccess",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-kern/MemoryAccess.cs"
+    ]
+  },
+  "execution": {
+    "model": "Book.LP02.Execution",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-kern/Execution.cs"
+    ]
+  },
+  "controller": {
+    "model": "Book.LP02.Controller",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-kern/Controller.cs"
+    ]
+  },
+  "bus": {
+    "model": "Book.LP02.SystemBus",
+    "sources": [
+      "csharp-hdl/Widths.cs",
+      "rv32i-kern/SystemBus.cs"
+    ]
+  }
+}

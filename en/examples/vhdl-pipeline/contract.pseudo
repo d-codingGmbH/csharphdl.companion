@@ -1,0 +1,12 @@
+EX-081 -- conceptual migration contract, not executable C# HDL
+Inputs: clock, reset, x[8]; output: y[8]; internal state: q[8], y[8]
+Before a rising edge with stable binary reset and x:
+  old_q := q
+  if reset = 1:
+    next_q := 00; next_y := 00
+  else:
+    next_q := x XOR FF; next_y := old_q
+  update q and y simultaneously after the rising edge
+Observe after the updates and combinational propagation have settled.
+No startup state is specified. Reset is synchronous, active high.
+No simulator API or exact scheduling region is implied.

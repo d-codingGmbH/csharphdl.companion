@@ -1,0 +1,14 @@
+# Fiktiver Lehrvertrag; keine ausfuehrbare C#-HDL-API.
+# q ist eine FIFO der Kapazitaet zwei, alle Aktionen verwenden einen Takt.
+out_valid = length(q) > 0
+in_ready = length(q) < 2 or out_ready
+input_transfer = not reset and in_valid and in_ready
+output_transfer = not reset and out_valid and out_ready
+
+on rising_edge:
+    if reset:
+        q.clear_valid_entries() # Speicherbits muessen nicht geloescht werden
+    else:
+        if output_transfer: deliver(q.remove_oldest())
+        if input_transfer: q.append(in_data XOR FF)
+# Leerer Ausgang hat kein gueltiges Datenwort und keinen Durchgriff.

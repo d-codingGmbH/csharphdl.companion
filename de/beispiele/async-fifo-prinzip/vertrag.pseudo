@@ -1,0 +1,22 @@
+# EX-095; Pseudocode, keine C#-HDL-API
+capacity = 4; pointer modulus = 8; addresses = pointer modulo 4
+initially after coordinated reset: w = r = all synchronizer stages = 0
+
+writer edge:
+  full_before = (w - decode_gray(sync2_read_pointer)) modulo 8 == 4
+  if offer and not full_before:
+    ram[w modulo 4] = offered_word
+    w = (w + 1) modulo 8
+  sync2_read_pointer = OLD sync1_read_pointer
+  sync1_read_pointer = gray(read_pointer_before_this_edge)
+
+reader edge:
+  empty_before = r == decode_gray(sync2_write_pointer)
+  if want and not empty_before:
+    consume ram[r modulo 4]
+    r = (r + 1) modulo 8
+  sync2_write_pointer = OLD sync1_write_pointer
+  sync1_write_pointer = gray(write_pointer_before_this_edge)
+
+# Keine zeitgleichen Flanken. Der Sender hält ein nicht angenommenes Wort stabil.
+# Exakt diese diskrete Lehrspur ist kein physischer CDC-Nachweis.

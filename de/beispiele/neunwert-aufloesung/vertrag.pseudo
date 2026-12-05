@@ -1,0 +1,23 @@
+// EX-110: sprachneutraler Lehrvertrag; keine C#-HDL-API.
+// Werte U, X, 0, 1, Z, W, L, H, -; '-' ist hier ein Wert,
+// kein universelles Platzhaltermuster für einen Vergleich.
+
+RESOLVE(contributions):
+  REQUIRE alle Beiträge sind Werte der Neunwertdomäne
+  IF count == 0: RETURN Z
+  IF count == 1: RETURN contributions[0]     // auch '-' bleibt '-'
+  RETURN IEEE_1164_RESOLUTION_FOR_ALL(contributions)
+  // Bei zwei und mehr Beiträgen gelten u. a. U + 0 -> U,
+  // 0 + 1 -> X, H + L -> W, 0 + H -> 0 und Z + '-' -> X.
+
+// Ein eigener binärer Operator ist NICHT die Treiberauflösung:
+// IEEE-1164 AND(U, 0) -> 0; dagegen RESOLVE([U, 0]) -> U.
+
+// Ausdrücklich gewähltes verlustbehaftetes Lehrprofil:
+TO_FOUR(U | X | W | -) -> X
+TO_FOUR(0 | L) -> 0
+TO_FOUR(1 | H) -> 1
+TO_FOUR(Z) -> Z
+TO_BINARY(0) -> 0; TO_BINARY(1) -> 1
+TO_BINARY(X | Z) -> REJECT
+// Konvertierung ist keine bijektive Abbildung und keine Belegung von X/Z.

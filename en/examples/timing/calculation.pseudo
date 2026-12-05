@@ -1,0 +1,11 @@
+// EX-018: arithmetic model only; no STA tool or HDL execution.
+// All values are in ns. Launch clock arrival is the time origin.
+// skew = capture clock arrival - launch clock arrival.
+setup_arrival  = clock_to_q_max + data_max
+setup_required = period + skew - setup_uncertainty - setup_time
+setup_slack    = setup_required - setup_arrival
+
+hold_arrival   = clock_to_q_min + data_min
+hold_required  = skew + hold_uncertainty + hold_time
+hold_slack     = hold_arrival - hold_required
+// Negative slack violates this example's respective simplified constraint.

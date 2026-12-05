@@ -1,0 +1,17 @@
+EX-042: Zwei 2-Bit-Register; sprachneutraler, nicht ausfuehrbarer Pseudocode
+
+Register A, B: je zwei binaere Bits; Anfangswerte fuer jede Spur explizit.
+Eingaenge R, L, E: je ein binaeres Bit; X, Y: je zwei binaere Bits.
+An jeder vereinbarten aktiven Flanke werden Eingaenge und alter Zustand
+zugleich betrachtet. Der naechste Zustand ist:
+
+    wenn R = 1:           A_next := 0; B_next := 0
+    sonst wenn L = 1:     A_next := X; B_next := Y
+    sonst wenn E = 1:     A_next := B_alt; B_next := A_alt
+    sonst:                A_next := A_alt; B_next := B_alt
+
+Nach dieser Entscheidung werden A_next und B_next gleichzeitig zum Zustand.
+Annahmen: synchroner aktiver Reset, R hat Vorrang vor L und E; L vor E.
+An der Flanke gelesene Werte sind binaer und im Lehrmodell wohldefiniert.
+Zwischenflanken, physisches Timing, X/Z und konkrete Schedulerregeln sind
+nicht festgelegt. Die spaetere C#-HDL-Umsetzung ist separat zu pruefen.

@@ -1,0 +1,1112 @@
+{
+  "cases": [
+    {
+      "name": "reset and x0 remain zero",
+      "actions": [
+        {
+          "op": "set",
+          "reg": 0,
+          "value": 17
+        }
+      ],
+      "registers": [
+        0,
+        1,
+        31
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "set",
+            "register": 0,
+            "actual": 0
+          }
+        ],
+        "events": [],
+        "registers": {
+          "0": 0,
+          "1": 0,
+          "31": 0
+        },
+        "memory": {},
+        "reset_pc": 0
+      },
+      "observe_reset_pc": true
+    },
+    {
+      "name": "load to x0 still performs read",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 0,
+          "address": 268435456,
+          "size": 4,
+          "reg": 0
+        }
+      ],
+      "registers": [
+        0
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 305419896
+          }
+        ],
+        "events": [
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 305419896
+          }
+        ],
+        "registers": {
+          "0": 0
+        },
+        "memory": {},
+        "read_count": 1
+      },
+      "observe_read_count": true
+    },
+    {
+      "name": "load to x0 still traps on denied access",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 4,
+          "address": 268500992,
+          "size": 4,
+          "reg": 0
+        }
+      ],
+      "registers": [
+        0
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "load-access-fault",
+            "address": 268500992
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "load-access-fault",
+            "address": 268500992
+          }
+        ],
+        "registers": {
+          "0": 0
+        },
+        "memory": {},
+        "read_count": 0
+      },
+      "observe_read_count": true
+    },
+    {
+      "name": "misalignment before access fault",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 8,
+          "address": 268500993,
+          "size": 2,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "trap",
+            "pc": 8,
+            "cause": "load-address-misaligned",
+            "address": 268500993
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 8,
+            "cause": "load-address-misaligned",
+            "address": 268500993
+          }
+        ],
+        "registers": {
+          "1": 0
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "misaligned store does not change bytes",
+      "actions": [
+        {
+          "op": "set",
+          "reg": 1,
+          "value": 42
+        },
+        {
+          "op": "store",
+          "pc": 4,
+          "address": 268435457,
+          "size": 4,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [
+        268435456,
+        268435457,
+        268435458,
+        268435459
+      ],
+      "expected": {
+        "results": [
+          {
+            "kind": "set",
+            "register": 1,
+            "actual": 42
+          },
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "store-address-misaligned",
+            "address": 268435457
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "store-address-misaligned",
+            "address": 268435457
+          }
+        ],
+        "registers": {
+          "1": 42
+        },
+        "memory": {
+          "268435456": 120,
+          "268435457": 86,
+          "268435458": 52,
+          "268435459": 18
+        }
+      }
+    },
+    {
+      "name": "little endian store and reload",
+      "actions": [
+        {
+          "op": "set",
+          "reg": 1,
+          "value": 2309737967
+        },
+        {
+          "op": "store",
+          "pc": 0,
+          "address": 268435456,
+          "size": 4,
+          "reg": 1
+        },
+        {
+          "op": "load",
+          "pc": 4,
+          "address": 268435456,
+          "size": 4,
+          "reg": 2
+        }
+      ],
+      "registers": [
+        1,
+        2
+      ],
+      "memory": [
+        268435456,
+        268435457,
+        268435458,
+        268435459
+      ],
+      "expected": {
+        "results": [
+          {
+            "kind": "set",
+            "register": 1,
+            "actual": 2309737967
+          },
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 4,
+            "value": 2309737967
+          },
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 2309737967
+          }
+        ],
+        "events": [
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 4,
+            "value": 2309737967
+          },
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 2309737967
+          }
+        ],
+        "registers": {
+          "1": 2309737967,
+          "2": 2309737967
+        },
+        "memory": {
+          "268435456": 239,
+          "268435457": 205,
+          "268435458": 171,
+          "268435459": 137
+        }
+      }
+    },
+    {
+      "name": "x0 as store source writes zero",
+      "actions": [
+        {
+          "op": "store",
+          "pc": 0,
+          "address": 268435456,
+          "size": 1,
+          "reg": 0
+        }
+      ],
+      "registers": [
+        0
+      ],
+      "memory": [
+        268435456
+      ],
+      "expected": {
+        "results": [
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 1,
+            "value": 0
+          }
+        ],
+        "events": [
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 1,
+            "value": 0
+          }
+        ],
+        "registers": {
+          "0": 0
+        },
+        "memory": {
+          "268435456": 0
+        }
+      }
+    },
+    {
+      "name": "ROM read and execute",
+      "actions": [
+        {
+          "op": "fetch",
+          "pc": 0,
+          "address": 0,
+          "size": 4
+        },
+        {
+          "op": "load",
+          "pc": 4,
+          "address": 0,
+          "size": 4,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "fetch",
+            "address": 0,
+            "size": 4,
+            "value": 19
+          },
+          {
+            "kind": "read",
+            "address": 0,
+            "size": 4,
+            "value": 19
+          }
+        ],
+        "events": [
+          {
+            "kind": "fetch",
+            "address": 0,
+            "size": 4,
+            "value": 19
+          },
+          {
+            "kind": "read",
+            "address": 0,
+            "size": 4,
+            "value": 19
+          }
+        ],
+        "registers": {
+          "1": 19
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "ROM write protected",
+      "actions": [
+        {
+          "op": "set",
+          "reg": 1,
+          "value": 255
+        },
+        {
+          "op": "store",
+          "pc": 4,
+          "address": 0,
+          "size": 1,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [
+        0
+      ],
+      "expected": {
+        "results": [
+          {
+            "kind": "set",
+            "register": 1,
+            "actual": 255
+          },
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "store-access-fault",
+            "address": 0
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "store-access-fault",
+            "address": 0
+          }
+        ],
+        "registers": {
+          "1": 255
+        },
+        "memory": {
+          "0": 19
+        }
+      }
+    },
+    {
+      "name": "RAM is non-executable",
+      "actions": [
+        {
+          "op": "fetch",
+          "pc": 268435456,
+          "address": 268435456,
+          "size": 4
+        }
+      ],
+      "registers": [],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "trap",
+            "pc": 268435456,
+            "cause": "instruction-access-fault",
+            "address": 268435456
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 268435456,
+            "cause": "instruction-access-fault",
+            "address": 268435456
+          }
+        ],
+        "registers": {},
+        "memory": {}
+      }
+    },
+    {
+      "name": "last aligned RAM halfword",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 0,
+          "address": 268500990,
+          "size": 2,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "read",
+            "address": 268500990,
+            "size": 2,
+            "value": 48042
+          }
+        ],
+        "events": [
+          {
+            "kind": "read",
+            "address": 268500990,
+            "size": 2,
+            "value": 48042
+          }
+        ],
+        "registers": {
+          "1": 48042
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "32-bit address does not wrap to ROM",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 0,
+          "address": 4294967292,
+          "size": 4,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "trap",
+            "pc": 0,
+            "cause": "load-access-fault",
+            "address": 4294967292
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 0,
+            "cause": "load-access-fault",
+            "address": 4294967292
+          }
+        ],
+        "registers": {
+          "1": 0
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "FENCE orders immediately visible memory observations",
+      "actions": [
+        {
+          "op": "set",
+          "reg": 1,
+          "value": 2864434397
+        },
+        {
+          "op": "store",
+          "pc": 0,
+          "address": 268435456,
+          "size": 4,
+          "reg": 1
+        },
+        {
+          "op": "fence",
+          "before": "RW",
+          "after": "RW",
+          "variant": "FENCE"
+        },
+        {
+          "op": "load",
+          "pc": 4,
+          "address": 268435456,
+          "size": 4,
+          "reg": 2
+        }
+      ],
+      "registers": [
+        1,
+        2
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "set",
+            "register": 1,
+            "actual": 2864434397
+          },
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          },
+          {
+            "kind": "fence",
+            "variant": "FENCE",
+            "before": "RW",
+            "after": "RW"
+          },
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          }
+        ],
+        "events": [
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          },
+          {
+            "kind": "fence",
+            "variant": "FENCE",
+            "before": "RW",
+            "after": "RW"
+          },
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          }
+        ],
+        "registers": {
+          "1": 2864434397,
+          "2": 2864434397
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "FENCE.TSO selects stronger full RW order",
+      "actions": [
+        {
+          "op": "set",
+          "reg": 1,
+          "value": 2864434397
+        },
+        {
+          "op": "store",
+          "pc": 0,
+          "address": 268435456,
+          "size": 4,
+          "reg": 1
+        },
+        {
+          "op": "fence",
+          "before": "RW",
+          "after": "RW",
+          "variant": "FENCE.TSO"
+        },
+        {
+          "op": "load",
+          "pc": 4,
+          "address": 268435456,
+          "size": 4,
+          "reg": 2
+        }
+      ],
+      "registers": [
+        1,
+        2
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "set",
+            "register": 1,
+            "actual": 2864434397
+          },
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          },
+          {
+            "kind": "fence",
+            "variant": "FENCE.TSO",
+            "before": "RW",
+            "after": "RW"
+          },
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          }
+        ],
+        "events": [
+          {
+            "kind": "write",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          },
+          {
+            "kind": "fence",
+            "variant": "FENCE.TSO",
+            "before": "RW",
+            "after": "RW"
+          },
+          {
+            "kind": "read",
+            "address": 268435456,
+            "size": 4,
+            "value": 2864434397
+          }
+        ],
+        "registers": {
+          "1": 2864434397,
+          "2": 2864434397
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "last aligned RAM word",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 0,
+          "address": 268500988,
+          "size": 4,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "read",
+            "address": 268500988,
+            "size": 4,
+            "value": 3148480512
+          }
+        ],
+        "events": [
+          {
+            "kind": "read",
+            "address": 268500988,
+            "size": 4,
+            "value": 3148480512
+          }
+        ],
+        "registers": {
+          "1": 3148480512
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "last aligned ROM word",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 0,
+          "address": 65532,
+          "size": 4,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "read",
+            "address": 65532,
+            "size": 4,
+            "value": 0
+          }
+        ],
+        "events": [
+          {
+            "kind": "read",
+            "address": 65532,
+            "size": 4,
+            "value": 0
+          }
+        ],
+        "registers": {
+          "1": 0
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "x0 as store source still faults on protected ROM",
+      "actions": [
+        {
+          "op": "store",
+          "pc": 0,
+          "address": 0,
+          "size": 1,
+          "reg": 0
+        }
+      ],
+      "registers": [
+        0
+      ],
+      "memory": [
+        0
+      ],
+      "expected": {
+        "results": [
+          {
+            "kind": "trap",
+            "pc": 0,
+            "cause": "store-access-fault",
+            "address": 0
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 0,
+            "cause": "store-access-fault",
+            "address": 0
+          }
+        ],
+        "registers": {
+          "0": 0
+        },
+        "memory": {
+          "0": 19
+        }
+      }
+    },
+    {
+      "name": "address directly above ROM faults",
+      "actions": [
+        {
+          "op": "load",
+          "pc": 0,
+          "address": 65536,
+          "size": 1,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "trap",
+            "pc": 0,
+            "cause": "load-access-fault",
+            "address": 65536
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 0,
+            "cause": "load-access-fault",
+            "address": 65536
+          }
+        ],
+        "registers": {
+          "1": 0
+        },
+        "memory": {}
+      }
+    },
+    {
+      "name": "synchronous reset at active edge",
+      "actions": [
+        {
+          "op": "seed_pc",
+          "value": 16
+        },
+        {
+          "op": "set",
+          "reg": 1,
+          "value": 7
+        },
+        {
+          "op": "set",
+          "reg": 31,
+          "value": 9
+        },
+        {
+          "op": "reset"
+        }
+      ],
+      "registers": [
+        0,
+        1,
+        31
+      ],
+      "memory": [
+        268435456
+      ],
+      "expected": {
+        "results": [
+          {
+            "kind": "seed_pc",
+            "actual": 16
+          },
+          {
+            "kind": "set",
+            "register": 1,
+            "actual": 7
+          },
+          {
+            "kind": "set",
+            "register": 31,
+            "actual": 9
+          },
+          {
+            "kind": "reset",
+            "pc": 0
+          }
+        ],
+        "events": [
+          {
+            "kind": "reset",
+            "pc": 0
+          }
+        ],
+        "registers": {
+          "0": 0,
+          "1": 0,
+          "31": 0
+        },
+        "memory": {
+          "268435456": 120
+        }
+      }
+    },
+    {
+      "name": "faulting load preserves destination",
+      "actions": [
+        {
+          "op": "set",
+          "reg": 1,
+          "value": 77
+        },
+        {
+          "op": "load",
+          "pc": 4,
+          "address": 4294967295,
+          "size": 4,
+          "reg": 1
+        }
+      ],
+      "registers": [
+        1
+      ],
+      "memory": [],
+      "expected": {
+        "results": [
+          {
+            "kind": "set",
+            "register": 1,
+            "actual": 77
+          },
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "load-address-misaligned",
+            "address": 4294967295
+          }
+        ],
+        "events": [
+          {
+            "kind": "trap",
+            "pc": 4,
+            "cause": "load-address-misaligned",
+            "address": 4294967295
+          }
+        ],
+        "registers": {
+          "1": 77
+        },
+        "memory": {}
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "fault": "writable_x0",
+      "case": "reset and x0 remain zero",
+      "field": "registers",
+      "wrong": {
+        "0": 17,
+        "1": 0,
+        "31": 0
+      }
+    },
+    {
+      "fault": "skip_x0_load",
+      "case": "load to x0 still performs read",
+      "field": "events",
+      "wrong": []
+    },
+    {
+      "fault": "skip_x0_load",
+      "case": "load to x0 still traps on denied access",
+      "field": "events",
+      "wrong": []
+    },
+    {
+      "fault": "allow_misaligned",
+      "case": "misalignment before access fault",
+      "field": "events",
+      "wrong": [
+        {
+          "kind": "trap",
+          "pc": 8,
+          "cause": "load-access-fault",
+          "address": 268500993
+        }
+      ]
+    },
+    {
+      "fault": "write_rom",
+      "case": "ROM write protected",
+      "field": "memory",
+      "wrong": {
+        "0": 255
+      }
+    },
+    {
+      "fault": "wrap_address",
+      "case": "32-bit address does not wrap to ROM",
+      "field": "events",
+      "wrong": [
+        {
+          "kind": "read",
+          "address": 4294967292,
+          "size": 4,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "fault": "big_endian",
+      "case": "little endian store and reload",
+      "field": "memory",
+      "wrong": {
+        "268435456": 137,
+        "268435457": 171,
+        "268435458": 205,
+        "268435459": 239
+      }
+    },
+    {
+      "fault": "omit_fence",
+      "case": "FENCE orders immediately visible memory observations",
+      "field": "events",
+      "wrong": [
+        {
+          "kind": "write",
+          "address": 268435456,
+          "size": 4,
+          "value": 2864434397
+        },
+        {
+          "kind": "read",
+          "address": 268435456,
+          "size": 4,
+          "value": 2864434397
+        }
+      ]
+    },
+    {
+      "fault": "defer_store_past_fence",
+      "case": "FENCE orders immediately visible memory observations",
+      "field": "registers",
+      "wrong": {
+        "1": 2864434397,
+        "2": 305419896
+      }
+    },
+    {
+      "fault": "defer_store_past_fence",
+      "case": "FENCE.TSO selects stronger full RW order",
+      "field": "registers",
+      "wrong": {
+        "1": 2864434397,
+        "2": 305419896
+      }
+    },
+    {
+      "fault": "reset_keeps_registers",
+      "case": "synchronous reset at active edge",
+      "field": "registers",
+      "wrong": {
+        "0": 0,
+        "1": 7,
+        "31": 9
+      }
+    }
+  ]
+}

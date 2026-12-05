@@ -1,0 +1,11 @@
+{
+  "units": "ps",
+  "purpose": "Fictional fixed-input timing arithmetic, not an EDA result",
+  "cases": [
+    {"id": "A", "period": 10000, "skew": 200, "cq_max": 1000, "data_max": 9000, "setup": 300, "u_setup": 100, "cq_min": 300, "data_min": 500, "hold": 200, "u_hold": 50},
+    {"id": "B", "period": 10000, "skew": 200, "cq_max": 1000, "data_max": 7800, "setup": 300, "u_setup": 100, "cq_min": 300, "data_min": 350, "hold": 200, "u_hold": 50},
+    {"id": "C", "period": 8000, "skew": -150, "cq_max": 600, "data_max": 6600, "setup": 250, "u_setup": 200, "cq_min": 180, "data_min": 120, "hold": 100, "u_hold": 50},
+    {"id": "D", "period": 8000, "skew": 500, "cq_max": 600, "data_max": 6600, "setup": 250, "u_setup": 200, "cq_min": 180, "data_min": 120, "hold": 100, "u_hold": 50},
+    {"id": "E", "period": 8000, "skew": 500, "cq_max": 600, "data_max": 7000, "setup": 250, "u_setup": 200, "cq_min": 180, "data_min": 500, "hold": 100, "u_hold": 50}
+  ]
+}

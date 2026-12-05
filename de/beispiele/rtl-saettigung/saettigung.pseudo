@@ -1,0 +1,10 @@
+EX-048: saturierende Addition und Grenzwertentscheidung (Lehrvertrag)
+Eingänge a, b, threshold: unsigned, je 8 Bit; nur binäre Werte.
+Erweitere a und b vor der Addition auf 9 Bit.
+wide := a + b
+if wide[8] == 1: y := 255; overflow := 1
+else: y := wide[7:0]; overflow := 0
+alarm := (a > threshold)  // strikt, nicht >=
+Alle Ausgänge sind für jede erlaubte Eingabe vollständig zugewiesen.
+Keine Pipeline, kein gespeicherter Zustand und keine Zeitverzögerung vereinbart.
+Dies ist sprachneutraler Pseudocode, keine C#-HDL-Syntax.

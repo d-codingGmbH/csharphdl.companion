@@ -1,0 +1,10 @@
+EX-048: Saturating addition and threshold comparison (design contract)
+Inputs a, b, threshold: unsigned, 8 bits each, binary values only.
+Extend a and b to 9 bits before adding.
+wide := a + b
+if wide[8] == 1: y := 255; overflow := 1
+else: y := wide[7:0]; overflow := 0
+alarm := (a > threshold)  // strict comparison, excludes >=
+Every permitted input fully determines every output.
+The contract specifies combinational behavior with no pipeline, stored state or delay.
+The listing uses language-independent pseudocode.

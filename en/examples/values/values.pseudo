@@ -1,0 +1,19 @@
+PSEUDOCODE EX-004 - conceptual model, not C# HDL
+
+ASSUME binary inputs and explicit widths for these examples
+
+A4 := bit pattern 1101, interpreted unsigned
+B4 := bit pattern 1101, interpreted as two's complement
+A8 := zero-extend A4 from 4 bits to 8 bits
+B8 := sign-extend B4 from 4 bits to 8 bits
+
+C4 := bit pattern 0111, interpreted as two's complement
+D4 := bit pattern 0011, interpreted as two's complement
+SUM4 := low 4 bits of mathematical sum C4 + D4
+
+E8 := bit pattern 00011101
+LOW4 := low 4 bits of E8
+
+F4 := bit pattern 1111
+G4 := bit pattern 0001
+COMPARE F4 and G4 as unsigned, then as two's complement

@@ -1,0 +1,21 @@
+EX-041: Vierwert-Auflösung und UND, sprachneutraler Lehrvertrag
+
+Werte := {0, 1, X, Z}. Auflösung ist eine symmetrische Funktion:
+    resolve(Z, a) := a
+    resolve(a, Z) := a
+    resolve(X, a) := X für a != Z
+    resolve(a, X) := X für a != Z
+    resolve(0, 1) := X; resolve(1, 0) := X
+    resolve(0, 0) := 0; resolve(1, 1) := 1
+
+Eine endliche Treibermenge wird von Z beginnend paarweise aufgelöst;
+auch null Treiber liefern in diesem Lehrvertrag Z. Treiberstärken und
+physikalische Pegel, Pull-ups und elektrische Eigenschaften werden nicht
+modelliert.
+
+UND wandelt jeden Z-Eingang zu X um; danach gilt:
+    0 AND irgendetwas := 0
+    1 AND 1 := 1
+    jeder andere Fall := X
+Die Auflösung mehrerer Treiber ist eine andere Operation als logisches UND.
+Diese Regeln sind bewusst festgelegte Lehrannahmen, keine Produktsemantik.

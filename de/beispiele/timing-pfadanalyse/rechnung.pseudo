@@ -1,0 +1,10 @@
+# EX-073: Fiktives Timingbeispiel. Alle Zeiten haben dieselbe Einheit.
+# Skew = Taktankunft am Zielregister - Taktankunft am Startregister.
+# Startflanke bei 0; Zielflanke bei T + skew (Setup) bzw. bei skew (Hold).
+setup_arrival = cq_max + data_max
+setup_required = T + skew - setup_time - setup_uncertainty
+setup_slack = setup_required - setup_arrival
+hold_arrival = cq_min + data_min
+hold_required = skew + hold_time + hold_uncertainty
+hold_slack = hold_arrival - hold_required
+# Eine Reserve ab null belegt nur, dass die betrachtete Ungleichung gilt.

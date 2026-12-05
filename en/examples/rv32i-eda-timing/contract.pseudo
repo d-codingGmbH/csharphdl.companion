@@ -1,0 +1,21 @@
+EX-133 -- illustrative pseudocode; no STA, tool, constraint language or product API
+
+MODEL f1: one clock source clk; listed input, output and timing endpoints;
+          period 10.0 ns, uncertainty 1.0 ns, two-state decimal arithmetic
+CONSTRAINT COVERAGE:
+    require the named clock and same-clock relation
+    require explicit minimum AND maximum on every listed input and output
+    require each selected register and ready path to match the named objects
+    require every exception to have the individually qualified, bounded pair
+    require report.target_hash == fingerprint(target)
+    require report.constraint_hash == fingerprint(constraints)
+REPORT (fictional elementary convention, setup only):
+    register slack = 10.0 - (0.6 + 4.2 + 0.5 + 1.0) = +3.7 ns
+    ready slack = 10.0 - (2.0 + 4.2 + 2.5 + 1.0) = +0.3 ns
+    degraded ready slack = 10.0 - (2.0 + 4.7 + 2.5 + 1.0) = -0.2 ns
+    independently check the specified illustrative minimum/hold case
+    do not infer coverage or minimum timing from positive setup slack
+DECISION:
+    green only when all constraints, endpoints, report identities,
+    both setup checks and the separate hold check pass
+A matching fingerprint identifies serialized bytes, not correctness or origin.

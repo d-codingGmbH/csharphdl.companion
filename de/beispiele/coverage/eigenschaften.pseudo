@@ -1,0 +1,15 @@
+PSEUDOCODE EX-012 - Spezifikation zur Überdeckungsmessung ohne ausführbare C#-HDL-Syntax
+Setze binäre Eingänge und eine gemeinsame steigende Taktflanke voraus.
+Beobachte LP-01 an jeder Flanke i vor der Flanke und nach der Zustandsaktualisierung:
+    if reset_before[i] == 1:
+        check pending_after[i] == 0
+    if reset_before[i] == 0 and pending_before[i] == 1
+       and out_ready_before[i] == 0:
+        check pending_after[i] == 1
+        check data_after[i] == data_before[i]
+    Erhöhe genau einen der Zähler reset, empty_idle, fill,
+        stall, replace, drain. Die Werte vor der Flanke bestimmen die Kategorie.
+
+# Zähle für jede Prüfung, wie oft sie ausgelöst wurde. Bei null Auslösungen bleibt sie ungeprüft.
+# Vergleiche die Ausgangsdaten separat mit unabhängig hergeleiteten Sollwerten.
+# Die Regeln beschreiben das Lehrmodell. Sie legen weder Assertion-Syntax noch Scheduler-Phasen von C# HDL fest.

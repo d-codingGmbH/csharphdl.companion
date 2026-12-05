@@ -1,0 +1,15 @@
+# EX-136: fachlicher Pseudocode, keine Produkt-API und keine HDL-Syntax
+budget proposals = 1; capability_queries <= 4; window_entries <= 4; abstract_steps <= 5
+query fictional capability entries and inspect bounded design/metric windows
+plan config=f1, exact input byte hashes, write-set={design.json},
+     change ready_path_ns 4.7 -> 4.2 and expected candidate hash
+verify fixed plan, exact input bytes and unchanged test/constraint contracts
+in fresh temporary copy apply exactly the allowed field edit
+verify all protected bytes, expected candidate bytes, XOR test and selected hold
+calculate only the fictional ready-path slack; require >= 0.2 ns
+patch-replay recorded input bytes and patch in a second fresh temporary copy
+compare candidate and protected byte identities
+emit host-pass only for this finite host case; no product/EDA/board qualification
+on stale/missing/unauthorized/negative result: host-rejected
+on synthetic budget timeout: host-incomplete
+board programming: separate explicit job; never execute here

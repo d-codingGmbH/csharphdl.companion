@@ -1,0 +1,1486 @@
+{
+  "de": {
+    "ch:idea-system": [
+      1,
+      1,
+      "grundlagen.tex"
+    ],
+    "ch:bits": [
+      1,
+      8950,
+      "grundlagen.tex"
+    ],
+    "ch:boolean": [
+      1,
+      15634,
+      "grundlagen.tex"
+    ],
+    "ch:time-state": [
+      1,
+      22541,
+      "grundlagen.tex"
+    ],
+    "ch:ide-setup": [
+      2,
+      0,
+      "ide-einrichtung.tex"
+    ],
+    "ch:number-representations-depth": [
+      3,
+      1,
+      "zahlendarstellung-vertieft.tex"
+    ],
+    "ch:fixed-point-basics": [
+      4,
+      1,
+      "festkomma-und-rundung.tex"
+    ],
+    "ch:boolean-design-methods": [
+      5,
+      0,
+      "boolesche-entwurfsverfahren.tex"
+    ],
+    "ch:system-requirements-depth": [
+      6,
+      1,
+      "systemanforderungen.tex"
+    ],
+    "ch:clock-state-depth": [
+      7,
+      1,
+      "takt-zustand-vertieft.tex"
+    ],
+    "ch:timing-boundaries-depth": [
+      8,
+      0,
+      "zeitverhalten-und-schnittstellen.tex"
+    ],
+    "ch:light-case-study": [
+      9,
+      0,
+      "systembeispiel-licht.tex"
+    ],
+    "ch:system-evidence-path": [
+      10,
+      1,
+      "systementwurf-pruefpfad.tex"
+    ],
+    "ch:csharp-host": [
+      11,
+      1,
+      "csharp-grundlagen.tex"
+    ],
+    "ch:csharp-host-vs-hardware": [
+      12,
+      1,
+      "csharp-host-und-hardware.tex"
+    ],
+    "ch:host-elaboration": [
+      13,
+      1,
+      "struktur.tex"
+    ],
+    "ch:modules-hierarchy": [
+      13,
+      7276,
+      "struktur.tex"
+    ],
+    "ch:elaboration-configuration-depth": [
+      14,
+      1,
+      "elaborierung-konfiguration-vertieft.tex"
+    ],
+    "ch:generate-structure-depth": [
+      15,
+      1,
+      "generate-strukturen-vertieft.tex"
+    ],
+    "ch:hierarchy-ports-depth": [
+      16,
+      1,
+      "hierarchie-portvertraege.tex"
+    ],
+    "ch:hardware-values": [
+      17,
+      1,
+      "werte.tex"
+    ],
+    "ch:four-state": [
+      17,
+      11431,
+      "werte.tex"
+    ],
+    "ch:values-width-depth": [
+      18,
+      1,
+      "werte-breiten-vertieft.tex"
+    ],
+    "ch:arithmetic-contract-depth": [
+      19,
+      0,
+      "arithmetik-vertrag-vertieft.tex"
+    ],
+    "ch:drivers-resolution-depth": [
+      20,
+      1,
+      "signalrollen-vierwertlogik.tex"
+    ],
+    "ch:nine-state-logic-depth": [
+      21,
+      1,
+      "neunwert-logik-vertieft.tex"
+    ],
+    "ch:hardware-processes": [
+      22,
+      1,
+      "prozesse.tex"
+    ],
+    "ch:events-observation": [
+      22,
+      10307,
+      "prozesse.tex"
+    ],
+    "ch:clocked-processes-depth": [
+      23,
+      1,
+      "getaktete-prozesse-vertieft.tex"
+    ],
+    "ch:combinational-completeness-depth": [
+      24,
+      1,
+      "kombinatorik-vollstaendigkeit.tex"
+    ],
+    "ch:event-observation-depth": [
+      25,
+      0,
+      "ereignisse-beobachtung-vertieft.tex"
+    ],
+    "ch:model-admissibility-depth": [
+      26,
+      0,
+      "modellierbarkeit-zulaessigkeit.tex"
+    ],
+    "ch:rtl-combinational": [
+      27,
+      1,
+      "rtl-kombinatorik.tex"
+    ],
+    "ch:rtl-combinational-design-depth": [
+      28,
+      1,
+      "rtl-kombinatorik-entwurf.tex"
+    ],
+    "ch:rtl-saturation-depth": [
+      29,
+      0,
+      "rtl-arithmetik-grenzwert.tex"
+    ],
+    "ch:rtl-registers": [
+      30,
+      1,
+      "rtl-register.tex"
+    ],
+    "ch:rtl-counter-design-depth": [
+      31,
+      1,
+      "rtl-zaehler-entwurf.tex"
+    ],
+    "ch:rtl-pipeline-design-depth": [
+      32,
+      1,
+      "rtl-pipeline-entwurf.tex"
+    ],
+    "ch:rtl-fsm": [
+      33,
+      1,
+      "rtl-fsm.tex"
+    ],
+    "ch:rtl-fsm-worked-depth": [
+      34,
+      1,
+      "rtl-fsm-ablauf.tex"
+    ],
+    "ch:rtl-encoding-depth": [
+      35,
+      0,
+      "rtl-kodierungen-vergleich.tex"
+    ],
+    "ch:rtl-parameters-depth": [
+      36,
+      1,
+      "rtl-parametrisierung-robust.tex"
+    ],
+    "ch:rtl-memory-contracts-depth": [
+      37,
+      1,
+      "rtl-speicher-vertraege.tex"
+    ],
+    "ch:teaching-project": [
+      38,
+      1,
+      "lehrprojekt-konzept.tex"
+    ],
+    "ch:teaching-project-rtl": [
+      39,
+      1,
+      "lehrprojekt-rtl.tex"
+    ],
+    "ch:lp-architecture-depth": [
+      40,
+      1,
+      "lehrprojekt-architektur-vertieft.tex"
+    ],
+    "ch:lp-transfer-traces-depth": [
+      41,
+      1,
+      "lehrprojekt-transferspuren.tex"
+    ],
+    "ch:lp-performance-depth": [
+      42,
+      0,
+      "lehrprojekt-leistung-rueckstau.tex"
+    ],
+    "ch:lp-evidence-depth": [
+      43,
+      1,
+      "lehrprojekt-nachweiskette.tex"
+    ],
+    "ch:rv32i-project-contract": [
+      44,
+      1,
+      "rv32i-lehrprojekt-vertrag.tex"
+    ],
+    "ch:rv32i-datapath-alu": [
+      45,
+      1,
+      "rv32i-datenpfad-register-alu.tex"
+    ],
+    "ch:rv32i-decode-immediates": [
+      46,
+      1,
+      "rv32i-dekodierung-immediates.tex"
+    ],
+    "ch:rv32i-control-flow": [
+      47,
+      1,
+      "rv32i-steuerwerk-kontrollfluss.tex"
+    ],
+    "ch:rv32i-load-store": [
+      48,
+      1,
+      "rv32i-speicherzugriffe.tex"
+    ],
+    "ch:rv32i-traps-fence": [
+      49,
+      1,
+      "rv32i-traps-fence-umfang.tex"
+    ],
+    "ch:rv32i-mmio-system": [
+      50,
+      1,
+      "lp02-lp01-mmio.tex"
+    ],
+    "ch:rv32i-system-program-trace": [
+      51,
+      1,
+      "lp02-system-programmspur.tex"
+    ],
+    "ch:rv32i-verification-oracles": [
+      52,
+      1,
+      "rv32i-verifikation-orakel.tex"
+    ],
+    "ch:rv32i-learning-paths": [
+      53,
+      1,
+      "rv32i-lernwege-uebung.tex"
+    ],
+    "ch:rtl-patterns": [
+      54,
+      1,
+      "rtl-muster.tex"
+    ],
+    "ch:simulation-time": [
+      55,
+      1,
+      "simulationszeit.tex"
+    ],
+    "ch:simulation-events-depth": [
+      56,
+      1,
+      "simulation-ereignisse-vertieft.tex"
+    ],
+    "ch:testbenches": [
+      57,
+      1,
+      "testbenches.tex"
+    ],
+    "ch:testbench-scoreboard-depth": [
+      58,
+      1,
+      "testbench-scoreboard-vertieft.tex"
+    ],
+    "ch:testbench-oracle-depth": [
+      59,
+      0,
+      "testbench-orakel-vertieft.tex"
+    ],
+    "ch:testbench-reproducibility-depth": [
+      60,
+      1,
+      "testbench-reproduzierbarkeit.tex"
+    ],
+    "ch:assertions-coverage": [
+      61,
+      1,
+      "assertions-coverage.tex"
+    ],
+    "ch:properties-vacuity-depth": [
+      62,
+      1,
+      "eigenschaften-vakuum-vertieft.tex"
+    ],
+    "ch:coverage-matrix-depth": [
+      63,
+      1,
+      "coverage-matrix-vertieft.tex"
+    ],
+    "ch:coverage-conditions-depth": [
+      64,
+      0,
+      "coverage-bedingungen-vertieft.tex"
+    ],
+    "ch:debugging": [
+      65,
+      1,
+      "debugging.tex"
+    ],
+    "ch:ide-workflow": [
+      66,
+      0,
+      "ide-arbeitsablaeufe.tex"
+    ],
+    "ch:debug-hypotheses-depth": [
+      67,
+      1,
+      "fehlersuche-hypothesen.tex"
+    ],
+    "ch:formal-verification": [
+      68,
+      1,
+      "formale-verifikation.tex"
+    ],
+    "ch:formal-reachability-depth": [
+      69,
+      1,
+      "formal-erreichbarkeit-vertieft.tex"
+    ],
+    "ch:formal-induction-depth": [
+      70,
+      1,
+      "formal-induktion-vertieft.tex"
+    ],
+    "ch:formal-observation-depth": [
+      71,
+      0,
+      "formal-beobachtung-vertieft.tex"
+    ],
+    "ch:lp-verification": [
+      72,
+      1,
+      "lehrprojekt-verifikation.tex"
+    ],
+    "ch:lp-regression-evidence-depth": [
+      73,
+      1,
+      "lp-regression-nachweis.tex"
+    ],
+    "ch:eda-flow": [
+      74,
+      1,
+      "eda-ablauf.tex"
+    ],
+    "ch:eda-artifact-flow-depth": [
+      75,
+      1,
+      "eda-artefaktfluss-vertieft.tex"
+    ],
+    "ch:hdl-export-synthesis": [
+      76,
+      1,
+      "export-synthese.tex"
+    ],
+    "ch:synthesis-optimization-depth": [
+      77,
+      1,
+      "synthese-optimierung-vertieft.tex"
+    ],
+    "ch:synthesis-structure-variants-depth": [
+      78,
+      1,
+      "synthese-strukturvarianten.tex"
+    ],
+    "ch:synthesis-assumptions-depth": [
+      79,
+      1,
+      "synthese-annahmen-vertieft.tex"
+    ],
+    "ch:timing-constraints": [
+      80,
+      1,
+      "timing.tex"
+    ],
+    "ch:timing-path-analysis-depth": [
+      81,
+      1,
+      "timing-pfadanalyse-vertieft.tex"
+    ],
+    "ch:timing-io-exceptions-depth": [
+      82,
+      1,
+      "timing-io-ausnahmen.tex"
+    ],
+    "ch:timing-skew-tradeoffs-depth": [
+      83,
+      1,
+      "timing-skew-abwaegung.tex"
+    ],
+    "ch:lp-fpga": [
+      84,
+      1,
+      "lehrprojekt-fpga.tex"
+    ],
+    "ch:fpga-profile-depth": [
+      85,
+      1,
+      "fpga-profil-vertieft.tex"
+    ],
+    "ch:asic-handoff": [
+      86,
+      1,
+      "asic-uebergabe.tex"
+    ],
+    "ch:asic-package-depth": [
+      87,
+      1,
+      "asic-uebergabepaket-vertieft.tex"
+    ],
+    "ch:asic-timing-views-depth": [
+      88,
+      1,
+      "asic-timingansichten-vertieft.tex"
+    ],
+    "ch:asic-scan-equivalence-depth": [
+      89,
+      1,
+      "asic-scan-aequivalenz.tex"
+    ],
+    "ch:eda-evidence-chain": [
+      90,
+      1,
+      "eda-pruefkette.tex"
+    ],
+    "ch:rv32i-eda-flow": [
+      91,
+      1,
+      "rv32i-eda-weg.tex"
+    ],
+    "ch:eda-provenance-depth": [
+      92,
+      1,
+      "eda-provenienz-vertieft.tex"
+    ],
+    "ch:foreign-ip": [
+      93,
+      1,
+      "fremd-ip.tex"
+    ],
+    "ch:foreign-ip-binding-depth": [
+      94,
+      1,
+      "fremd-ip-bindung-vertieft.tex"
+    ],
+    "ch:cosimulation-contract-depth": [
+      95,
+      1,
+      "cosimulation-vertrag-vertieft.tex"
+    ],
+    "ch:vhdl-migration": [
+      96,
+      1,
+      "migration-vhdl.tex"
+    ],
+    "ch:vhdl-pipeline-migration-depth": [
+      97,
+      1,
+      "vhdl-pipeline-migration-vertieft.tex"
+    ],
+    "ch:vhdl-vector-mapping-depth": [
+      98,
+      1,
+      "vhdl-bitabbildung-vertieft.tex"
+    ],
+    "ch:verilog-migration": [
+      99,
+      1,
+      "migration-verilog.tex"
+    ],
+    "ch:verilog-pipeline-migration-depth": [
+      100,
+      1,
+      "verilog-pipeline-migration-vertieft.tex"
+    ],
+    "ch:verilog-width-migration-depth": [
+      101,
+      1,
+      "verilog-breiten-vertieft.tex"
+    ],
+    "ch:verilog-four-state-migration-depth": [
+      102,
+      1,
+      "verilog-vierwert-vergleich.tex"
+    ],
+    "ch:migration-generate-values-depth": [
+      103,
+      1,
+      "migration-generate-werte-vertieft.tex"
+    ],
+    "ch:generate-multidriver-cases-depth": [
+      104,
+      1,
+      "generate-mehrkanal-mehrtreiber-vertieft.tex"
+    ],
+    "ch:netlist-ip": [
+      105,
+      1,
+      "netzlisten-ip.tex"
+    ],
+    "ch:netlist-binding-depth": [
+      106,
+      1,
+      "netzlistenbindung-vertieft.tex"
+    ],
+    "ch:migration-strategy": [
+      107,
+      1,
+      "migrationsstrategie.tex"
+    ],
+    "ch:migration-three-paths-depth": [
+      108,
+      1,
+      "migration-drei-wege-vertieft.tex"
+    ],
+    "ch:migration-observation-boundaries-depth": [
+      109,
+      1,
+      "migration-beobachtungsgrenzen-vertieft.tex"
+    ],
+    "ch:migration-assumptions-coverage-depth": [
+      110,
+      1,
+      "migration-annahmen-aktivierung.tex"
+    ],
+    "ch:migration-decision-plan-depth": [
+      111,
+      1,
+      "migration-entscheidungsplan-vertieft.tex"
+    ],
+    "ch:cdc-handshake-depth": [
+      113,
+      1,
+      "cdc-handshake-vertieft.tex"
+    ],
+    "ch:reset-release-domains-depth": [
+      114,
+      1,
+      "resetfreigabe-domains.tex"
+    ],
+    "ch:async-fifo-principles-depth": [
+      115,
+      1,
+      "async-fifo-prinzip.tex"
+    ],
+    "ch:memory-datapaths": [
+      116,
+      1,
+      "speicher-datenpfade.tex"
+    ],
+    "ch:memory-masked-collision-depth": [
+      117,
+      1,
+      "speicher-kollision-maskiert.tex"
+    ],
+    "ch:interface-protocols": [
+      118,
+      1,
+      "schnittstellen-protokolle.tex"
+    ],
+    "ch:ready-valid-traces-depth": [
+      119,
+      1,
+      "ready-valid-spuren-vertieft.tex"
+    ],
+    "ch:mixed-signal": [
+      120,
+      1,
+      "mixed-signal.tex"
+    ],
+    "ch:quantization-tolerance-depth": [
+      121,
+      1,
+      "quantisierung-toleranz-vertieft.tex"
+    ],
+    "ch:mixed-signal-timing-depth": [
+      122,
+      1,
+      "mixed-signal-zeitvertrag.tex"
+    ],
+    "ch:sampling-aliasing-depth": [
+      123,
+      1,
+      "abtastung-aliasing-vertieft.tex"
+    ],
+    "ch:integrated-system": [
+      124,
+      1,
+      "lehrprojekt-gesamtsystem.tex"
+    ],
+    "ch:integrated-system-trace-depth": [
+      125,
+      1,
+      "gesamtsystem-datenfluss-vertieft.tex"
+    ],
+    "ch:buffer-composition-depth": [
+      126,
+      1,
+      "puffer-kaskade-vertrag.tex"
+    ],
+    "ch:system-evidence-matrix-depth": [
+      127,
+      1,
+      "system-nachweismatrix-vertieft.tex"
+    ],
+    "ch:automation-responsibility": [
+      128,
+      1,
+      "automatisierung-verantwortung.tex"
+    ],
+    "ch:automation-proposal-evidence-depth": [
+      129,
+      1,
+      "automatisierung-fehlvorschlag-vertieft.tex"
+    ],
+    "ch:agentic-eda-walkthrough": [
+      130,
+      1,
+      "agentischer-eda-durchgang.tex"
+    ],
+    "ch:reference-structure": [
+      131,
+      1,
+      "referenz-grundelemente.tex"
+    ],
+    "ch:reference-values": [
+      131,
+      9942,
+      "referenz-grundelemente.tex"
+    ],
+    "ch:language-reference": [
+      132,
+      1,
+      "referenz-sprache.tex"
+    ],
+    "ch:csharp-hdl-capability-matrix": [
+      133,
+      1,
+      "csharp-hdl-faehigkeitsmatrix.tex"
+    ],
+    "ch:reference-semantic-cases-depth": [
+      134,
+      1,
+      "referenz-semantikfaelle-vertieft.tex"
+    ],
+    "ch:reference-channel-mapping-depth": [
+      135,
+      1,
+      "referenz-kanalabbildung.tex"
+    ],
+    "ch:eda-reference": [
+      136,
+      1,
+      "referenz-eda.tex"
+    ],
+    "ch:reference-eda-worked-depth": [
+      137,
+      1,
+      "referenz-eda-suchfall-vertieft.tex"
+    ],
+    "ch:learning-strategies-depth": [
+      138,
+      1,
+      "lern-und-loesungsstrategien-vertieft.tex"
+    ],
+    "ch:integrated-exercise-depth": [
+      139,
+      1,
+      "uebungsfall-integriert.tex"
+    ],
+    "ch:exercise-guide": [
+      140,
+      0,
+      "uebungskatalog.tex"
+    ],
+    "ch:glossary": [
+      141,
+      0,
+      "glossar.tex"
+    ],
+    "ch:example-directory": [
+      142,
+      0,
+      "beispielverzeichnis.tex"
+    ]
+  },
+  "en": {
+    "ch:idea-system": [
+      1,
+      1,
+      "grundlagen.tex"
+    ],
+    "ch:bits": [
+      1,
+      8218,
+      "grundlagen.tex"
+    ],
+    "ch:boolean": [
+      1,
+      14521,
+      "grundlagen.tex"
+    ],
+    "ch:time-state": [
+      1,
+      20909,
+      "grundlagen.tex"
+    ],
+    "ch:ide-setup": [
+      2,
+      0,
+      "ide-einrichtung.tex"
+    ],
+    "ch:number-representations-depth": [
+      3,
+      1,
+      "zahlendarstellung-vertieft.tex"
+    ],
+    "ch:fixed-point-basics": [
+      4,
+      1,
+      "festkomma-und-rundung.tex"
+    ],
+    "ch:boolean-design-methods": [
+      5,
+      0,
+      "boolesche-entwurfsverfahren.tex"
+    ],
+    "ch:system-requirements-depth": [
+      6,
+      1,
+      "systemanforderungen.tex"
+    ],
+    "ch:clock-state-depth": [
+      7,
+      1,
+      "takt-zustand-vertieft.tex"
+    ],
+    "ch:timing-boundaries-depth": [
+      8,
+      0,
+      "zeitverhalten-und-schnittstellen.tex"
+    ],
+    "ch:light-case-study": [
+      9,
+      0,
+      "systembeispiel-licht.tex"
+    ],
+    "ch:system-evidence-path": [
+      10,
+      1,
+      "systementwurf-pruefpfad.tex"
+    ],
+    "ch:csharp-host": [
+      11,
+      1,
+      "csharp-grundlagen.tex"
+    ],
+    "ch:csharp-host-vs-hardware": [
+      12,
+      1,
+      "csharp-host-und-hardware.tex"
+    ],
+    "ch:host-elaboration": [
+      13,
+      1,
+      "struktur.tex"
+    ],
+    "ch:modules-hierarchy": [
+      13,
+      6668,
+      "struktur.tex"
+    ],
+    "ch:elaboration-configuration-depth": [
+      14,
+      1,
+      "elaborierung-konfiguration-vertieft.tex"
+    ],
+    "ch:generate-structure-depth": [
+      15,
+      1,
+      "generate-strukturen-vertieft.tex"
+    ],
+    "ch:hierarchy-ports-depth": [
+      16,
+      1,
+      "hierarchie-portvertraege.tex"
+    ],
+    "ch:hardware-values": [
+      17,
+      1,
+      "werte.tex"
+    ],
+    "ch:four-state": [
+      17,
+      10694,
+      "werte.tex"
+    ],
+    "ch:values-width-depth": [
+      18,
+      1,
+      "werte-breiten-vertieft.tex"
+    ],
+    "ch:arithmetic-contract-depth": [
+      19,
+      0,
+      "arithmetik-vertrag-vertieft.tex"
+    ],
+    "ch:drivers-resolution-depth": [
+      20,
+      1,
+      "signalrollen-vierwertlogik.tex"
+    ],
+    "ch:nine-state-logic-depth": [
+      21,
+      1,
+      "neunwert-logik-vertieft.tex"
+    ],
+    "ch:hardware-processes": [
+      22,
+      1,
+      "prozesse.tex"
+    ],
+    "ch:events-observation": [
+      22,
+      9731,
+      "prozesse.tex"
+    ],
+    "ch:clocked-processes-depth": [
+      23,
+      1,
+      "getaktete-prozesse-vertieft.tex"
+    ],
+    "ch:combinational-completeness-depth": [
+      24,
+      1,
+      "kombinatorik-vollstaendigkeit.tex"
+    ],
+    "ch:event-observation-depth": [
+      25,
+      0,
+      "ereignisse-beobachtung-vertieft.tex"
+    ],
+    "ch:model-admissibility-depth": [
+      26,
+      0,
+      "modellierbarkeit-zulaessigkeit.tex"
+    ],
+    "ch:rtl-combinational": [
+      27,
+      1,
+      "rtl-kombinatorik.tex"
+    ],
+    "ch:rtl-combinational-design-depth": [
+      28,
+      1,
+      "rtl-kombinatorik-entwurf.tex"
+    ],
+    "ch:rtl-saturation-depth": [
+      29,
+      0,
+      "rtl-arithmetik-grenzwert.tex"
+    ],
+    "ch:rtl-registers": [
+      30,
+      1,
+      "rtl-register.tex"
+    ],
+    "ch:rtl-counter-design-depth": [
+      31,
+      1,
+      "rtl-zaehler-entwurf.tex"
+    ],
+    "ch:rtl-pipeline-design-depth": [
+      32,
+      1,
+      "rtl-pipeline-entwurf.tex"
+    ],
+    "ch:rtl-fsm": [
+      33,
+      1,
+      "rtl-fsm.tex"
+    ],
+    "ch:rtl-fsm-worked-depth": [
+      34,
+      1,
+      "rtl-fsm-ablauf.tex"
+    ],
+    "ch:rtl-encoding-depth": [
+      35,
+      0,
+      "rtl-kodierungen-vergleich.tex"
+    ],
+    "ch:rtl-parameters-depth": [
+      36,
+      1,
+      "rtl-parametrisierung-robust.tex"
+    ],
+    "ch:rtl-memory-contracts-depth": [
+      37,
+      1,
+      "rtl-speicher-vertraege.tex"
+    ],
+    "ch:teaching-project": [
+      38,
+      1,
+      "lehrprojekt-konzept.tex"
+    ],
+    "ch:teaching-project-rtl": [
+      39,
+      1,
+      "lehrprojekt-rtl.tex"
+    ],
+    "ch:lp-architecture-depth": [
+      40,
+      1,
+      "lehrprojekt-architektur-vertieft.tex"
+    ],
+    "ch:lp-transfer-traces-depth": [
+      41,
+      1,
+      "lehrprojekt-transferspuren.tex"
+    ],
+    "ch:lp-performance-depth": [
+      42,
+      0,
+      "lehrprojekt-leistung-rueckstau.tex"
+    ],
+    "ch:lp-evidence-depth": [
+      43,
+      1,
+      "lehrprojekt-nachweiskette.tex"
+    ],
+    "ch:rv32i-project-contract": [
+      44,
+      1,
+      "rv32i-lehrprojekt-vertrag.tex"
+    ],
+    "ch:rv32i-datapath-alu": [
+      45,
+      1,
+      "rv32i-datenpfad-register-alu.tex"
+    ],
+    "ch:rv32i-decode-immediates": [
+      46,
+      1,
+      "rv32i-dekodierung-immediates.tex"
+    ],
+    "ch:rv32i-control-flow": [
+      47,
+      1,
+      "rv32i-steuerwerk-kontrollfluss.tex"
+    ],
+    "ch:rv32i-load-store": [
+      48,
+      1,
+      "rv32i-speicherzugriffe.tex"
+    ],
+    "ch:rv32i-traps-fence": [
+      49,
+      1,
+      "rv32i-traps-fence-umfang.tex"
+    ],
+    "ch:rv32i-mmio-system": [
+      50,
+      1,
+      "lp02-lp01-mmio.tex"
+    ],
+    "ch:rv32i-system-program-trace": [
+      51,
+      1,
+      "lp02-system-programmspur.tex"
+    ],
+    "ch:rv32i-verification-oracles": [
+      52,
+      1,
+      "rv32i-verifikation-orakel.tex"
+    ],
+    "ch:rv32i-learning-paths": [
+      53,
+      1,
+      "rv32i-lernwege-uebung.tex"
+    ],
+    "ch:rtl-patterns": [
+      54,
+      1,
+      "rtl-muster.tex"
+    ],
+    "ch:simulation-time": [
+      55,
+      1,
+      "simulationszeit.tex"
+    ],
+    "ch:simulation-events-depth": [
+      56,
+      1,
+      "simulation-ereignisse-vertieft.tex"
+    ],
+    "ch:testbenches": [
+      57,
+      1,
+      "testbenches.tex"
+    ],
+    "ch:testbench-scoreboard-depth": [
+      58,
+      1,
+      "testbench-scoreboard-vertieft.tex"
+    ],
+    "ch:testbench-oracle-depth": [
+      59,
+      0,
+      "testbench-orakel-vertieft.tex"
+    ],
+    "ch:testbench-reproducibility-depth": [
+      60,
+      1,
+      "testbench-reproduzierbarkeit.tex"
+    ],
+    "ch:assertions-coverage": [
+      61,
+      1,
+      "assertions-coverage.tex"
+    ],
+    "ch:properties-vacuity-depth": [
+      62,
+      1,
+      "eigenschaften-vakuum-vertieft.tex"
+    ],
+    "ch:coverage-matrix-depth": [
+      63,
+      1,
+      "coverage-matrix-vertieft.tex"
+    ],
+    "ch:coverage-conditions-depth": [
+      64,
+      0,
+      "coverage-bedingungen-vertieft.tex"
+    ],
+    "ch:debugging": [
+      65,
+      1,
+      "debugging.tex"
+    ],
+    "ch:ide-workflow": [
+      66,
+      0,
+      "ide-arbeitsablaeufe.tex"
+    ],
+    "ch:debug-hypotheses-depth": [
+      67,
+      1,
+      "fehlersuche-hypothesen.tex"
+    ],
+    "ch:formal-verification": [
+      68,
+      1,
+      "formale-verifikation.tex"
+    ],
+    "ch:formal-reachability-depth": [
+      69,
+      1,
+      "formal-erreichbarkeit-vertieft.tex"
+    ],
+    "ch:formal-induction-depth": [
+      70,
+      1,
+      "formal-induktion-vertieft.tex"
+    ],
+    "ch:formal-observation-depth": [
+      71,
+      0,
+      "formal-beobachtung-vertieft.tex"
+    ],
+    "ch:lp-verification": [
+      72,
+      1,
+      "lehrprojekt-verifikation.tex"
+    ],
+    "ch:lp-regression-evidence-depth": [
+      73,
+      1,
+      "lp-regression-nachweis.tex"
+    ],
+    "ch:eda-flow": [
+      74,
+      1,
+      "eda-ablauf.tex"
+    ],
+    "ch:eda-artifact-flow-depth": [
+      75,
+      1,
+      "eda-artefaktfluss-vertieft.tex"
+    ],
+    "ch:hdl-export-synthesis": [
+      76,
+      1,
+      "export-synthese.tex"
+    ],
+    "ch:synthesis-optimization-depth": [
+      77,
+      1,
+      "synthese-optimierung-vertieft.tex"
+    ],
+    "ch:synthesis-structure-variants-depth": [
+      78,
+      1,
+      "synthese-strukturvarianten.tex"
+    ],
+    "ch:synthesis-assumptions-depth": [
+      79,
+      1,
+      "synthese-annahmen-vertieft.tex"
+    ],
+    "ch:timing-constraints": [
+      80,
+      1,
+      "timing.tex"
+    ],
+    "ch:timing-path-analysis-depth": [
+      81,
+      1,
+      "timing-pfadanalyse-vertieft.tex"
+    ],
+    "ch:timing-io-exceptions-depth": [
+      82,
+      1,
+      "timing-io-ausnahmen.tex"
+    ],
+    "ch:timing-skew-tradeoffs-depth": [
+      83,
+      1,
+      "timing-skew-abwaegung.tex"
+    ],
+    "ch:lp-fpga": [
+      84,
+      1,
+      "lehrprojekt-fpga.tex"
+    ],
+    "ch:fpga-profile-depth": [
+      85,
+      1,
+      "fpga-profil-vertieft.tex"
+    ],
+    "ch:asic-handoff": [
+      86,
+      1,
+      "asic-uebergabe.tex"
+    ],
+    "ch:asic-package-depth": [
+      87,
+      1,
+      "asic-uebergabepaket-vertieft.tex"
+    ],
+    "ch:asic-timing-views-depth": [
+      88,
+      1,
+      "asic-timingansichten-vertieft.tex"
+    ],
+    "ch:asic-scan-equivalence-depth": [
+      89,
+      1,
+      "asic-scan-aequivalenz.tex"
+    ],
+    "ch:eda-evidence-chain": [
+      90,
+      1,
+      "eda-pruefkette.tex"
+    ],
+    "ch:rv32i-eda-flow": [
+      91,
+      1,
+      "rv32i-eda-weg.tex"
+    ],
+    "ch:eda-provenance-depth": [
+      92,
+      1,
+      "eda-provenienz-vertieft.tex"
+    ],
+    "ch:foreign-ip": [
+      93,
+      1,
+      "fremd-ip.tex"
+    ],
+    "ch:foreign-ip-binding-depth": [
+      94,
+      1,
+      "fremd-ip-bindung-vertieft.tex"
+    ],
+    "ch:cosimulation-contract-depth": [
+      95,
+      1,
+      "cosimulation-vertrag-vertieft.tex"
+    ],
+    "ch:vhdl-migration": [
+      96,
+      1,
+      "migration-vhdl.tex"
+    ],
+    "ch:vhdl-pipeline-migration-depth": [
+      97,
+      1,
+      "vhdl-pipeline-migration-vertieft.tex"
+    ],
+    "ch:vhdl-vector-mapping-depth": [
+      98,
+      1,
+      "vhdl-bitabbildung-vertieft.tex"
+    ],
+    "ch:verilog-migration": [
+      99,
+      1,
+      "migration-verilog.tex"
+    ],
+    "ch:verilog-pipeline-migration-depth": [
+      100,
+      1,
+      "verilog-pipeline-migration-vertieft.tex"
+    ],
+    "ch:verilog-width-migration-depth": [
+      101,
+      1,
+      "verilog-breiten-vertieft.tex"
+    ],
+    "ch:verilog-four-state-migration-depth": [
+      102,
+      1,
+      "verilog-vierwert-vergleich.tex"
+    ],
+    "ch:migration-generate-values-depth": [
+      103,
+      1,
+      "migration-generate-werte-vertieft.tex"
+    ],
+    "ch:generate-multidriver-cases-depth": [
+      104,
+      1,
+      "generate-mehrkanal-mehrtreiber-vertieft.tex"
+    ],
+    "ch:netlist-ip": [
+      105,
+      1,
+      "netzlisten-ip.tex"
+    ],
+    "ch:netlist-binding-depth": [
+      106,
+      1,
+      "netzlistenbindung-vertieft.tex"
+    ],
+    "ch:migration-strategy": [
+      107,
+      1,
+      "migrationsstrategie.tex"
+    ],
+    "ch:migration-three-paths-depth": [
+      108,
+      1,
+      "migration-drei-wege-vertieft.tex"
+    ],
+    "ch:migration-observation-boundaries-depth": [
+      109,
+      1,
+      "migration-beobachtungsgrenzen-vertieft.tex"
+    ],
+    "ch:migration-assumptions-coverage-depth": [
+      110,
+      1,
+      "migration-annahmen-aktivierung.tex"
+    ],
+    "ch:migration-decision-plan-depth": [
+      111,
+      1,
+      "migration-entscheidungsplan-vertieft.tex"
+    ],
+    "ch:cdc-handshake-depth": [
+      113,
+      1,
+      "cdc-handshake-vertieft.tex"
+    ],
+    "ch:reset-release-domains-depth": [
+      114,
+      1,
+      "resetfreigabe-domains.tex"
+    ],
+    "ch:async-fifo-principles-depth": [
+      115,
+      1,
+      "async-fifo-prinzip.tex"
+    ],
+    "ch:memory-datapaths": [
+      116,
+      1,
+      "speicher-datenpfade.tex"
+    ],
+    "ch:memory-masked-collision-depth": [
+      117,
+      1,
+      "speicher-kollision-maskiert.tex"
+    ],
+    "ch:interface-protocols": [
+      118,
+      1,
+      "schnittstellen-protokolle.tex"
+    ],
+    "ch:ready-valid-traces-depth": [
+      119,
+      1,
+      "ready-valid-spuren-vertieft.tex"
+    ],
+    "ch:mixed-signal": [
+      120,
+      1,
+      "mixed-signal.tex"
+    ],
+    "ch:quantization-tolerance-depth": [
+      121,
+      1,
+      "quantisierung-toleranz-vertieft.tex"
+    ],
+    "ch:mixed-signal-timing-depth": [
+      122,
+      1,
+      "mixed-signal-zeitvertrag.tex"
+    ],
+    "ch:sampling-aliasing-depth": [
+      123,
+      1,
+      "abtastung-aliasing-vertieft.tex"
+    ],
+    "ch:integrated-system": [
+      124,
+      1,
+      "lehrprojekt-gesamtsystem.tex"
+    ],
+    "ch:integrated-system-trace-depth": [
+      125,
+      1,
+      "gesamtsystem-datenfluss-vertieft.tex"
+    ],
+    "ch:buffer-composition-depth": [
+      126,
+      1,
+      "puffer-kaskade-vertrag.tex"
+    ],
+    "ch:system-evidence-matrix-depth": [
+      127,
+      1,
+      "system-nachweismatrix-vertieft.tex"
+    ],
+    "ch:automation-responsibility": [
+      128,
+      1,
+      "automatisierung-verantwortung.tex"
+    ],
+    "ch:automation-proposal-evidence-depth": [
+      129,
+      1,
+      "automatisierung-fehlvorschlag-vertieft.tex"
+    ],
+    "ch:agentic-eda-walkthrough": [
+      130,
+      1,
+      "agentischer-eda-durchgang.tex"
+    ],
+    "ch:reference-structure": [
+      131,
+      1,
+      "referenz-grundelemente.tex"
+    ],
+    "ch:reference-values": [
+      131,
+      9211,
+      "referenz-grundelemente.tex"
+    ],
+    "ch:language-reference": [
+      132,
+      1,
+      "referenz-sprache.tex"
+    ],
+    "ch:csharp-hdl-capability-matrix": [
+      133,
+      1,
+      "csharp-hdl-faehigkeitsmatrix.tex"
+    ],
+    "ch:reference-semantic-cases-depth": [
+      134,
+      1,
+      "referenz-semantikfaelle-vertieft.tex"
+    ],
+    "ch:reference-channel-mapping-depth": [
+      135,
+      1,
+      "referenz-kanalabbildung.tex"
+    ],
+    "ch:eda-reference": [
+      136,
+      1,
+      "referenz-eda.tex"
+    ],
+    "ch:reference-eda-worked-depth": [
+      137,
+      1,
+      "referenz-eda-suchfall-vertieft.tex"
+    ],
+    "ch:learning-strategies-depth": [
+      138,
+      1,
+      "lern-und-loesungsstrategien-vertieft.tex"
+    ],
+    "ch:integrated-exercise-depth": [
+      139,
+      1,
+      "uebungsfall-integriert.tex"
+    ],
+    "ch:exercise-guide": [
+      140,
+      0,
+      "uebungskatalog.tex"
+    ],
+    "ch:glossary": [
+      141,
+      0,
+      "glossar.tex"
+    ],
+    "ch:example-directory": [
+      142,
+      0,
+      "beispielverzeichnis.tex"
+    ]
+  }
+}

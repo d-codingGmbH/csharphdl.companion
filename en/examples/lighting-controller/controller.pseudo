@@ -1,0 +1,16 @@
+# EX-032: teaching contract in language-neutral pseudocode
+# A: automatic; E: manually on; U: manually off
+# press is preprocessed; each edge with press=1 counts as one event.
+# Reset is synchronous and takes priority. Inputs are stable at the edge.
+# successor(A) = E, successor(E) = U, successor(U) = A.
+
+at the active clock edge:
+    if reset = 1: next mode := A
+    else if press = 1: next mode := successor(current mode)
+    else: next mode := current mode
+    commit the next mode
+
+combinational output:
+    if mode = A: light := dark
+    if mode = E: light := 1
+    if mode = U: light := 0

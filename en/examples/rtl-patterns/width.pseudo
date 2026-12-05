@@ -1,0 +1,14 @@
+PSEUDOCODE EX-009 A - width contract, not executable C# HDL
+configuration: W is an integer in 1..32
+input: x is a binary W-bit word
+output: y is a binary W-bit word
+
+correct meaning:
+    y := invert every bit of x, retaining exactly W bits
+
+wrong alternative (do not use):
+    y := x XOR hexadecimal FF  # fixed 8-bit mask, regardless of W
+
+# W=12, x=012: correct y=FED; the fixed-mask calculation gives 0ED.
+# W=1, x=0: correct y=1; the untruncated fixed-mask result FF is not 1 bit.
+# Reject W outside 1..32 in this example's configuration contract.

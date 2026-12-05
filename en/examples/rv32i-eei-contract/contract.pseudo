@@ -1,0 +1,25 @@
+TEACHING PROFILE LP-02-EEI — PSEUDOCODE
+
+A single hart executes accesses in program order.
+ROM = 0x00000000..0x0000FFFF: reads and instruction fetches allowed, writes forbidden.
+RAM = 0x10000000..0x1000FFFF: reads and writes allowed, execution forbidden.
+Other addresses cause an access fault. Memory is byte-addressed and little-endian.
+Synchronous reset sampled at the active edge: PC = 0; x1..x31 = 0.
+LP-02 chooses this reset state. x0 always reads as 0 and discards all writes.
+
+For a data access of width 2 or 4, check alignment first.
+Then check the address range and access permission for every byte.
+On error, suppress the memory access and destination register write.
+  Report a precise trap to the environment with the faulting PC, cause and address.
+Even when a load targets x0, check and perform the access.
+  Preserve possible faults and any observable effects specified by the contract.
+
+This model writes memory immediately, with no buffering or speculation.
+Its external read counter observes successful reads without defining
+an MMIO address, another hart or a device.
+FENCE establishes an observable ordering point between predecessor
+and successor operations. This profile preserves their order across that point.
+FENCE.TSO may provide the stronger ordering of FENCE RW,RW here.
+
+Instruction decoding, CSR-based trap handling, privileged modes,
+jump-target checks and clock generation lie outside this model.

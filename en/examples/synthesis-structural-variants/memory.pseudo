@@ -1,0 +1,21 @@
+# EX-070, behavioral pseudocode independent of any HDL or tool syntax.
+# W >= 1, D >= 1. On an enabled access with reset inactive,
+# read_address and write_address must lie in the range 0 .. D-1.
+# The D memory words and Q may have arbitrary initial values.
+# All right-hand expressions use values immediately before the same edge.
+
+# Common observable behavior:
+if reset:
+    Q_next = 0
+    memory_next = memory
+else:
+    Q_next = memory[read_address] if read_enable else Q
+    memory_next = memory with memory[write_address] := write_data
+                  if write_enable, otherwise memory
+
+# Variant A: D individually addressed W-bit registers, decoder and selector.
+# Register Q captures the selected word's OLD value.
+# Variant B: a fictional 1R/1W array with combinational read selection before
+# the edge, edge-triggered writes and an external register Q.
+# With read enabled, Q captures the old value at the edge.
+# The primitive is an assumed model function, independent of any device.

@@ -1,0 +1,21 @@
+# MMIO-1: fachliches Registermodell; keine C#-HDL-API.
+# Alle Signale beziehen sich auf dieselbe aktive Taktflanke.
+ready = target_ready AND armed AND NOT reset  # visible to master
+accepted = valid AND ready AND NOT reset
+failed = accepted AND (response_error OR unsupported_access)
+read_data = zero
+if accepted AND NOT failed AND read AND lane0_enabled:
+    read_data.bit0 = sticky_bit_before_edge
+software_clear = accepted AND NOT failed AND write AND lane0_enabled AND write_data.bit0
+if reset:
+    sticky_bit_next = 0
+    armed_next = false
+else:
+    armed_next = armed  # hold during a pending request
+    sticky_bit_next = event_in OR (sticky_bit_before_edge AND NOT software_clear)
+    if accepted: armed_next = false
+    else if NOT valid: armed_next = true
+# The master holds its request while stalled. After acceptance it presents
+# valid=0 for at least one rising edge before sending the next request.
+# Byte enables are one-hot SB, 0011/1100 SH or 1111 SW; addresses align naturally.
+# The core traps misaligned access before issuing this MMIO transaction.

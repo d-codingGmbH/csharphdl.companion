@@ -1,0 +1,12 @@
+PSEUDOCODE EX-013 - Diagnoseplan am Hostmodell ohne ausführbare C#-HDL-Syntax
+Stelle den festgelegten Anfangszustand und die Warteschlange erwarteter Transaktionen her.
+Für jede aufgezeichnete steigende Flanke:
+    Protokolliere Reset, Gültigkeit und Daten am Eingang, Ausgangsbereitschaft und Pufferausgänge vor der Flanke.
+    Bestimme Eingangs- und Ausgangstransfers jeweils mit valid AND ready AND NOT reset.
+    Aktualisiere das Modell und protokolliere den stabilen Zustand nach der Flanke.
+    Vergleiche die Beobachtung mit der separat festgelegten Sollzeile.
+Melde die erste abweichende Zeile und behalte die folgenden Zeilen für die Diagnose bei.
+
+# Fehlerhafte Variante: Der volle, blockierte Puffer überschreibt data mit einer nicht angenommenen Eingabe.
+# Korrigierte Regel: pending und data bis zum Ausgangstransfer oder Reset beibehalten.
+# Die Textspur dokumentiert ein Python-Hostmodell. Es wurden keine Wellenformen eines HDL-Simulators aufgezeichnet.

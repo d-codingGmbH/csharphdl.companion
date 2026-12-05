@@ -1,0 +1,12 @@
+// EX-027: Illustrative pseudocode, not executable C# HDL.
+// One-bit level; both stages belong to the destination clock domain.
+// Initially both stages are 0. Reset distribution and release are separate design tasks.
+on rising edge of destination clock:
+    next_stage1 = asynchronous_level
+    next_stage2 = old_stage1
+    stage1 = next_stage1
+    stage2 = next_stage2
+
+// Consumer reads stage2 in the destination domain.
+// A pulse shorter than the sampling interval may never be observed.
+// Do not infer metastability behavior, MTBF, timing, or hardware acceptance from this sketch.

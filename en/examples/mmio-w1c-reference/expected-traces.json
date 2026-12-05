@@ -1,0 +1,580 @@
+{
+  "sb_lane0": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1
+      }
+    ],
+    "rows": [
+      [
+        0,
+        false,
+        true,
+        false,
+        null,
+        1,
+        true
+      ]
+    ]
+  },
+  "sb_lane1": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 2,
+        "data": 256
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "sb_lane2": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 4,
+        "data": 65536
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "sb_lane3": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 8,
+        "data": 16777216
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "sh_low": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 3,
+        "data": 257
+      }
+    ],
+    "rows": [
+      [
+        0,
+        false,
+        true,
+        false,
+        null,
+        1,
+        true
+      ]
+    ]
+  },
+  "sh_high": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 12,
+        "data": 16842752
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "sw_all": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 15,
+        "data": 16843009
+      }
+    ],
+    "rows": [
+      [
+        0,
+        false,
+        true,
+        false,
+        null,
+        1,
+        true
+      ]
+    ]
+  },
+  "lane0_zero": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 0
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "set_wins": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1,
+        "event": true
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        null,
+        1,
+        true
+      ]
+    ]
+  },
+  "reset_wins": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1,
+        "event": true,
+        "reset": true
+      }
+    ],
+    "rows": [
+      [
+        0,
+        false,
+        false,
+        false,
+        null,
+        0,
+        false
+      ]
+    ]
+  },
+  "error_independent_set": {
+    "initial": 0,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1,
+        "event": true,
+        "error": true
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        true,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "unsupported_mask": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 5,
+        "data": 0
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        true,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "wait_repeat": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": false,
+        "mask": 1,
+        "data": 1
+      },
+      {
+        "valid": true,
+        "ready": false,
+        "mask": 1,
+        "data": 1
+      },
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1
+      },
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1
+      },
+      {
+        "valid": false,
+        "ready": true
+      },
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1
+      }
+    ],
+    "rows": [
+      [
+        1,
+        true,
+        false,
+        false,
+        null,
+        0,
+        false
+      ],
+      [
+        1,
+        true,
+        false,
+        false,
+        null,
+        0,
+        false
+      ],
+      [
+        0,
+        false,
+        true,
+        false,
+        null,
+        1,
+        true
+      ],
+      [
+        0,
+        false,
+        false,
+        false,
+        null,
+        1,
+        false
+      ],
+      [
+        0,
+        true,
+        false,
+        false,
+        null,
+        1,
+        false
+      ],
+      [
+        0,
+        false,
+        true,
+        false,
+        null,
+        2,
+        true
+      ]
+    ]
+  },
+  "read_high_lane": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "op": "read",
+        "mask": 2
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        0,
+        0,
+        true
+      ]
+    ]
+  },
+  "read_and_set": {
+    "initial": 0,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "op": "read",
+        "mask": 1,
+        "event": true
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        0,
+        0,
+        true
+      ]
+    ]
+  },
+  "independent_set": {
+    "initial": 0,
+    "edges": [
+      {
+        "valid": false,
+        "ready": false,
+        "event": true
+      }
+    ],
+    "rows": [
+      [
+        1,
+        true,
+        false,
+        false,
+        null,
+        0,
+        false
+      ]
+    ]
+  },
+  "reset_then_rearm": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": false,
+        "mask": 1,
+        "data": 1
+      },
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1,
+        "reset": true
+      },
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1
+      },
+      {
+        "valid": false,
+        "ready": true
+      },
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 1,
+        "data": 1
+      }
+    ],
+    "rows": [
+      [
+        1,
+        true,
+        false,
+        false,
+        null,
+        0,
+        false
+      ],
+      [
+        0,
+        false,
+        false,
+        false,
+        null,
+        0,
+        false
+      ],
+      [
+        0,
+        false,
+        false,
+        false,
+        null,
+        0,
+        false
+      ],
+      [
+        0,
+        true,
+        false,
+        false,
+        null,
+        0,
+        false
+      ],
+      [
+        0,
+        false,
+        true,
+        false,
+        null,
+        1,
+        true
+      ]
+    ]
+  },
+  "no_valid": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": false,
+        "ready": true,
+        "mask": 1,
+        "data": 1
+      }
+    ],
+    "rows": [
+      [
+        1,
+        true,
+        false,
+        false,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "disabled_data_ignored": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "mask": 2,
+        "data": 257
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        null,
+        0,
+        true
+      ]
+    ]
+  },
+  "read_ignores_write_data": {
+    "initial": 1,
+    "edges": [
+      {
+        "valid": true,
+        "ready": true,
+        "op": "read",
+        "mask": 1,
+        "data": 3735928559
+      }
+    ],
+    "rows": [
+      [
+        1,
+        false,
+        true,
+        false,
+        1,
+        0,
+        true
+      ]
+    ]
+  }
+}

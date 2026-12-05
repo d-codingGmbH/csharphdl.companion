@@ -1,0 +1,12 @@
+PSEUDOCODE EX-014 - finite model check, not executable HDL or solver syntax
+for each binary state (pending, data):
+    for each binary (reset, in_valid, in_data, out_ready):
+        compare reference and candidate interface observations and next state
+search from explicitly assumed empty initial state through at most N edges:
+    explore every finite input sequence up to N
+    compare corresponding observations and successors at each edge
+    retain the shortest mismatching input sequence, if any
+
+# The 1-bit buffer complements each accepted input.
+# A faulty candidate overwrites data during a stall, without an input transfer.
+# No counterexample within N is only a bounded result, not an unbounded proof.

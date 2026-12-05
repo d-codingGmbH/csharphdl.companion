@@ -1,0 +1,30 @@
+EX-131, illustrative pseudocode; no C# HDL API or formal-tool syntax
+
+PROFILE = model, property identity, posedge clock, active-high synchronous reset,
+          two-state inputs, assumptions, fairness, edge horizon, required covers,
+          finite exploration budget, chosen mutation
+INITIAL STATE: seen_reset = false, done = false
+AT EACH OBSERVATION IMMEDIATELY BEFORE THE RISING EDGE:
+    read reset, ready
+    valid = seen_reset AND NOT done AND NOT reset
+    transfer = valid AND ready AND NOT reset
+    accepted = transfer  # normal model; internal acceptance event
+    # Fault mutation: valid = seen_reset AND NOT done; accepted = valid AND ready
+    PROPERTY: valid IMPLIES NOT (accepted AND reset)
+    COVERS: reset has previously been seen AND NOT reset;
+            transfer;
+            valid (the antecedent / property trigger)
+AT THE EDGE:
+    seen_reset = seen_reset OR reset
+    done = false IF reset ELSE (done OR transfer)
+
+Enumerate every allowed finite reset/ready input history up to the horizon.
+Evaluate safety, assumption consistency and each cover separately on completed
+histories. The unreachable-trigger mutation changes the property itself to
+(valid AND NOT valid) IMPLIES NOT (accepted AND reset); its antecedent is
+the matching impossible trigger. Property identity and trigger must match.
+A bounded cover is an existential trace, not an unbounded proof.
+A missing mandatory cover, inconsistent assumptions, a bad state or exhaustion
+of the exploration budget makes overall health fail/unknown, never successful.
+A fairness specification is a separate obligation on infinite executions and
+must not be silently applied as a finite upper bound on ready latency.

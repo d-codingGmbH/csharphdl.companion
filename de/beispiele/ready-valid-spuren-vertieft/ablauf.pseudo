@@ -1,0 +1,15 @@
+# Lehrvertrag, keine konkrete API; Signale gelten vor aktiver Flanke.
+in_ready = not pending or out_ready
+out_valid = pending
+transfer_in  = not reset and in_valid and in_ready
+transfer_out = not reset and out_valid and out_ready
+
+on rising_edge:
+    if reset:
+        pending.next = false    # data wird gehalten, kein Transfer
+    else if transfer_in:
+        data.next = in_data XOR FF
+        pending.next = true    # auch bei gleichzeitigem transfer_out
+    else if transfer_out:
+        pending.next = false
+    # ohne Eingangsannahme bleibt data unveraendert

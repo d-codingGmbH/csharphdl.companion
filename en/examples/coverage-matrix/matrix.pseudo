@@ -1,0 +1,9 @@
+# EX-062, teaching pseudocode; no product coverage API.
+on each pre-edge observation:
+    if reset: hit reset bin; abort pending expectations
+    else:
+        hit bin according to occupancy, input valid and output ready
+        hit cross bin (occupancy, output ready)
+        check each observed output transfer against the oldest expected word
+        append 255 - accepted input for each observed input transfer
+report the six defined bins with their counts and the separate oracle result

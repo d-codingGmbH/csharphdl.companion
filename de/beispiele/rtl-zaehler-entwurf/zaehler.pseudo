@@ -1,0 +1,13 @@
+// EX-046: fachliches Modell, keine C#-HDL-Syntax
+parameter N: whole number, 1 <= N <= 16
+width := max(1, ceil(log2(N)))
+state q: width-bit unsigned pattern
+inputs reset, enable: binary, stable before rising edge
+
+on rising edge, using the old q:
+    if reset == 1:         next q := 0
+    else if q >= N:        next q := 0
+    else if enable == 0:   next q := q
+    else if q == N - 1:   next q := 0
+    else:                  next q := q + 1
+// No combinational immediate reset is specified.

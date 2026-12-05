@@ -1,0 +1,17 @@
+// EX-113: Lehrvertrag, keine C#-HDL-API und kein ausgeführter HDL-Code.
+// Jede Quelle liefert einen Wert der IEEE-1164-Domäne U X 0 1 Z W L H -.
+REQUIRE profile == IEEE_1164_REFERENCE
+REQUIRE kind IN {resolved, unresolved} AND each source value is valid
+IF kind == unresolved:
+    REQUIRE source count <= 1  // auch Z ist eine vorhandene Quelle
+    IF no source: RETURN no_observation  // keine Aussage über HDL-Simulator
+    RETURN sole source
+IF source count == 0: RETURN Z          // Funktionswert für leeren Vektor
+IF source count == 1: RETURN sole source  // insbesondere '-'
+RETURN fold source contributions from initial Z using IEEE_1164_PAIR_TABLE
+
+// Lokaler Lehrvertrag, nicht die allgemeine IEEE-Konversion:
+CONVERT_NINE_TO_FOUR U,X,W,- -> X; 0,L -> 0; 1,H -> 1; Z -> Z
+REPORT symbol_changed = (converted symbol differs from original symbol)
+// Even when symbol_changed is false for X, 0 or 1, the mapping is not injective.
+CONVERT_FOUR_TO_TWO 0 -> 0; 1 -> 1; X,Z -> ERROR, no replacement

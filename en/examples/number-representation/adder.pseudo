@@ -1,0 +1,10 @@
+# EX-033: teaching contract in pseudocode.
+# a and b each contain eight binary bits. r has eight bits.
+# c and v are each one binary bit. Signed interpretation: two's complement.
+
+mathematical_unsigned_sum := unsigned(a) + unsigned(b)
+r := low_eight_bits(mathematical_unsigned_sum)
+c := 1 if mathematical_unsigned_sum >= 256, otherwise 0
+v := 1 if sign(a) = sign(b)
+          and sign(r) != sign(a), otherwise 0
+return r, c, v

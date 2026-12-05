@@ -1,0 +1,20 @@
+PSEUDOCODE EX-011 — Prüfplan für die Testbench
+Puffer und unabhängige Sollwarteschlange in einen bekannten Anfangszustand bringen
+Für jede vorgesehene steigende Flanke:
+    reset, in_valid, in_data und out_ready vor der Flanke anlegen
+    in_ready, out_valid und bei gültigem Ausgang auch out_data vor der Flanke beobachten
+    diese Werte mit der aus der Warteschlange abgeleiteten Schnittstellenerwartung vergleichen
+    Bei aktivem reset:
+        keine Transfers zählen; wartende Ausgabe als abgebrochen markieren; Warteschlange leeren
+    Sonst:
+        Falls out_valid und out_ready:
+            Bei leerer Warteschlange: FAIL (unerwartete Ausgabe)
+            Ausgabe mit dem vordersten Sollwert vergleichen und diesen aus der Warteschlange entfernen
+        Falls in_valid und in_ready: in_data XOR FF an die Warteschlange anhängen
+    Nach der festgelegten Zustandsaktualisierung und dem Einschwingen:
+        Gültigkeit und gegebenenfalls Ausgabewert des Puffers mit der Warteschlange vergleichen
+    Flanke mit der unabhängigen Sollspur vergleichen
+Erste Abweichung mit Flankennummer, Sollwert und Istwert melden
+
+# Für eine C#-HDL-Implementierung müssen Stimulus und Beobachtungsphase zur verwendeten
+# API-Version festgelegt sein. Der separate Hosttest führt diesen Pseudocode nicht aus.

@@ -1,0 +1,9 @@
+# Sprachunabhängiger Vertrag für die Zahleninterpretation.
+# b: genau 8 binäre Bits; Ergebnis: genau 16 binäre Bits.
+# A: b im Zweierkomplement interpretieren und mit Vorzeichen auf 16 Bit erweitern.
+# B: b vorzeichenlos interpretieren und mit Nullen auf 16 Bit erweitern.
+# FF ergibt A = FFFF und B = 00FF.
+# Beide Operanden mit je 8 Bit und gleicher Vorzeicheninterpretation vergleichen:
+# FF < 01 ist im Zweierkomplement wahr, vorzeichenlos falsch.
+# FF + 01 addieren, auf 8 Bit begrenzen, dann mit Nullen erweitern: 0000.
+# Zuerst mit Nullen erweitern und dann mit 16 Bit addieren: 0100.

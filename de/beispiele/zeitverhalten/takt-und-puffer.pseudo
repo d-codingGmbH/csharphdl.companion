@@ -1,0 +1,20 @@
+EX-037: Zeitliches Verhalten in sprachunabhängigem Pseudocode
+
+ZÄHLER, an jeder aktiven Flanke:
+    if reset = 1: next count := 0
+    else if enable = 1: next count := (count + 1) modulo 6
+    else: next count := count
+    count übernimmt next count
+
+PUFFER MIT EINEM EINTRAG, stabile binäre Eingaben:
+    in_ready := (NOT valid) OR out_ready
+    out_valid := valid
+    out_data := data bei valid = 1
+    An jeder aktiven Flanke:
+        next data := data  # Wert bei next valid = 0 ohne Bedeutung
+        if in_ready = 1:
+            next valid := in_valid
+            if in_valid = 1: next data := in_data
+        else:
+            next valid := valid; next data := data
+        valid und data gemeinsam aktualisieren

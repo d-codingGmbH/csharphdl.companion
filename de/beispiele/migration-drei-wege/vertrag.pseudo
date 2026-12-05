@@ -1,0 +1,12 @@
+EX-089 LP-01: gemeinsamer Vertrag in Pseudocode, ohne C#-HDL-API
+8-Bit-Daten; f(x) = x XOR FF; ein Pufferplatz, kein kombinatorischer Datendurchgriff
+out_valid := pending; in_ready := NOT pending OR out_ready
+an der steigenden Flanke, bei stabilen binären Eingängen:
+  accept_in  := NOT reset AND in_valid AND in_ready
+  accept_out := NOT reset AND out_valid AND out_ready
+  wenn reset: pending_next := 0; data_next := data
+  sonst:
+    pending_next := accept_in OR (pending AND NOT accept_out)
+    data_next := f(in_data) wenn accept_in, sonst data
+  beide Folgezustandswerte gemeinsam übernehmen
+# Anfangszustand unbestimmt; data hat nur bei pending=1 einen gültigen Nutzwert.

@@ -1,0 +1,53 @@
+{
+  "schema": "book.eda-tool-profile.v1",
+  "versions": {
+    "yosys": [
+      "Yosys 0.70+286 (git sha1 63eecf3dd, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)"
+    ],
+    "iverilog": [
+      "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+      "",
+      "Copyright (c) 2000-2026 Stephen Williams (steve@icarus.com)"
+    ],
+    "vvp": [
+      "Icarus Verilog runtime version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+      "",
+      "Copyright (c) 2001-2026 Stephen Williams (steve@icarus.com)"
+    ],
+    "ghdl": [
+      "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+      " Compiled with GNAT Version: 14.2.0",
+      " llvm 23.1.0 code generator"
+    ],
+    "nextpnr-ecp5": [
+      "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)"
+    ]
+  },
+  "selectedResources": {
+    "files": 628,
+    "sha256": "5d5f635add95c06abe5c388bdf26ad19ee9bc5f709c70691bc1b19ca064403c8",
+    "selectedExecutables": {
+      "bin/yosys": "8a6175ee88d6412c3d792c47d0750b8707a8e12cc2222c1322546d47cd85edb9",
+      "libexec/yosys": "2943ccfd0499639a70ff04c89867793eb653fa0a190b8142418a4b4e51bc8c6d",
+      "bin/yosys-abc": "91bc02357beb61ace477cf8d8c0a84541ccb44f224c36dab4a8a6f4db689100f",
+      "libexec/yosys-abc": "8446a3909c83c88ce0c6c2a3b01dc2e5e0d5fbdb7861a998e6245a71229c2d30",
+      "bin/iverilog": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+      "libexec/iverilog": "ff6fd1ea422bc3d9288bfef548f66da8209abee572ec70955f1664b69dc72a1a",
+      "bin/vvp": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d",
+      "libexec/vvp": "fdb789b0f80957fbdcf3520d28c49969400188cad1d96de8aaa110417e1ee1a6",
+      "bin/ghdl": "dc41579012238f0a0b8a36e2aaf57e9c929f83966b5a743fe6e8b466d05d4d17",
+      "libexec/ghdl": "e129031c862e72c167d8ee8cbb903eb72f06d99e1d817a4c48fa861e3a68be1a",
+      "bin/nextpnr-ecp5": "7d670a6326c7016c61f8bd1b497b9b26df32a7d7c0edac69df734df0ee5f0c37",
+      "libexec/nextpnr-ecp5": "657f2dfe9f344db5e4625ded753a2b189a310b4989db720a514166e01ece4886",
+      "libexec/realpath": "33ae6362be3395a1bb6d859832ff9c9e371e7f966f45f343ef54c091a9aa8c19"
+    }
+  },
+  "primitiveModelHashes": {
+    "cells_sim_ecp5.v": "26a9e84042ec9f5ecbbe1dcacc34e610c0cadfe9a83d52193a6d2be83191f11d",
+    "common_sim.vh": "3d55fcb1b659f9a99e081d0e8cd3e0a74fb8d659644103db9ad10b04a64ce75d",
+    "ccu2c_sim.vh": "178b1310b2e70768114e1c795118529055799df1ad650a09d0613b3856a81ccc",
+    "cells_ff.vh": "9d3c49d7a470d87a8888ffef5312334f5a4b9567d71bffb33782f88a59c296f4",
+    "cells_io.vh": "bbc7bb1406ed0d249ac588f1216c3c3964eb98a802816a4a21b14703d8dae62b"
+  },
+  "qualification": "macOS-arm64 actual local tools; rerun for a different installation"
+}

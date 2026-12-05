@@ -1,0 +1,6 @@
+# Zwei aufeinanderfolgende Vorflankenschnappschuesse (v, d, r, reset).
+# Binaeres Lehrprofil, ein Datenbit, ein gemeinsamer Takt.
+# Vorher v=1 und r=0 und beide reset=0:
+#   danach muessen v=1 und d unveraendert gelten.
+# Ein koordinierter Reset kann die ausstehende Eingabe abbrechen.
+# transfer = !reset AND v AND r; keine konkrete HDL-API.

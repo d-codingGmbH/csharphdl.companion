@@ -1,0 +1,6 @@
+# Fiktiver digitaler Lehrvertrag fuer zwei Resetfreigaben, aktive Flanken.
+# Externer Reset ist low-aktiv; seine Assertion setzt beide Stufen sofort 0.
+# Beim Loslassen geschieht ohne lokale Taktflanke noch kein Zustandswechsel.
+# An einer lokalen Flanke mit ext_reset_n=1: s1_neu=1; s2_neu=s1_alt.
+# local_reset_n=s2. Jede Domaene besitzt eigene Stufen und eigenen Takt.
+# Keine konkrete API, keine analoge Metastabilitaetssimulation.

@@ -1,0 +1,23 @@
+// EX-109: sprachneutriger Lehrvertrag, KEINE C#-HDL-Syntax.
+// Statisch: N ganzzahlig in 0..4; MODE ist COPY oder INVERT.
+// clk, reset, enable[3:0], data[31:0], out[31:0]; Byte i liegt in Bits 8*i+7..8*i.
+// out besitzt immer 32 Bits, auch bei N = 0.
+
+STRUCTURE bank(N, MODE):
+  REQUIRE 0 <= N <= 4 AND MODE IN {COPY, INVERT}
+  FOR STATIC i IN 0 .. N-1:                 // N = 0: leerer Bereich
+    INSTANCE lane[i]:
+      REGISTER q_i : unsigned[8]            // eigener Zustand je Kind
+      IF STATIC MODE == COPY:
+        next_data = data.byte(i)             // ausgewählter Strukturzweig
+      ELSE STATIC:
+        next_data = data.byte(i) XOR 0xFF
+      ON rising_edge(clk):
+        IF reset: q_i NEXT = 0               // Reset hat Vorrang
+        ELSE IF enable[i]: q_i NEXT = next_data
+        ELSE: q_i NEXT = q_i
+      CONNECT out.byte(i) = q_i
+  FOR STATIC i IN N .. 3:                   // keine Mehrfachtreiber
+    CONNECT out.byte(i) = 0
+  // Sämtliche Register übernehmen NEXT gleichzeitig nach der Flanke.
+END

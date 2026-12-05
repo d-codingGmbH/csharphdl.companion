@@ -1,0 +1,13 @@
+PSEUDOCODE EX-023 - conceptual state transition, not executable C# HDL
+state: q[8], y[8]  # no startup value is assumed
+on rising edge:
+    if reset = 1:  # synchronous, active high
+        next_q := 00
+        next_y := 00
+    else:
+        old_q := q
+        next_q := x XOR FF
+        next_y := old_q
+    update q, y together from next_q, next_y
+# Each output observation occurs after the edge update has settled.
+# This does not specify simulator delta cycles or sampling APIs.

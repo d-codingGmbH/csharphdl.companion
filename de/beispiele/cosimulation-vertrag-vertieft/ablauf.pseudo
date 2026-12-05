@@ -1,0 +1,8 @@
+Profil: eine steigende Flanke, synchroner aktiver Reset; Start (pending=1,data=A5) angenommen
+Vor jeder Flanke: Stimulus setzen; kombinatorische Signale bis zur Ruhe ausbreiten
+Vorflanke: ready = !pending || out_ready; out_valid = pending
+Flanke: input = !reset && in_valid && ready; output = !reset && out_valid && out_ready
+Aktualisieren: Reset leert pending und hält data; sonst Annahme speichert in_data XOR FF;
+               sonst Ausgabe leert pending; sonst Zustand halten
+Nach ausreichender Ausbreitung: stabilen Ausgang und Zustand beobachten
+Vergleichen: Übergänge mit Vorflankenereignissen und späteren Ausgaben mit Sollspur

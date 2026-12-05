@@ -1,0 +1,12 @@
+{
+  "config": "f1",
+  "kind": "fictional-bitstream-plan-not-a-bitstream",
+  "parents": {
+    "constraints": "380039157572295545b9b5efc3142eba7ae75def1d768afcb93e84a0ef0f1a0a",
+    "synthesis": "68ae4c8a1cbfc0ee720fa1a8ad497d56cdc36c21e97c58374ad2eebe8b8e560d",
+    "timing": "4ee311ac60cb3f200abb0c34d9d40afef61a9561cad602bdf4c448d52efe02f9"
+  },
+  "schema": "ex132-v1",
+  "status": "planned",
+  "target": "TBD"
+}

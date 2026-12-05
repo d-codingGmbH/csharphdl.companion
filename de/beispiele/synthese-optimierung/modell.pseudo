@@ -1,0 +1,13 @@
+# EX-071: binaeres, fiktives Lehrmodell; keine C#-HDL-Syntax.
+# q und d sind 2 Bit breit; h, reset, enable sind 1 Bit breit.
+# q und h werden gleichzeitig an einer aktiven Flanke aktualisiert.
+source output y := q XOR (if h then 0b00 else 0b00)
+source next q := if reset then 0b00 else if enable then d else q
+source next h := if reset then 0 else if enable then NOT h else h
+
+# Kandidat: Beobachtungsgrenze ist ausschliesslich der stabile Ausgang y.
+optimized output y := q
+optimized next q := if reset then 0b00 else if enable then d else q
+
+# Negativfall: Ersetze im Quellmodell beide 0b00-Zweige NICHT.
+# Mutante setzt stattdessen den h=1-Zweig auf 0b11; damit ist h beobachtbar.

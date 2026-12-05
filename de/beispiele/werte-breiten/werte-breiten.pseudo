@@ -1,0 +1,20 @@
+EX-040: Bitbreiten und Zweierkomplement, sprachneutraler Lehrvertrag
+
+n ist eine positive ganze Zahl, bits ist ein n-Bit-Muster.
+unsigned(bits) := Wert des Musters im Bereich 0 .. 2^n - 1
+signed(bits) := unsigned(bits), falls höchstes Bit 0
+                sonst unsigned(bits) - 2^n
+encode_n(integer) := integer modulo 2^n als n-Bit-Muster
+
+Nullerweiterung von n auf m > n Bits: m-n Nullen links voranstellen.
+Vorzeichenerweiterung von n auf m > n Bits: m-n Kopien des höchsten Bits
+links voranstellen. Beschneiden auf m < n Bits behält die m niederwertigen
+Bits; die abgeschnittenen Bits bestimmen weder Rundung noch Sättigung.
+
+Addition und Subtraktion bei n-Bit-Ergebnis:
+    result := encode_n(unsigned(a) + unsigned(b))
+    result := encode_n(unsigned(a) - unsigned(b))
+Die gleichen Bitoperationen gelten für beide Interpretationen. Die
+Interpretation des Ergebnisses und ob ein mathematischer Überlauf auftritt,
+müssen gesondert betrachtet werden. Dieser Vertrag ist ein Lehrmodell,
+keine Festlegung einer konkreten C#-HDL-API.

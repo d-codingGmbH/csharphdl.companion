@@ -1,0 +1,12 @@
+EX-089 LP-01 common contract -- pseudocode, no C# HDL API
+8-bit data; f(x) = x XOR FF; one entry, no combinational data bypass
+out_valid := pending; in_ready := NOT pending OR out_ready
+on rising edge, with stable binary inputs:
+  accept_in  := NOT reset AND in_valid AND in_ready
+  accept_out := NOT reset AND out_valid AND out_ready
+  if reset: pending_next := 0; data_next := data
+  else:
+    pending_next := accept_in OR (pending AND NOT accept_out)
+    data_next := f(in_data) if accept_in else data
+  commit both next-state values together
+# No initial state is guaranteed; data is meaningful only if pending=1.

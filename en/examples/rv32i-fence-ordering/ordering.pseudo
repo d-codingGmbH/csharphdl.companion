@@ -1,0 +1,15 @@
+# Pseudocode for an isolated teaching profile, independent of the C# HDL API.
+# Requests preceding FENCE have been issued. The profile defines VISIBLE.
+# Classes R/W = memory reads/writes, I/O = device input/output.
+# Treat reserved fm/set combinations as fm=0. Ignore rs1/rd.
+IF fm == 8 AND pred == RW AND succ == RW:
+    effective_pred = RW
+    effective_succ = RW  # conservative ordering stronger than FENCE.TSO
+ELSE:
+    effective_pred = pred
+    effective_succ = succ
+IF effective_succ IS NOT EMPTY:
+    WAIT UNTIL all issued predecessor actions selected by effective_pred are VISIBLE
+COMPLETE FENCE
+# This local model issues subsequent actions after completion.
+# Each observer sees the relevant predecessors become VISIBLE before new actions.

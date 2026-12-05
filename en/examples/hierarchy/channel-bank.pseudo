@@ -1,0 +1,29 @@
+EX-039: Hierarchical channel bank (language-neutral pseudocode)
+
+Parameters N, K and W are positive integers.
+The top level has N banks; each bank has K channels.
+Each channel has W-bit ports D and Q and a one-bit port E.
+For stable binary values, Q = D when E = 1; otherwise Q = 0.
+Each bank has K * W bits each for D and Q and one bit for E.
+The top level has N * K * W bits each for D and Q and one bit for E.
+Banks and channels have unique indices starting from 0.
+
+for b from 0 to N - 1:
+    instantiate bank bank[b] with K channels of width W
+    connect top.E to bank[b].E
+    connect top.D[b * K * W .. (b + 1) * K * W - 1] to bank[b].D
+    connect bank[b].Q to top.Q[b * K * W .. (b + 1) * K * W - 1]
+    for k from 0 to K - 1:
+        connect bank[b].E to bank[b].lane[k].E
+        connect bank[b].D[k * W .. (k + 1) * W - 1]
+                to bank[b].lane[k].D
+        connect bank[b].lane[k].Q
+                to bank[b].Q[k * W .. (k + 1) * W - 1]
+
+Check that all instance names are unique, connected port widths match,
+all destination bits lie within range and each destination bit is assigned
+exactly once. E fans out to multiple inputs.
+A failed condition produces a diagnostic in the model.
+
+Example configurations: (N,K,W) = (2,3,4) and (3,2,8).
+The listing specifies a teaching contract independently of the C# HDL API or implementation.

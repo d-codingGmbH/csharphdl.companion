@@ -1,0 +1,9 @@
+# EX-108: fictional binary teaching contract expressed in pseudocode.
+# x, q and y are four bits each. vq and vy are binary. Inputs are stable at the edge.
+# synchronous reset has priority and sets q, y, vq, vy to zero.
+# otherwise, all next values are based on the old state:
+#   vq_next = input_valid; vy_next = vq_old
+#   q_next  = (x + 3) mod 16 if input_valid else q_old
+#   y_next  = (q_old XOR 15) if vq_old else y_old
+# y is a meaningful transaction only when vy_next = 1.
+# No ready/backpressure, hardware execution or product scheduler is specified.

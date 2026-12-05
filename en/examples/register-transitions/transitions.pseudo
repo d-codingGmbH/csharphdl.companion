@@ -1,0 +1,17 @@
+EX-042: Two 2-bit registers in language-independent, non-executable pseudocode
+
+Registers A, B: two binary bits each. Each trace specifies its initial values.
+Inputs R, L, E: one binary bit each. X, Y: two binary bits each.
+At each specified active edge, sample the inputs and the old state
+together. Compute the next state as follows:
+
+    if R = 1:             A_next := 0; B_next := 0
+    else if L = 1:        A_next := X; B_next := Y
+    else if E = 1:        A_next := B_alt; B_next := A_alt
+    else:                 A_next := A_alt; B_next := B_alt
+
+A_next and B_next then take effect simultaneously (A_alt and B_alt are the old values).
+Assumptions: synchronous active-high reset. R has priority over L and E; L over E.
+All values sampled at the edge are binary and well-defined in this model.
+Behavior between edges, physical timing, X/Z and specific scheduling rules
+are outside the contract. Verify the C# HDL implementation separately.

@@ -1,0 +1,19 @@
+{
+  "example": "EX-018",
+  "kind": "fictional-single-path",
+  "unit": "ns",
+  "common": {
+    "period": "10.00",
+    "capture_minus_launch_skew": "0.20",
+    "setup_uncertainty": "0.10",
+    "hold_uncertainty": "0.05",
+    "clock_to_q_max": "1.00",
+    "clock_to_q_min": "0.30",
+    "setup_time": "0.30",
+    "hold_time": "0.20"
+  },
+  "paths": [
+    {"name": "A", "data_max": "9.00", "data_min": "0.50"},
+    {"name": "B", "data_max": "7.80", "data_min": "0.35"}
+  ]
+}

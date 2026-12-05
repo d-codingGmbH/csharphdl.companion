@@ -1,0 +1,13 @@
+EX-085 — Pseudocode zum Verhalten des Migrationsziels
+Zustand: q[8], y[8]  # bis zur ersten Resetflanke unbestimmt
+An der steigenden Flanke bei stabilen binären Werten für reset und x:
+    old_q := q
+    if reset = 1:
+        next_q := 00
+        next_y := 00
+    else:
+        next_q := x XOR FF
+        next_y := old_q
+    q und y gemeinsam aktualisieren
+Nach der Flanke und nach abgeschlossener Signalausbreitung beobachten
+# Der Reset ist synchron und aktiv high. Die Simulator-API bleibt offen.

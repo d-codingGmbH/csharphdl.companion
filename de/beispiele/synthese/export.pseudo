@@ -1,0 +1,28 @@
+// EX-017: Lehrnotation für den Exportentwurf.
+// WIDTH ist eine ganze Zahl in 1..32. Alle Signale sind binär.
+module LP01_export(WIDTH):
+    input  clock, reset, in_valid, out_ready : bit
+    input  in_data                            : bits[WIDTH]
+    output in_ready, out_valid               : bit
+    output out_data                          : bits[WIDTH]
+
+    state pending : bit
+    state data    : bits[WIDTH]
+
+    out_valid = pending
+    out_data  = data                 // nur bei pending == 1 gültig
+    in_ready  = (not pending) or out_ready
+    accept_in  = (not reset) and in_valid and in_ready
+    accept_out = (not reset) and out_valid and out_ready
+
+    on rising_edge(clock):
+        if reset:
+            pending := 0             // data behält seinen bisherigen Wert
+        else if accept_in:
+            pending := 1
+            data := bitwise_not(in_data)
+        else if accept_out:
+            pending := 0             // data behält seinen bisherigen Wert
+        // In allen übrigen Fällen behalten beide Register ihren Zustand.
+
+// Anfangszustand, Abbildung auf eine Zieltechnologie, Timing und Werkzeugergebnis bleiben offen.

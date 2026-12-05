@@ -1,0 +1,147 @@
+{
+  "name": "lp01-fictional-fpga-v1",
+  "target": "fictional teaching board, not a device",
+  "voltage_v": 3.3,
+  "io_standard": "fictional 3.3V digital interface",
+  "clock_mhz": 100,
+  "clock_period_ns": 10.0,
+  "input_min_ns": 0.5,
+  "input_max_ns": 2.0,
+  "output_min_ns": -0.5,
+  "output_max_ns": 2.0,
+  "reset": "synchronous active high",
+  "ports": [
+    {
+      "signal": "clk",
+      "direction": "in",
+      "pin": "P01",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "reset",
+      "direction": "in",
+      "pin": "P02",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_valid",
+      "direction": "in",
+      "pin": "P03",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_ready",
+      "direction": "out",
+      "pin": "P04",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_valid",
+      "direction": "out",
+      "pin": "P05",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_ready",
+      "direction": "in",
+      "pin": "P06",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[0]",
+      "direction": "in",
+      "pin": "P07",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[1]",
+      "direction": "in",
+      "pin": "P08",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[2]",
+      "direction": "in",
+      "pin": "P09",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[3]",
+      "direction": "in",
+      "pin": "P10",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[4]",
+      "direction": "in",
+      "pin": "P11",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[5]",
+      "direction": "in",
+      "pin": "P12",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[6]",
+      "direction": "in",
+      "pin": "P13",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "in_data[7]",
+      "direction": "in",
+      "pin": "P14",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[0]",
+      "direction": "out",
+      "pin": "P15",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[1]",
+      "direction": "out",
+      "pin": "P16",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[2]",
+      "direction": "out",
+      "pin": "P17",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[3]",
+      "direction": "out",
+      "pin": "P18",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[4]",
+      "direction": "out",
+      "pin": "P19",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[5]",
+      "direction": "out",
+      "pin": "P20",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[6]",
+      "direction": "out",
+      "pin": "P21",
+      "voltage_v": 3.3
+    },
+    {
+      "signal": "out_data[7]",
+      "direction": "out",
+      "pin": "P22",
+      "voltage_v": 3.3
+    }
+  ]
+}

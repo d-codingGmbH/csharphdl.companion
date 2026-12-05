@@ -1,0 +1,11 @@
+# EX-075: fictional workflow in language-neutral teaching notation
+# Profile: 22 logical ports, symbolic P01-P22, 3.3 V, T=10 ns.
+# Input delay min=0.5 ns, max=2 ns; output delay min=-0.5 ns, max=2 ns.
+# These illustrative values use a common reference plane.
+# After checking identities, ports and constraints, elaborate, export and synthesize.
+# Place and route; check coverage, setup and hold for all relevant paths.
+# Generate a programming file and bind it to its implemented design revision.
+# Load only on the real setup; check the test equipment and LP-01 reset contract.
+# Expected after reset takes effect: accept 12; hold ED during stall;
+# accept 34 and deliver ED; CB waits; reset cancels CB;
+# accept AB and deliver 54. This plan specifies the intended board test.

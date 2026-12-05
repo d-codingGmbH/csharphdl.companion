@@ -1,0 +1,28 @@
+// EX-017: teaching notation, NOT C# HDL or generated HDL.
+// WIDTH is an integer in 1..32; all signals below are binary.
+module LP01_export(WIDTH):
+    input  clock, reset, in_valid, out_ready : bit
+    input  in_data                            : bits[WIDTH]
+    output in_ready, out_valid               : bit
+    output out_data                          : bits[WIDTH]
+
+    state pending : bit
+    state data    : bits[WIDTH]
+
+    out_valid = pending
+    out_data  = data                 // meaningful only if pending == 1
+    in_ready  = (not pending) or out_ready
+    accept_in  = (not reset) and in_valid and in_ready
+    accept_out = (not reset) and out_valid and out_ready
+
+    on rising_edge(clock):
+        if reset:
+            pending := 0             // data retains its previous value
+        else if accept_in:
+            pending := 1
+            data := bitwise_not(in_data)
+        else if accept_out:
+            pending := 0             // data retains its previous value
+        // otherwise both state elements retain their previous values
+
+// No initial state, device mapping, timing or tool outcome is implied.

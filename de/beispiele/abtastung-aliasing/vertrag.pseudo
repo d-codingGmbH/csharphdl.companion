@@ -1,0 +1,6 @@
+# Ideales Lehrmodell, Zeit t in Sekunden und Frequenz in Hertz.
+# Abtastfrequenz 1000 Hz, Abtastzeit t_n = n / 1000, n ganzzahlig.
+# u_100(t) = cos(2*pi*100*t); u_900(t) = cos(2*pi*900*t).
+# An jeder Abtastzeit ist u_900(t_n) = u_100(t_n).
+# Diese Zahlenfolge allein unterscheidet die beiden Eingangssignale nicht.
+# Keine Wandler-API und kein Analogsolver werden vorausgesetzt.

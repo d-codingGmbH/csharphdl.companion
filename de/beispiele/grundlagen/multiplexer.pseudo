@@ -1,0 +1,8 @@
+PSEUDOCODE EX-002 - Funktionsmodell eines Multiplexers ohne C#-HDL-Syntax
+Eingänge: select, a, b  (binäre Werte)
+Ausgang: y
+
+wenn select gleich 0 ist:
+    y := a
+sonst:
+    y := b

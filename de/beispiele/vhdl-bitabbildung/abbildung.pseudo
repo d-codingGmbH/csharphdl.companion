@@ -1,0 +1,6 @@
+# Lehrvertrag fuer genau 8 binaere Bits; links ist das hoechstwertige Bit.
+# d ist ein Vektor mit Index 7 downto 0; a einer mit Index 0 to 7.
+# Positionsgetreu: a(i) = d(7-i) fuer i = 0..7.
+# Fehlerhafte Gleichindex-Abbildung: a(i) = d(i).
+# Beispiel d = 00010010 ergibt a = 00010010; fehlerhaft 01001000.
+# Weder eine C#-HDL-API noch ein VHDL- oder Cosimulationslauf.

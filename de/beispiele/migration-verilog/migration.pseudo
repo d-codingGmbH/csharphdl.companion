@@ -1,0 +1,12 @@
+PSEUDOCODE EX-024 - Modell des Zustandsübergangs, kein ausführbares C# HDL
+Zustand: q[8], y[8]  # kein Anfangswert vorausgesetzt
+an der steigenden Flanke:
+    wenn reset = 1:  # synchron und aktiv bei hohem Pegel
+        next_q := 00
+        next_y := 00
+    sonst:
+        old_q := q
+        next_q := x XOR FF
+        next_y := old_q
+    q und y gemeinsam mit next_q und next_y aktualisieren
+# Erst nach dem Einschwingen beobachten. Eine Simulatorregion ist nicht vorgegeben.

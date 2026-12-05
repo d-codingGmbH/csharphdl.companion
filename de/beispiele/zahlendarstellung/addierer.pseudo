@@ -1,0 +1,10 @@
+# EX-033: Lehrvertrag, Pseudocode; keine C#-HDL-Syntax.
+# a und b sind je acht binäre Bits. r hat acht Bits.
+# c und v sind je ein binäres Bit. Vorzeichendeutung: Zweierkomplement.
+
+mathematische_unsigned_summe := unsigned(a) + unsigned(b)
+r := untere_acht_bits(mathematische_unsigned_summe)
+c := 1 falls mathematische_unsigned_summe >= 256, sonst 0
+v := 1 falls vorzeichen(a) = vorzeichen(b)
+              und vorzeichen(r) != vorzeichen(a), sonst 0
+liefere r, c, v

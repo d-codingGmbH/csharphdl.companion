@@ -1,0 +1,8 @@
+{
+  "config": "f1",
+  "core_count": 1,
+  "lp01_width": 8,
+  "parents": {},
+  "schema": "ex132-v1",
+  "xlen": 32
+}
