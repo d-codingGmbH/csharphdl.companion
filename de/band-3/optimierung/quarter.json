@@ -1,0 +1,231 @@
+{
+  "FirF": {
+    "model": "065cb44fbfabbdf20e61d8b057a5c9c19ee087923324beb9142284afb3c869ee",
+    "replay": [
+      {
+        "checkedBits": 22512,
+        "frames": 1608,
+        "route": "export-verilog-logical"
+      },
+      {
+        "checkedBits": 22512,
+        "frames": 1608,
+        "route": "export-verilog-synthesis"
+      },
+      {
+        "checkedBits": 22512,
+        "frames": 1608,
+        "route": "export-vhdl-logical"
+      },
+      {
+        "checkedBits": 22512,
+        "frames": 1608,
+        "route": "export-vhdl-synthesis"
+      }
+    ],
+    "rtl": {
+      "verilog": [
+        "55fb1b9640d10c2e3e1094205cdb8f8a21788181aea0469841468a885df0fdf8"
+      ],
+      "vhdl": [
+        "c7435189a90e926d623b88c758acdcd060ff784f8c0e35e9d8668024c85cc7c6",
+        "0cd0d9b1cf4a8cef8ca984b8914e71c9d7f0ae92da20c4d0c526ee498bb3bac9",
+        "29435b3bb18bf810c4171a0743e52a1b64792d0203fd217c5466c4925c13d3d5"
+      ]
+    },
+    "samples": 1608,
+    "source": "c6551becaf5e8fbdab14c47588fedb4245ec98f4f3d89362adb8146f21ce34e5",
+    "trace": "c41e2f7476982927ef6d7167b62b863cbd6abc9bfc90a6ffe23d82ff1c6c2f35"
+  },
+  "QuarterGate": {
+    "model": "73ea11c53af296577ebbe82a65412245922758bfc79d5f3e7fc7ef017dec4d92",
+    "replay": [
+      {
+        "checkedBits": 4824,
+        "frames": 1608,
+        "route": "export-verilog-logical"
+      },
+      {
+        "checkedBits": 4824,
+        "frames": 1608,
+        "route": "export-verilog-synthesis"
+      },
+      {
+        "checkedBits": 4824,
+        "frames": 1608,
+        "route": "export-vhdl-logical"
+      },
+      {
+        "checkedBits": 4824,
+        "frames": 1608,
+        "route": "export-vhdl-synthesis"
+      }
+    ],
+    "rtl": {
+      "verilog": [
+        "07b200b7824ced7e73323860a8bc0b60cb626a39d8bc4ca2559b3c3ad7cf6a09"
+      ],
+      "vhdl": [
+        "c7435189a90e926d623b88c758acdcd060ff784f8c0e35e9d8668024c85cc7c6",
+        "0cd0d9b1cf4a8cef8ca984b8914e71c9d7f0ae92da20c4d0c526ee498bb3bac9",
+        "92e6b8d264b49ec632dea9f0becfb106ab251fe6852cdc921253d6d2312f7b50"
+      ]
+    },
+    "samples": 1608,
+    "source": "9b75a1e0b3f48dfb88927a65b5154648c2d8b814d77e859c1cdb898c938ebf8a",
+    "trace": "e868088f4b7a91b45babd635dc4e096035ad05d1d23698cbce29c5b28fd96733"
+  },
+  "channels": [
+    [
+      4,
+      8,
+      5,
+      1,
+      0
+    ],
+    [
+      10,
+      36,
+      62,
+      72,
+      72
+    ],
+    [
+      -4,
+      -8,
+      -5,
+      -1,
+      0
+    ],
+    [
+      -320,
+      -1152,
+      -1984,
+      -2048,
+      -2048
+    ]
+  ],
+  "deliveries": [
+    [
+      131,
+      4
+    ],
+    [
+      141,
+      10
+    ],
+    [
+      151,
+      -4
+    ],
+    [
+      161,
+      -320
+    ],
+    [
+      293,
+      8
+    ],
+    [
+      301,
+      36
+    ],
+    [
+      311,
+      -8
+    ],
+    [
+      323,
+      -1152
+    ],
+    [
+      451,
+      5
+    ],
+    [
+      461,
+      62
+    ],
+    [
+      471,
+      -5
+    ],
+    [
+      481,
+      -1984
+    ],
+    [
+      611,
+      1
+    ],
+    [
+      621,
+      72
+    ],
+    [
+      631,
+      -1
+    ],
+    [
+      641,
+      -2048
+    ],
+    [
+      771,
+      0
+    ],
+    [
+      781,
+      72
+    ],
+    [
+      791,
+      0
+    ],
+    [
+      801,
+      -2048
+    ]
+  ],
+  "earlyChannel0": [
+    3,
+    7,
+    6,
+    2,
+    0
+  ],
+  "pauses": [
+    284,
+    285,
+    321,
+    322
+  ],
+  "samples": 80,
+  "starts": [
+    120,
+    130,
+    140,
+    150,
+    280,
+    290,
+    300,
+    310,
+    440,
+    450,
+    460,
+    470,
+    600,
+    610,
+    620,
+    630,
+    760,
+    770,
+    780,
+    790
+  ],
+  "tools": {
+    "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)"
+  },
+  "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+}

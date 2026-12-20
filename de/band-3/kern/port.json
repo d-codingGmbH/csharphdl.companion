@@ -1,0 +1,63 @@
+{
+  "words": {
+    "a0": [32, 7],
+    "a1": [32, 7],
+    "a2": [32, 3],
+    "b0": [36, 5],
+    "b1": [36, 9],
+    "b2": [36, 2],
+    "b-": [36, 1]
+  },
+  "cases": {
+    "two": {
+      "offers": {"a": [0], "b": [0]},
+      "ready": "1011",
+      "direct": "a0 - b0 -",
+      "buffered": {
+        "in":   "a0 -  b0 -",
+        "out":  "-  -  a0 b0",
+        "slot": "a0 a0 b0 -"
+      }
+    },
+    "late-a": {
+      "offers": {"a": [1], "b": [0]},
+      "ready": "011",
+      "direct": "- b0 a0",
+      "buffered": {
+        "in":   "b0 a0 -",
+        "out":  "-  b0 a0",
+        "slot": "b0 a0 -"
+      }
+    },
+    "six": {
+      "offers": {"a": [0, 0, 0], "b": [0, 0, 0]},
+      "ready": "101101111",
+      "direct": "a0 - b0 a1 - b1 a2 b2 -",
+      "buffered": {
+        "in":   "a0 -  b0 a1 -  b1 a2 b2 -",
+        "out":  "-  -  a0 b0 -  a1 b1 a2 b2",
+        "slot": "a0 a0 b0 a1 a1 b1 a2 b2 -"
+      }
+    },
+    "fairness": {
+      "initial": "b-",
+      "offers": {"a": [0, 0], "b": [0, 0]},
+      "ready": "001001001",
+      "buffered": {
+        "in":   "-  -  a0 -  -  b0 -  -  a1",
+        "out":  "-  -  b- -  -  a0 -  -  b0",
+        "slot": "b- b- a0 a0 a0 b0 b0 b0 a1"
+      }
+    },
+    "cameras": {
+      "offers": {"a": [0, 4], "b": [0, 4]},
+      "ready": "01110111",
+      "direct": "- a0 b0 - - a1 b1 -",
+      "buffered": {
+        "in":   "a0 b0 -  - a1 b1 -  -",
+        "out":  "-  a0 b0 - -  a1 b1 -",
+        "slot": "a0 b0 -  - a1 b1 -  -"
+      }
+    }
+  }
+}

@@ -1,10 +1,12 @@
-# C# HDL – Examples for Volumes 1 and 2
+# C# HDL – Examples for Volumes 1–3
+
+[Volume 3 and the LP-03 four-channel filter](volume-3/README.md) · [Solution](Volume-3.slnx) · [Two clock domains](clock-domains/README.md)
 
 [Additional experiments on data paths, memory and system timing](lab/README.md)
 
 Look up the ID printed in the book in the [example index](EXAMPLES.md). It leads to source files, inputs and expected results. LP-01 is the measurement station. LP-02 is the RV32I core with its bus, traps and connection to the station.
 
-## Getting started
+## Getting started with Volumes 1 and 2
 
 Open this folder in VS Code or open [CSharpHDL.slnx](CSharpHDL.slnx) in Visual Studio 2026. You need .NET SDK 10.0.403 and Python 3.10 or later. On Windows you can use `py -3` in place of `python3`. Run these commands from the `en/` folder.
 
@@ -35,7 +37,7 @@ For the EDA examples, replace `OSS_CAD_SUITE` with the extracted 2026-11-01 OSS 
 
 [Licensing and attribution](LICENSE.md)
 
-## Further experiments in both volumes
+## Further experiments in Volumes 1 and 2
 
 - [Fixed issue spacing and reset](examples/rtl-pipeline-design/schedule-lab/README.md)
 - [Exchange a clock and reset boundary](examples/cdc-rdc/clock-domain-lab/README.md)

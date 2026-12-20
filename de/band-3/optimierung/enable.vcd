@@ -1,0 +1,16 @@
+$timescale 1 ns $end
+$scope module top $end
+$var wire 1 ! en $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+#5
+1!
+#15
+0!
+#20
+1!
+#30
+0!
+#40

@@ -1,0 +1,767 @@
+{
+  "EX-147": {
+    "section": "3.1.1",
+    "title": "Arbeitsfenster einer Präfixsumme",
+    "scripts": [
+      "kern/core.py"
+    ],
+    "projects": {}
+  },
+  "EX-148": {
+    "section": "3.2.1",
+    "title": "Abhängigkeiten zwischen Load, Add und Branch",
+    "scripts": [
+      "kern/core.py"
+    ],
+    "projects": {}
+  },
+  "EX-149": {
+    "section": "3.3.1",
+    "title": "Zeitplan mit und ohne Weiterleitung",
+    "scripts": [
+      "kern/pipeline.py"
+    ],
+    "projects": {}
+  },
+  "EX-150": {
+    "section": "3.4.1",
+    "title": "Portkonflikt und Speicherwartezeit",
+    "scripts": [
+      "kern/pipeline.py"
+    ],
+    "projects": {}
+  },
+  "EX-151": {
+    "section": "3.5.1",
+    "title": "Stufenschnitt und Sprungauflösung",
+    "scripts": [
+      "kern/pipeline.py"
+    ],
+    "projects": {}
+  },
+  "EX-152": {
+    "section": "3.6.1",
+    "title": "Vom Abruf direkt zur Ausführung",
+    "scripts": [
+      "kern/serial.py"
+    ],
+    "projects": {
+      "Exchange": "kern/Exchange.csproj"
+    }
+  },
+  "EX-153": {
+    "section": "3.6.2",
+    "title": "Vom Datentransfer direkt zum Abschluss",
+    "scripts": [
+      "kern/serial.py"
+    ],
+    "projects": {
+      "Exchange": "kern/Exchange.csproj"
+    }
+  },
+  "EX-154": {
+    "section": "3.7.1",
+    "title": "Vorhersage für die kombinierte Variante",
+    "scripts": [
+      "kern/serial.py"
+    ],
+    "projects": {
+      "Exchange": "kern/Exchange.csproj"
+    }
+  },
+  "EX-155": {
+    "section": "3.8.1",
+    "title": "Zwei Quellen an einem Speicherport",
+    "scripts": [
+      "kern/port.py",
+      "optimierung/fair_share.py"
+    ],
+    "projects": {
+      "Exchange": "kern/Exchange.csproj",
+      "Operands": "../taktdomaenen/Operands/Hardware.cs"
+    }
+  },
+  "EX-156": {
+    "section": "3.9.1",
+    "title": "Varianten unter einem Flächenlimit",
+    "scripts": [
+      "kern/core.py",
+      "optimierung/limits.py",
+      "optimierung/routing.py"
+    ],
+    "projects": {
+      "Exchange": "kern/Exchange.csproj"
+    }
+  },
+  "EX-157": {
+    "section": "3.10.1",
+    "title": "Ein durchlässiger Puffer",
+    "scripts": [
+      "optimierung/flow.py",
+      "optimierung/buffer_trace.py"
+    ],
+    "projects": {
+      "Bypass": "schaltungen/Bypass/Bypass.cs",
+      "Registered": "schaltungen/Registered/Registered.cs"
+    }
+  },
+  "EX-158": {
+    "section": "3.10.2",
+    "title": "Eine späte Entscheidung vorwegnehmen",
+    "scripts": [
+      "optimierung/flow.py"
+    ],
+    "projects": {}
+  },
+  "EX-159": {
+    "section": "3.11.1",
+    "title": "Vom Einzelauftrag zum laufenden Strom",
+    "scripts": [
+      "optimierung/flow.py"
+    ],
+    "projects": {}
+  },
+  "EX-160": {
+    "section": "3.11.2",
+    "title": "Drei laufende Summen",
+    "scripts": [
+      "optimierung/flow.py"
+    ],
+    "projects": {}
+  },
+  "EX-161": {
+    "section": "3.12.1",
+    "title": "Ein Register über eine Rechenstufe verschieben",
+    "scripts": [
+      "optimierung/flow.py"
+    ],
+    "projects": {}
+  },
+  "EX-162": {
+    "section": "3.12.2",
+    "title": "Zwei Frequenzen für dieselbe Schnittstelle",
+    "scripts": [
+      "optimierung/flow.py",
+      "optimierung/timing_edges.py"
+    ],
+    "projects": {}
+  },
+  "EX-163": {
+    "section": "3.13.1",
+    "title": "Zwei Produkte aus einem Multiplizierer",
+    "scripts": [
+      "optimierung/area.py"
+    ],
+    "projects": {
+      "Shared": "schaltungen/Shared/Shared.cs",
+      "Parallel": "schaltungen/Parallel/Parallel.cs"
+    }
+  },
+  "EX-164": {
+    "section": "3.13.2",
+    "title": "Was der Eingangswähler kostet",
+    "scripts": [
+      "optimierung/area.py"
+    ],
+    "projects": {
+      "Shared": "schaltungen/Shared/Shared.cs",
+      "Parallel": "schaltungen/Parallel/Parallel.cs"
+    }
+  },
+  "EX-165": {
+    "section": "3.14.1",
+    "title": "Einen Nullpunkt abziehen und verstärken",
+    "scripts": [
+      "optimierung/area.py"
+    ],
+    "projects": {}
+  },
+  "EX-166": {
+    "section": "3.14.2",
+    "title": "Einen schmaleren Pfad begründen",
+    "scripts": [
+      "optimierung/area.py"
+    ],
+    "projects": {}
+  },
+  "EX-167": {
+    "section": "3.15.1",
+    "title": "Drei Zugriffe auf vier Bänke verteilen",
+    "scripts": [
+      "optimierung/area.py",
+      "optimierung/ram.py"
+    ],
+    "projects": {
+      "TableDeep": "schaltungen/TableDeep/TableDeep.cs",
+      "TableEight": "schaltungen/TableEight/TableEight.cs"
+    }
+  },
+  "EX-168": {
+    "section": "3.15.2",
+    "title": "Der volle Ringpuffer",
+    "scripts": [
+      "optimierung/area.py",
+      "optimierung/ram.py"
+    ],
+    "projects": {
+      "TableForward": "schaltungen/TableForward/TableForward.cs",
+      "ClearEight": "schaltungen/ClearEight/ClearEight.cs"
+    }
+  },
+  "EX-169": {
+    "section": "3.16.1",
+    "title": "Vier Phasen und drei Kodierungen",
+    "scripts": [
+      "optimierung/area.py"
+    ],
+    "projects": {}
+  },
+  "EX-170": {
+    "section": "3.16.2",
+    "title": "Wenn zwei Phasen zugleich gelten",
+    "scripts": [
+      "optimierung/area.py"
+    ],
+    "projects": {}
+  },
+  "EX-171": {
+    "section": "3.17.1",
+    "title": "Bitwechsel im Steuerwerk zählen",
+    "scripts": [
+      "optimierung/activity.py",
+      "optimierung/board.py"
+    ],
+    "projects": {}
+  },
+  "EX-172": {
+    "section": "3.17.2",
+    "title": "Was kostet ein kurzer Impuls?",
+    "scripts": [
+      "optimierung/pulse.py"
+    ],
+    "projects": {}
+  },
+  "EX-173": {
+    "section": "3.18.1",
+    "title": "Ein Register mit Platz für genau ein Ergebnis",
+    "scripts": [
+      "optimierung/enable_activity.py"
+    ],
+    "projects": {}
+  },
+  "EX-174": {
+    "section": "3.18.2",
+    "title": "Vor dem Rechenwerk Ruhe schaffen",
+    "scripts": [
+      "optimierung/activity.py",
+      "optimierung/enable_activity.py",
+      "optimierung/board.py"
+    ],
+    "projects": {}
+  },
+  "EX-175": {
+    "section": "3.19.1",
+    "title": "Eine Aktivitätsspur verdichten",
+    "scripts": [
+      "optimierung/activity.py",
+      "optimierung/board.py"
+    ],
+    "projects": {}
+  },
+  "EX-176": {
+    "section": "3.19.2",
+    "title": "Früh fertig, früh in Ruhe",
+    "scripts": [
+      "optimierung/activity.py",
+      "optimierung/fair_energy.py"
+    ],
+    "projects": {}
+  },
+  "EX-177": {
+    "section": "3.20.1",
+    "title": "Vier getrennte Messreihen",
+    "scripts": [
+      "optimierung/signal_path.py",
+      "optimierung/polyphase.py"
+    ],
+    "projects": {
+      "QuarterGate": "schaltungen/QuarterGate/QuarterGate.cs",
+      "FirF": "schaltungen/FirF/FirF.cs"
+    }
+  },
+  "EX-178": {
+    "section": "3.20.2",
+    "title": "Acht Architekturen für sechzehn Gewichte",
+    "scripts": [
+      "optimierung/signal_path.py",
+      "optimierung/polyphase.py",
+      "optimierung/alias_lab.py",
+      "optimierung/fir_vectors.py",
+      "optimierung/fir_burst.py",
+      "optimierung/split.py"
+    ],
+    "projects": {
+      "FirA": "schaltungen/FirA/FirA.cs",
+      "FirD": "schaltungen/FirD/FirD.cs",
+      "FirF": "schaltungen/FirF/FirF.cs",
+      "FirSplit": "schaltungen/FirSplit/FirSplit.cs"
+    }
+  },
+  "LP-03": {
+    "section": "3.20.1",
+    "title": "Vier Kanäle mit gemeinsamem Filter",
+    "scripts": [
+      "optimierung/signal_path.py",
+      "optimierung/polyphase.py",
+      "optimierung/alias_lab.py",
+      "optimierung/fir_vectors.py",
+      "optimierung/fir_burst.py",
+      "optimierung/split.py"
+    ],
+    "projects": {
+      "FirA": "schaltungen/FirA/FirA.cs",
+      "FirD": "schaltungen/FirD/FirD.cs",
+      "FirF": "schaltungen/FirF/FirF.cs",
+      "FirSplit": "schaltungen/FirSplit/FirSplit.cs",
+      "QuarterGate": "schaltungen/QuarterGate/QuarterGate.cs"
+    }
+  },
+  "EX-179": {
+    "section": "3.21.1",
+    "title": "Ein Quotientenbit pro Schritt",
+    "scripts": [
+      "optimierung/signal_path.py"
+    ],
+    "projects": {}
+  },
+  "EX-180": {
+    "section": "3.21.2",
+    "title": "Winkel aus Schieben und Addieren",
+    "scripts": [
+      "optimierung/angles.py"
+    ],
+    "projects": {}
+  },
+  "EX-181": {
+    "section": "3.22.1",
+    "title": "Ein Fenster wandert durch das Bild",
+    "scripts": [
+      "optimierung/signal_path.py"
+    ],
+    "projects": {}
+  },
+  "EX-182": {
+    "section": "3.22.2",
+    "title": "Zwei Pixel im selben Histogrammfach",
+    "scripts": [
+      "optimierung/signal_path.py"
+    ],
+    "projects": {}
+  },
+  "EX-183": {
+    "section": "3.23.1",
+    "title": "Eine Matrix wandert durch vier Zellen",
+    "scripts": [
+      "optimierung/signal_path.py"
+    ],
+    "projects": {}
+  },
+  "EX-184": {
+    "section": "3.23.2",
+    "title": "Vier Frequenzanteile ohne allgemeine Multiplikation",
+    "scripts": [
+      "optimierung/signal_path.py"
+    ],
+    "projects": {}
+  },
+  "EX-185": {
+    "section": "3.24.1",
+    "title": "Die Zeit bis zum nächsten Register",
+    "scripts": [
+      "optimierung/timing_edges.py",
+      "optimierung/routing.py"
+    ],
+    "projects": {
+      "HalfCut": "schaltungen/HalfCut/HalfCut.cs"
+    }
+  },
+  "EX-186": {
+    "section": "3.24.2",
+    "title": "Zwölf Wege durch denselben FPGA-Typ",
+    "scripts": [
+      "optimierung/routing.py"
+    ],
+    "projects": {}
+  },
+  "EX-187": {
+    "section": "3.25.1",
+    "title": "Einen langen Leitungsabschnitt lokalisieren",
+    "scripts": [
+      "optimierung/routing.py"
+    ],
+    "projects": {}
+  },
+  "EX-188": {
+    "section": "3.25.2",
+    "title": "Eine Freigabe für zwei entfernte Gruppen",
+    "scripts": [
+      "optimierung/floorplan.py"
+    ],
+    "projects": {}
+  },
+  "EX-189": {
+    "section": "3.26.1",
+    "title": "Wie belastbar ist ein guter Seed?",
+    "scripts": [
+      "optimierung/routing.py",
+      "optimierung/floorplan.py"
+    ],
+    "projects": {}
+  },
+  "EX-190": {
+    "section": "3.26.2",
+    "title": "Eine synchrone Verbindung über die Platine",
+    "scripts": [
+      "optimierung/timing_edges.py"
+    ],
+    "projects": {}
+  },
+  "EX-191": {
+    "section": "3.27.1",
+    "title": "Ein Korrekturwert gehört zum Auftrag",
+    "scripts": [
+      "optimierung/offset.py"
+    ],
+    "projects": {}
+  },
+  "EX-192": {
+    "section": "3.27.2",
+    "title": "Eine zweite Realisierung einsetzen",
+    "scripts": [
+      "optimierung/offset.py"
+    ],
+    "projects": {}
+  },
+  "EX-193": {
+    "section": "3.28.1",
+    "title": "Der Betrag der kleinsten Zahl",
+    "scripts": [
+      "optimierung/family.py"
+    ],
+    "projects": {
+      "Magnitude": "schaltungen/Magnitude/Magnitude.cs"
+    }
+  },
+  "EX-194": {
+    "section": "3.28.2",
+    "title": "Wie viele Spuren passen in das Budget?",
+    "scripts": [
+      "optimierung/family.py"
+    ],
+    "projects": {}
+  },
+  "EX-195": {
+    "section": "3.29.1",
+    "title": "Ein Prüfer für zwei Puffer",
+    "scripts": [
+      "optimierung/family.py",
+      "optimierung/fifo_proof.py"
+    ],
+    "projects": {
+      "Bypass": "schaltungen/Bypass/Bypass.cs",
+      "Registered": "schaltungen/Registered/Registered.cs"
+    }
+  },
+  "EX-196": {
+    "section": "3.29.2",
+    "title": "Ein Fehler, den gleiche Daten verbergen",
+    "scripts": [
+      "optimierung/family.py",
+      "optimierung/fifo_proof.py",
+      "optimierung/fair_share.py"
+    ],
+    "projects": {}
+  },
+  "EX-197": {
+    "section": "3.30.1",
+    "title": "Ein unbekannter Verbraucher",
+    "scripts": [
+      "stereo/stereo-8/probe.py",
+      "optimierung/family.py"
+    ],
+    "projects": {
+      "Stereo 8/16": "stereo/README.md"
+    }
+  },
+  "EX-198": {
+    "section": "3.30.2",
+    "title": "Zwei Zeitbudgets für dieselbe Funktion",
+    "scripts": [
+      "optimierung/family.py",
+      "optimierung/timing_edges.py"
+    ],
+    "projects": {}
+  },
+  "EX-199": {
+    "section": "3.31.1",
+    "title": "Zwei Schnitte durch denselben Datenpfad",
+    "scripts": [
+      "optimierung/pipeline.py",
+      "optimierung/pipe_lab.py"
+    ],
+    "projects": {
+      "PipeFive": "schaltungen/PipeFive/PipeFive.cs"
+    }
+  },
+  "EX-200": {
+    "section": "3.31.2",
+    "title": "Der jüngste Schreiber entscheidet",
+    "scripts": [
+      "optimierung/pipeline.py",
+      "optimierung/pipe_lab.py"
+    ],
+    "projects": {
+      "PipeFive": "schaltungen/PipeFive/PipeFive.cs"
+    }
+  },
+  "EX-201": {
+    "section": "3.32.1",
+    "title": "Ein Zähler für das Schleifenende",
+    "scripts": [
+      "optimierung/pipeline.py",
+      "optimierung/branch_lab.py"
+    ],
+    "projects": {}
+  },
+  "EX-202": {
+    "section": "3.32.2",
+    "title": "Eine verspätete Antwort nach dem Sprung",
+    "scripts": [
+      "optimierung/pipeline.py",
+      "optimierung/branch_lab.py"
+    ],
+    "projects": {}
+  },
+  "EX-203": {
+    "section": "3.33.1",
+    "title": "Eine Quadratsumme auf RV32I",
+    "scripts": [
+      "optimierung/processor.py"
+    ],
+    "projects": {}
+  },
+  "EX-204": {
+    "section": "3.33.2",
+    "title": "Die Kosten einer Recheneinheit",
+    "scripts": [
+      "optimierung/processor.py"
+    ],
+    "projects": {}
+  },
+  "EX-205": {
+    "section": "3.34.1",
+    "title": "Zwei Felder streiten um einen Platz",
+    "scripts": [
+      "optimierung/processor.py",
+      "optimierung/cache_lab.py",
+      "optimierung/cache_archive.py"
+    ],
+    "projects": {
+      "CacheControl": "schaltungen/CacheControl/CacheControl.cs"
+    }
+  },
+  "EX-206": {
+    "section": "3.34.2",
+    "title": "Eine Zeile vorauslesen",
+    "scripts": [
+      "optimierung/processor.py",
+      "optimierung/cache_lab.py"
+    ],
+    "projects": {
+      "CacheControl": "schaltungen/CacheControl/CacheControl.cs"
+    }
+  },
+  "EX-207": {
+    "section": "3.35.1",
+    "title": "Der Preis eines Archivblocks",
+    "scripts": [
+      "optimierung/transport.py",
+      "optimierung/cache_archive.py"
+    ],
+    "projects": {}
+  },
+  "EX-208": {
+    "section": "3.35.2",
+    "title": "Ein Wechsel des Speicherbesitzers",
+    "scripts": [
+      "optimierung/transport.py",
+      "optimierung/dma_owner.py"
+    ],
+    "projects": {}
+  },
+  "EX-209": {
+    "section": "3.36.1",
+    "title": "Eine Prüfsumme über den Archivblock",
+    "scripts": [
+      "optimierung/transport.py"
+    ],
+    "projects": {}
+  },
+  "EX-210": {
+    "section": "3.36.2",
+    "title": "Ein Vorrat für den Audiotakt",
+    "scripts": [
+      "optimierung/transport.py"
+    ],
+    "projects": {}
+  },
+  "EX-211": {
+    "section": "3.37.1",
+    "title": "Ein Block vom Eingang bis zur Entscheidung",
+    "scripts": [
+      "optimierung/station.py"
+    ],
+    "projects": {
+      "FirF": "schaltungen/FirF/FirF.cs"
+    }
+  },
+  "EX-212": {
+    "section": "3.37.2",
+    "title": "Zwei Aufträge für dieselbe Station",
+    "scripts": [
+      "optimierung/station.py",
+      "optimierung/fair_share.py"
+    ],
+    "projects": {}
+  },
+  "EX-213": {
+    "section": "3.38.1",
+    "title": "Ein Filter als Entwurfsraum",
+    "scripts": [
+      "optimierung/design_space.py"
+    ],
+    "projects": {}
+  },
+  "EX-214": {
+    "section": "3.38.2",
+    "title": "Vom Parameter zum Prüfauftrag",
+    "scripts": [
+      "optimierung/design_space.py",
+      "optimierung/trial_grid.py"
+    ],
+    "projects": {}
+  },
+  "EX-215": {
+    "section": "3.39.1",
+    "title": "Die Pareto-Grenze bestimmen",
+    "scripts": [
+      "optimierung/pareto.py"
+    ],
+    "projects": {}
+  },
+  "EX-216": {
+    "section": "3.39.2",
+    "title": "Wenn sich das Ziel ändert",
+    "scripts": [
+      "optimierung/pareto.py",
+      "optimierung/budget_search.py"
+    ],
+    "projects": {}
+  },
+  "EX-217": {
+    "section": "3.40.1",
+    "title": "Vom Zeitfenster zu den Frequenzlinien",
+    "scripts": [
+      "optimierung/fft64.py",
+      "optimierung/spectrum_lab.py"
+    ],
+    "projects": {}
+  },
+  "EX-218": {
+    "section": "3.40.2",
+    "title": "Ein Schmetterling mit echter Drehung",
+    "scripts": [
+      "optimierung/fft64.py",
+      "optimierung/fft_memory.py"
+    ],
+    "projects": {
+      "Butterfly": "schaltungen/Butterfly/Butterfly.cs"
+    }
+  },
+  "EX-219": {
+    "section": "3.41.1",
+    "title": "Acht Varianten eines Schmetterlings",
+    "scripts": [
+      "optimierung/dse_run.py"
+    ],
+    "projects": {
+      "TrialO": "schaltungen/TrialO/TrialO.cs",
+      "TrialP": "schaltungen/TrialP/TrialP.cs",
+      "TrialR": "schaltungen/TrialR/TrialR.cs",
+      "TrialS": "schaltungen/TrialS/TrialS.cs",
+      "TrialPR": "schaltungen/TrialPR/TrialPR.cs",
+      "TrialPS": "schaltungen/TrialPS/TrialPS.cs",
+      "TrialRS": "schaltungen/TrialRS/TrialRS.cs",
+      "TrialPRS": "schaltungen/TrialPRS/TrialPRS.cs"
+    }
+  },
+  "EX-220": {
+    "section": "3.41.2",
+    "title": "Ein Ergebnis erneut verwenden",
+    "scripts": [
+      "optimierung/dse_run.py"
+    ],
+    "projects": {}
+  },
+  "EX-221": {
+    "section": "3.42.1",
+    "title": "Kann der Lehrkern die Kopie übernehmen?",
+    "scripts": [
+      "optimierung/archive_system.py",
+      "optimierung/station.py"
+    ],
+    "projects": {
+      "FirF": "schaltungen/FirF/FirF.cs"
+    }
+  },
+  "EX-222": {
+    "section": "3.42.2",
+    "title": "Wann darf die DMA die Bank freigeben?",
+    "scripts": [
+      "optimierung/archive_system.py",
+      "optimierung/dma_owner.py",
+      "archivsystem/audit.py",
+      "../taktdomaenen/phases.py"
+    ],
+    "projects": {
+      "ArchiveDma": "schaltungen/ArchiveDma/ArchiveDma.cs",
+      "Transfer": "../taktdomaenen/README.md"
+    }
+  },
+  "EX-156-W7": {
+    "section": "3.9.1",
+    "title": "Sieben Wartezyklen am Store",
+    "scripts": [
+      "kern/core.py",
+      "optimierung/limits.py",
+      "optimierung/routing.py"
+    ],
+    "projects": {
+      "Exchange": "kern/Exchange.csproj"
+    }
+  },
+  "EX-222-D2": {
+    "section": "3.42.2",
+    "title": "Drei Blöcke in zwei Taktdomänen",
+    "scripts": [
+      "optimierung/archive_system.py",
+      "optimierung/dma_owner.py",
+      "archivsystem/audit.py",
+      "../taktdomaenen/phases.py"
+    ],
+    "projects": {
+      "ArchiveDma": "schaltungen/ArchiveDma/ArchiveDma.cs",
+      "Transfer": "../taktdomaenen/README.md"
+    }
+  }
+}

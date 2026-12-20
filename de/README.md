@@ -1,10 +1,12 @@
-# C# HDL – Beispiele zu Band 1 und 2
+# C# HDL – Beispiele zu Band 1 bis 3
+
+[Band 3 mit dem Vierkanalfilter LP-03](band-3/README.md) · [Projektmappe](Band-3.slnx) · [Zwei Taktdomänen](taktdomaenen/README.md)
 
 [Zusatzversuche zu Datenpfaden, Speicher und Systemtakt](labor/README.md)
 
 Suchen Sie die Kennung aus dem Buch im [Beispielverzeichnis](BEISPIELE.md). Die Hardware, Eingaben und Sollwerte gehören zur jeweiligen Aufgabe. LP-01 ist die Messwertstation, LP-02 der RV32I-Kern mit Bus, Traps und Anschluss an die Station.
 
-## Einstieg
+## Einstieg in Band 1 und 2
 
 Öffnen Sie diesen Ordner in VS Code oder die Datei [CSharpHDL.slnx](CSharpHDL.slnx) in Visual Studio 2026. Für die Beispiele brauchen Sie das .NET SDK 10.0.403 und Python ab 3.10. Unter Windows können Sie `py -3` für `python3` verwenden. Führen Sie die Befehle im Ordner `de/` aus.
 
@@ -35,7 +37,7 @@ Für die EDA-Beispiele bezeichnet `OSS_CAD_SUITE` den entpackten Werkzeugordner 
 
 [Lizenz und Quellenangabe](LICENSE.md)
 
-## Vertiefungen aus den beiden Bänden
+## Vertiefungen aus Band 1 und 2
 
 - [Fester Startabstand und Reset](beispiele/rtl-pipeline-entwurf/zeitplan-labor/README.md)
 - [Takt- und Resetdomänen austauschen](beispiele/cdc-rdc/domaenen-labor/README.md)

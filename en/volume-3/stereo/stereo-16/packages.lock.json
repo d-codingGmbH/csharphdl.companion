@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Book.Stereo": {
+        "type": "Direct",
+        "requested": "[1.0.0, 1.0.0]",
+        "resolved": "1.0.0",
+        "contentHash": "3WvYSLUGk5JUBcwglQjxHSlVzoZBnfhdqspDNbwS0h0bGxGiHYOOQXPb9wuJDgGUM87lM1cdF1FBipSzmus6Hg==",
+        "dependencies": {
+          "CSharpHDL.Abstractions": "[1.0.1]"
+        }
+      },
+      "CSharpHDL.Compiler.Sdk": {
+        "type": "Direct",
+        "requested": "[1.0.1, 1.0.1]",
+        "resolved": "1.0.1",
+        "contentHash": "dtJg9X68yD3gfqUivITILBi+GBLUXRP1U+DzFESOqlmn4qJB6I0+g804rFDjr/nXN9JHqH29nHS7dOTdUHM6aQ==",
+        "dependencies": {
+          "CSharpHDL.Abstractions": "[1.0.1]"
+        }
+      },
+      "CSharpHDL.Runtime": {
+        "type": "Direct",
+        "requested": "[1.0.1, 1.0.1]",
+        "resolved": "1.0.1",
+        "contentHash": "fDWLvIa0EpFhQnQ5pxC6QeSVdEdU7NdNmlf/cKX0Kr4r1nXzd/dxZ6xGKrz68UO3jXl8x15Bmnd7iLx2Ui9iNQ==",
+        "dependencies": {
+          "CSharpHDL.Abstractions": "[1.0.1]",
+          "CSharpHDL.Model": "[1.0.1]"
+        }
+      },
+      "CSharpHDL.Verilog": {
+        "type": "Direct",
+        "requested": "[1.0.1, 1.0.1]",
+        "resolved": "1.0.1",
+        "contentHash": "NcLnbqyVllUh3Q4ZXd6XlWr6fD0L0ydke8NioOu/tmsgtuCOVWUrbAZgN0dPxx5hsqm4NI3++HJIRkWwFI6Utw==",
+        "dependencies": {
+          "CSharpHDL.Model": "[1.0.1]",
+          "CSharpHDL.Protocol": "[1.0.1]"
+        }
+      },
+      "CSharpHDL.Vhdl": {
+        "type": "Direct",
+        "requested": "[1.0.1, 1.0.1]",
+        "resolved": "1.0.1",
+        "contentHash": "h8oT6I9FUp9e/oP7GllVxSwWEgDK7XGTPpq8z9ORT70ZODAMXqzfvPt/aKipMksq0JhSaX6zPw2O8SHrvXWlDQ==",
+        "dependencies": {
+          "CSharpHDL.Model": "[1.0.1]",
+          "CSharpHDL.Protocol": "[1.0.1]"
+        }
+      },
+      "CSharpHDL.Abstractions": {
+        "type": "Transitive",
+        "resolved": "1.0.1",
+        "contentHash": "VsJtk1ExQYrdOy27apTbGW9xUYi/kKG5RH4W/l7whpqZuwW46ezDdkh+xtVjDmYT7Bjo74hWAjJVSb4ty7WERg==",
+        "dependencies": {
+          "NETStandard.Library": "[2.0.3]"
+        }
+      },
+      "CSharpHDL.Model": {
+        "type": "Transitive",
+        "resolved": "1.0.1",
+        "contentHash": "W9sj2e0neHqrH8daLpRYbNhFy3lThHn2kizpRJ9NOvC6scvYCvRrfUZBS+Djq6X7MFcI6bRBmVCGmeLOq+C1wA==",
+        "dependencies": {
+          "NETStandard.Library": "[2.0.3]"
+        }
+      },
+      "CSharpHDL.Protocol": {
+        "type": "Transitive",
+        "resolved": "1.0.1",
+        "contentHash": "XqI4kwiFqdU5oa3t/PGexP87nusFKoJFKHTFBpCcxIN6WWnxe/fOfOHlqFBidC943Z+8AGbO678QyarbLwkuug=="
+      },
+      "Microsoft.NETCore.Platforms": {
+        "type": "Transitive",
+        "resolved": "1.1.0",
+        "contentHash": "kz0PEW2lhqygehI/d6XsPCQzD7ff7gUJaVGPVETX611eadGsA3A877GdSlU0LRVMCTH/+P3o2iDTak+S08V2+A=="
+      },
+      "NETStandard.Library": {
+        "type": "Transitive",
+        "resolved": "2.0.3",
+        "contentHash": "st47PosZSHrjECdjeIzZQbzivYBJFv6P2nv4cj2ypdI204DO+vZ7l5raGMiX4eXMJ53RfOIg+/s4DHVZ54Nu2A==",
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "1.1.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoWarn>$(NoWarn);CS8618;CS0649</NoWarn>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <CSharpHdlProfile>m17-v1</CSharpHdlProfile>
+    <CSharpHdlSourceRoot>$(MSBuildProjectDirectory)</CSharpHdlSourceRoot>
+    <StereoWidth>8</StereoWidth>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Book.Stereo" Version="[1.0.0]" />
+    <PackageReference Include="CSharpHDL.Compiler.Sdk" Version="[1.0.1]"
+                      PrivateAssets="all" />
+    <PackageReference Include="CSharpHDL.Runtime" Version="[1.0.1]" />
+    <PackageReference Include="CSharpHDL.Vhdl" Version="[1.0.1]" />
+    <PackageReference Include="CSharpHDL.Verilog" Version="[1.0.1]" />
+  </ItemGroup>
+</Project>

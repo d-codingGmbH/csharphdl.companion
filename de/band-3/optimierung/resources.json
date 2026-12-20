@@ -1,0 +1,267 @@
+{
+  "ClearEight": {
+    "mapping": {
+      "normal": {
+        "cells": {
+          "L6MUX21": 25,
+          "LUT4": 145,
+          "PFUMX": 59,
+          "TRELLIS_FF": 72
+        },
+        "command": "read_verilog -DSYNTHESIS ClearEight-0.v; synth_ecp5 -top m_ClearEight_507fb5ca3c0dd44c616a959569cef6fa184f02af29a21996eb449aa96e645db4 -noiopad  -json ClearEight.json; check -assert; scc -expect 0",
+        "netlist": "2e102ece975335b1e71180404d29eda0a1f176d09075d5b57030ed51e4c5fc87",
+        "rtl": [
+          "92829c5aeab19c42bad4b111063edd2cc58a2486e03b562084ae2333274fa3ac"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      }
+    },
+    "model": "2d2a04f4848184da395aa6e430c1d43e71b55ce8027c54d253582bc2ca021608",
+    "replay": [
+      {
+        "bits": 448,
+        "frames": 56,
+        "language": "verilog"
+      },
+      {
+        "bits": 448,
+        "frames": 56,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 56,
+    "source": "e2d34ffb3c0577bd63e0c425f75e7de318811985e8b93106f7f9a6e0e2b4d103",
+    "trace": "d8c9aa14f04305e113a9605232836ed00631a40436ba255ac909173f4d8f4dd2",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "Parallel": {
+    "mapping": {
+      "fabric": {
+        "cells": {
+          "CCU2C": 25,
+          "L6MUX21": 76,
+          "LUT4": 492,
+          "PFUMX": 176,
+          "TRELLIS_FF": 117
+        },
+        "command": "read_verilog -DSYNTHESIS ParallelFabric-0.v; synth_ecp5 -top m_Parallel_3126395a20f5266fd5a0cfa4c636bc2801d9debed0c5a2903076d98a4251963e -noiopad -nodsp -json ParallelFabric.json; check -assert; scc -expect 0",
+        "netlist": "706184048efbdade1a2966212bb1753a17855678ae109d5d7df6d521ac70a25e",
+        "rtl": [
+          "ff215a86d56cd8f577e615f66cd9985d9ed7419979378ecdd8da93651bf14148"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      },
+      "normal": {
+        "cells": {
+          "CCU2C": 9,
+          "LUT4": 7,
+          "MULT18X18D": 2,
+          "PFUMX": 3,
+          "TRELLIS_FF": 117
+        },
+        "command": "read_verilog -DSYNTHESIS Parallel-0.v; synth_ecp5 -top m_Parallel_3126395a20f5266fd5a0cfa4c636bc2801d9debed0c5a2903076d98a4251963e -noiopad  -json Parallel.json; check -assert; scc -expect 0",
+        "netlist": "3d33d1cb29f5f6df28350b11f1f645325aff1839a4471a6b7178f526910dbeb8",
+        "rtl": [
+          "ff215a86d56cd8f577e615f66cd9985d9ed7419979378ecdd8da93651bf14148"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      }
+    },
+    "model": "3f1181d6dbecc53b4ac52c48b3c5617b6c5b6b04e9d473caa66660a5eb8117d4",
+    "replay": [
+      {
+        "bits": 2052,
+        "frames": 108,
+        "language": "verilog"
+      },
+      {
+        "bits": 2052,
+        "frames": 108,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 108,
+    "source": "633cdb13873836b43e7b2bdf093e93bad3367a83e3b90a631922601f08cf12eb",
+    "trace": "126bf2a4706d38286835424a971c5ee9980417d9c10dda74a9f0c2197777a72b",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "Shared": {
+    "mapping": {
+      "fabric": {
+        "cells": {
+          "CCU2C": 17,
+          "L6MUX21": 38,
+          "LUT4": 268,
+          "PFUMX": 88,
+          "TRELLIS_FF": 104
+        },
+        "command": "read_verilog -DSYNTHESIS SharedFabric-0.v; synth_ecp5 -top m_Shared_12e220edd39b12ed9c69d15308aea79b23f112bc812a808a9197dad45165d4bd -noiopad -nodsp -json SharedFabric.json; check -assert; scc -expect 0",
+        "netlist": "b07ee27b40624d352090a4ae134be1c6a33c8886d6fc9b3a77842f49a1715ebc",
+        "rtl": [
+          "ca529b76f36453b84b600ce4a1b1e5fad8393f70968f48c3cc71062eade17ed3"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      },
+      "normal": {
+        "cells": {
+          "CCU2C": 9,
+          "LUT4": 29,
+          "MULT18X18D": 1,
+          "PFUMX": 4,
+          "TRELLIS_FF": 104
+        },
+        "command": "read_verilog -DSYNTHESIS Shared-0.v; synth_ecp5 -top m_Shared_12e220edd39b12ed9c69d15308aea79b23f112bc812a808a9197dad45165d4bd -noiopad  -json Shared.json; check -assert; scc -expect 0",
+        "netlist": "04147ff4dc497c42e02c6e11ddd7dfce6cb8be6ce41428234d3993ec2b6f746b",
+        "rtl": [
+          "ca529b76f36453b84b600ce4a1b1e5fad8393f70968f48c3cc71062eade17ed3"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      }
+    },
+    "model": "de33fc0e550288cfc400021b029442b740f0392cd770fd61369d6f5908403616",
+    "replay": [
+      {
+        "bits": 2052,
+        "frames": 108,
+        "language": "verilog"
+      },
+      {
+        "bits": 2052,
+        "frames": 108,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 108,
+    "source": "73733706bb6026663d5e11644ab2c3c8c66ae29595d0d11fe943b4eafcb88c62",
+    "trace": "8a373417e4c14cf7301252fb6623b0b3be0fbd6b2314b56745404350013a0ec2",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "TableDeep": {
+    "mapping": {
+      "normal": {
+        "cells": {
+          "DP16KD": 1,
+          "L6MUX21": 4,
+          "LUT4": 27,
+          "PFUMX": 8,
+          "TRELLIS_FF": 28
+        },
+        "command": "read_verilog -DSYNTHESIS TableDeep-0.v; synth_ecp5 -top m_TableDeep_1eef9feb3676794501739e8352d51649cb4b995bddc072e776428b3a015e4420 -noiopad  -json TableDeep.json; check -assert; scc -expect 0",
+        "netlist": "e093b9bb5e28aa0e3da6436c7b49c96d6043511e0c149e37488190a21d631df1",
+        "rtl": [
+          "f798d99731fc8c006ad726cb566abd2f267ee117aabf23e9474d5c4473d812fb"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      }
+    },
+    "model": "02e9f60291642b1f48b7d6eeef36afa1391c6cf561924135d23e0f583528d217",
+    "replay": [
+      {
+        "bits": 640,
+        "frames": 80,
+        "language": "verilog"
+      },
+      {
+        "bits": 640,
+        "frames": 80,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 80,
+    "source": "6ee88ccccb33fac279f65d6782c1e55fd978e3a88cae3f6ed5bbfb015ec356e4",
+    "trace": "dd66da3959d632c5fe3e30790e6190581b29a7251700c1c4a59251a244e42583",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "TableEight": {
+    "mapping": {
+      "normal": {
+        "cells": {
+          "LUT4": 1,
+          "TRELLIS_DPR16X4": 2,
+          "TRELLIS_FF": 8
+        },
+        "command": "read_verilog -DSYNTHESIS TableEight-0.v; synth_ecp5 -top m_TableEight_66b7571c129c0aa5496bd9afad5b79c72be93128ecb96dd36381d9b3c717f1d7 -noiopad  -json TableEight.json; check -assert; scc -expect 0",
+        "netlist": "a0eb0cea0772e9e183873b453ce6aaa564d3a59c8a99e2557aff2a75ddb95a39",
+        "rtl": [
+          "aa739698a86c1d6e3153126ac5950c4a3e7c1ae4f0628f8f51a4fb1e2260a358"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      }
+    },
+    "model": "628f5feee35fcd7448922c26a5c79f0a719e54c55a302ed6bed9b33ac42fc83b",
+    "replay": [
+      {
+        "bits": 448,
+        "frames": 56,
+        "language": "verilog"
+      },
+      {
+        "bits": 448,
+        "frames": 56,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 56,
+    "source": "9a7f17c96e5e93641d7903e784f0edc70653058297293fb2759d7b3fd4655caf",
+    "trace": "abf68d5a4e836475d4c66d2da2b2f9ce751c0abc0ac63a8f0206507f4da4c85b",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "TableForward": {
+    "mapping": {
+      "normal": {
+        "cells": {
+          "DP16KD": 1,
+          "L6MUX21": 5,
+          "LUT4": 30,
+          "PFUMX": 8,
+          "TRELLIS_FF": 9
+        },
+        "command": "read_verilog -DSYNTHESIS TableForward-0.v; synth_ecp5 -top m_TableForward_142f9af3a2ce564db4d8faf6753911ec90ec89e552e449e96dd4290f61250743 -noiopad  -json TableForward.json; check -assert; scc -expect 0",
+        "netlist": "d4dcc856ca4c0f1a5f21b1f5435684b1bd1e824536d50da842609feb802944b1",
+        "rtl": [
+          "7747f0904f2c00288a6fcd67807c25746aa410b3d4e3d380cf9049f1f53b47f4"
+        ],
+        "warnings": [
+          "ABC: Warning: The network is combinational."
+        ]
+      }
+    },
+    "model": "29d4851cf6efb2f21cce5b7ac9bf009316de60441aacc1a3168a821d652f4046",
+    "replay": [
+      {
+        "bits": 640,
+        "frames": 80,
+        "language": "verilog"
+      },
+      {
+        "bits": 640,
+        "frames": 80,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 80,
+    "source": "c483ff24491bdf7b570a05c0bbc98ec6eb25c1c94d6318ffbae852b84ceecaa1",
+    "trace": "415c4162ac7121e77fa85436186ab9214bbaa41d72226dc51af777341227f02f",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "tools": {
+    "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+    "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)",
+    "yosys": "Yosys 0.70+286 63eecf3dd"
+  }
+}

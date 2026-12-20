@@ -1,0 +1,350 @@
+{
+  "FirF": {
+    "deliveries": [
+      [
+        11,
+        2047
+      ],
+      [
+        19,
+        -2048
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        35,
+        -1
+      ],
+      [
+        43,
+        0
+      ],
+      [
+        51,
+        0
+      ],
+      [
+        59,
+        273
+      ],
+      [
+        67,
+        -273
+      ],
+      [
+        82,
+        1
+      ],
+      [
+        92,
+        8
+      ],
+      [
+        100,
+        1
+      ],
+      [
+        108,
+        72
+      ],
+      [
+        133,
+        4
+      ]
+    ],
+    "latency": 11,
+    "meets": true,
+    "model": "065cb44fbfabbdf20e61d8b057a5c9c19ee087923324beb9142284afb3c869ee",
+    "replay": [
+      {
+        "bits": 3808,
+        "frames": 272,
+        "language": "verilog"
+      },
+      {
+        "bits": 3808,
+        "frames": 272,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 272,
+    "source": "c6551becaf5e8fbdab14c47588fedb4245ec98f4f3d89362adb8146f21ce34e5",
+    "system": {
+      "sweeps": [
+        {
+          "bus": 216,
+          "cycle": 443,
+          "stalls": 68,
+          "sweep": 1
+        },
+        {
+          "bus": 216,
+          "cycle": 883,
+          "stalls": 68,
+          "sweep": 2
+        },
+        {
+          "bus": 216,
+          "cycle": 1323,
+          "stalls": 68,
+          "sweep": 3
+        }
+      ],
+      "testbench": "26b571f092137b687da93dc2280735edd8f907d3ec734f22d0da974668d4f432"
+    },
+    "timing": {
+      "accFF": 24,
+      "captureFF": 14,
+      "cells": {
+        "CCU2C": 38,
+        "L6MUX21": 36,
+        "LUT4": 406,
+        "MULT18X18D": 1,
+        "PFUMX": 86,
+        "TRELLIS_FF": 87
+      },
+      "coreBRAM": 0,
+      "coreDSP": 1,
+      "coreFF": 87,
+      "coreLUT4": 406,
+      "launchFF": 259,
+      "pairFF": 13,
+      "routes": [
+        {
+          "accNs": 4.908,
+          "criticalNs": 9.373,
+          "end": "Result",
+          "endPort": "DI",
+          "fmaxMHz": 106.689,
+          "met": true,
+          "pairNs": 7.292,
+          "routingNs": 5.138,
+          "seed": 1,
+          "slackNs": 0.627,
+          "start": "Acc"
+        },
+        {
+          "accNs": 5.019,
+          "criticalNs": 9.011,
+          "end": "Result",
+          "endPort": "DI",
+          "fmaxMHz": 110.975,
+          "met": true,
+          "pairNs": 7.395,
+          "routingNs": 4.776,
+          "seed": 2,
+          "slackNs": 0.989,
+          "start": "Acc"
+        },
+        {
+          "accNs": 5,
+          "criticalNs": 9.537,
+          "end": "Result",
+          "endPort": "DI",
+          "fmaxMHz": 104.855,
+          "met": true,
+          "pairNs": 7.325,
+          "routingNs": 5.302,
+          "seed": 3,
+          "slackNs": 0.463,
+          "start": "Acc"
+        }
+      ],
+      "rtl": [
+        "55fb1b9640d10c2e3e1094205cdb8f8a21788181aea0469841468a885df0fdf8"
+      ],
+      "target": "ECP5 45k CABGA381 speed 6 OOC",
+      "targetMHz": 100,
+      "wrapper": "a3dfbffa6cdaa4e27ad14a290f70bdfbc25b15effedd5b0d897b4bf86552c37e"
+    },
+    "trace": "c5b73d69c52439fa1dc1301d3b268bf0730373635ae2492cfadce44047e226dd",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "FirSplit": {
+    "deliveries": [
+      [
+        12,
+        2047
+      ],
+      [
+        20,
+        -2048
+      ],
+      [
+        28,
+        1
+      ],
+      [
+        36,
+        -1
+      ],
+      [
+        44,
+        0
+      ],
+      [
+        52,
+        0
+      ],
+      [
+        60,
+        273
+      ],
+      [
+        68,
+        -273
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        93,
+        8
+      ],
+      [
+        101,
+        1
+      ],
+      [
+        109,
+        72
+      ],
+      [
+        134,
+        4
+      ]
+    ],
+    "latency": 12,
+    "meets": true,
+    "model": "70fb768ae9ae87a52155bcd8b42d4951974cf7b5ca35122e3e7c15e6b8a7a7c2",
+    "replay": [
+      {
+        "bits": 3808,
+        "frames": 272,
+        "language": "verilog"
+      },
+      {
+        "bits": 3808,
+        "frames": 272,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 272,
+    "source": "956ec6537dd513adb0dee8aaaa070b3508442c6eeb2a9f448ad1be9a363b80b0",
+    "system": {
+      "sweeps": [
+        {
+          "bus": 216,
+          "cycle": 459,
+          "stalls": 72,
+          "sweep": 1
+        },
+        {
+          "bus": 216,
+          "cycle": 915,
+          "stalls": 72,
+          "sweep": 2
+        },
+        {
+          "bus": 216,
+          "cycle": 1371,
+          "stalls": 72,
+          "sweep": 3
+        }
+      ],
+      "testbench": "26b571f092137b687da93dc2280735edd8f907d3ec734f22d0da974668d4f432"
+    },
+    "timing": {
+      "accFF": 24,
+      "captureFF": 14,
+      "cells": {
+        "CCU2C": 37,
+        "L6MUX21": 72,
+        "LUT4": 448,
+        "MULT18X18D": 1,
+        "PFUMX": 122,
+        "TRELLIS_FF": 106
+      },
+      "coreBRAM": 0,
+      "coreDSP": 1,
+      "coreFF": 106,
+      "coreLUT4": 448,
+      "launchFF": 259,
+      "pairFF": 13,
+      "roundedFF": 18,
+      "routes": [
+        {
+          "accNs": 5.12,
+          "criticalNs": 8.369,
+          "end": "Product",
+          "endPort": "M",
+          "fmaxMHz": 119.489,
+          "met": true,
+          "pairNs": 6.59,
+          "resultNs": 4.928,
+          "roundedNs": 3.924,
+          "routingNs": 3.917,
+          "seed": 1,
+          "slackNs": 1.631,
+          "start": "Pair"
+        },
+        {
+          "accNs": 5.331,
+          "criticalNs": 8.443,
+          "end": "Product",
+          "endPort": "M",
+          "fmaxMHz": 118.441,
+          "met": true,
+          "pairNs": 6.654,
+          "resultNs": 5.03,
+          "roundedNs": 4.538,
+          "routingNs": 3.991,
+          "seed": 2,
+          "slackNs": 1.557,
+          "start": "Pair"
+        },
+        {
+          "accNs": 4.768,
+          "criticalNs": 8.783,
+          "end": "Product",
+          "endPort": "M",
+          "fmaxMHz": 113.856,
+          "met": true,
+          "pairNs": 6.814,
+          "resultNs": 5.01,
+          "roundedNs": 4.424,
+          "routingNs": 4.331,
+          "seed": 3,
+          "slackNs": 1.217,
+          "start": "Pair"
+        }
+      ],
+      "rtl": [
+        "9f2e578259d4500e1cb2ee918420de06f561f336653146c51fc2f54adf15e478"
+      ],
+      "target": "ECP5 45k CABGA381 speed 6 OOC",
+      "targetMHz": 100,
+      "wrapper": "71bca8fb3f5262102933bff6c3a5b0cff39e2866b37bb70fb6b74725985d0393"
+    },
+    "trace": "1eb4470d9d37c1b131a31ccc0e80c755fe0506d7a953a555f776c3108f99fd46",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "bundle": {
+    "FirF/adapter.v": "ccd8c098bd7d8a8c9018709961922e7baf009ce537694e1fc57e6beaa1eaaf56",
+    "FirF/core0.v": "55fb1b9640d10c2e3e1094205cdb8f8a21788181aea0469841468a885df0fdf8",
+    "FirSplit/adapter.v": "c7085b9a32257ca53dcbfbcc51e8c87f820ae7b2b449670e8a9d139c01be6368",
+    "FirSplit/core0.v": "9f2e578259d4500e1cb2ee918420de06f561f336653146c51fc2f54adf15e478",
+    "arty.xdc": "5cf8e1dd0b0efb199993d79f5b0046337ba6a0a48f1d942fdef915208df3ec9d",
+    "build.tcl": "00d26582a381ce25ba42cd0b33a01acf0dbcc8959d172e18833438e33db58873",
+    "fir_system.v": "a4e11c99594f8a277cc9d009c37cee857f2f35fb42a692f2e819c67736fa4ac2"
+  },
+  "tools": {
+    "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+    "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)",
+    "yosys": "Yosys 0.70+286 63eecf3dd"
+  }
+}

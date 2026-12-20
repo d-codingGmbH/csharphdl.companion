@@ -152,3 +152,87 @@ Open the folder for the ID printed in the book.
 | EX-146 | IDE workflow from test to implementation | [ide-workspace](examples/ide-workspace/) |
 | LP-01 | Measurement station teaching project | [measurement-station](examples/measurement-station/), [station-throughput](examples/station-throughput/), [station-evidence-chain](examples/station-evidence-chain/), [lp02-lp01-mmio](examples/lp02-lp01-mmio/) |
 | LP-02 | RV32I teaching core | [lp02-integrated-exercise](examples/lp02-integrated-exercise/), [lp02-lp01-mmio](examples/lp02-lp01-mmio/), [lp02-program-oracle](examples/lp02-program-oracle/), [rv32i-eda](examples/rv32i-eda/), [rv32i-eei-contract](examples/rv32i-eei-contract/), [rv32i-core](examples/rv32i-core/) |
+
+## Volume 3
+
+| ID | Example | Section and experiment |
+| --- | --- | --- |
+| EX-147 | Measurement window for a prefix sum | [3.1.1 · core.py](volume-3/core/core.py) |
+| EX-148 | Dependencies between load, add and branch | [3.2.1 · core.py](volume-3/core/core.py) |
+| EX-149 | Scheduling with and without forwarding | [3.3.1 · pipeline.py](volume-3/core/pipeline.py) |
+| EX-150 | Port contention and memory waits | [3.4.1 · pipeline.py](volume-3/core/pipeline.py) |
+| EX-151 | Stage boundaries and branch resolution | [3.5.1 · pipeline.py](volume-3/core/pipeline.py) |
+| EX-152 | From fetch straight to execution | [3.6.1 · serial.py](volume-3/core/serial.py) |
+| EX-153 | From data transfer straight to commit | [3.6.2 · serial.py](volume-3/core/serial.py) |
+| EX-154 | Forecast for the combined design | [3.7.1 · serial.py](volume-3/core/serial.py) |
+| EX-155 | Two sources sharing a memory port | [3.8.1 · port.py](volume-3/core/port.py) |
+| EX-156 | Comparing candidates under an area limit | [3.9.1 · core.py](volume-3/core/core.py) |
+| EX-157 | A transparent buffer | [3.10.1 · flow.py](volume-3/optimization/flow.py) |
+| EX-158 | Getting ahead of a late decision | [3.10.2 · flow.py](volume-3/optimization/flow.py) |
+| EX-159 | From a single job to a steady stream | [3.11.1 · flow.py](volume-3/optimization/flow.py) |
+| EX-160 | Three running sums | [3.11.2 · flow.py](volume-3/optimization/flow.py) |
+| EX-161 | Moving a register across an operation | [3.12.1 · flow.py](volume-3/optimization/flow.py) |
+| EX-162 | Two frequencies for the same interface | [3.12.2 · flow.py](volume-3/optimization/flow.py) |
+| EX-163 | Two products from one multiplier | [3.13.1 · area.py](volume-3/optimization/area.py) |
+| EX-164 | The cost of input selection | [3.13.2 · area.py](volume-3/optimization/area.py) |
+| EX-165 | Subtracting a zero point and applying gain | [3.14.1 · area.py](volume-3/optimization/area.py) |
+| EX-166 | Justifying a narrower path | [3.14.2 · area.py](volume-3/optimization/area.py) |
+| EX-167 | Distributing three accesses across four banks | [3.15.1 · area.py](volume-3/optimization/area.py) |
+| EX-168 | The full circular buffer | [3.15.2 · area.py](volume-3/optimization/area.py) |
+| EX-169 | Four phases and three encodings | [3.16.1 · area.py](volume-3/optimization/area.py) |
+| EX-170 | When two phases appear active together | [3.16.2 · area.py](volume-3/optimization/area.py) |
+| EX-171 | Counting bit transitions in the controller | [3.17.1 · activity.py](volume-3/optimization/activity.py) |
+| EX-172 | How much does a short pulse cost? | [3.17.2 · pulse.py](volume-3/optimization/pulse.py) |
+| EX-173 | A register with room for exactly one result | [3.18.1 · enable_activity.py](volume-3/optimization/enable_activity.py) |
+| EX-174 | Quieting the input to the arithmetic unit | [3.18.2 · activity.py](volume-3/optimization/activity.py) |
+| EX-175 | Summarizing an activity trace | [3.19.1 · activity.py](volume-3/optimization/activity.py) |
+| EX-176 | Finish early and return to idle | [3.19.2 · activity.py](volume-3/optimization/activity.py) |
+| EX-177 | Four independent sample streams | [3.20.1 · signal_path.py](volume-3/optimization/signal_path.py) |
+| EX-178 | Eight architectures for sixteen weights | [3.20.2 · signal_path.py](volume-3/optimization/signal_path.py) |
+| LP-03 | Four channels sharing a filter | [3.20.1 · signal_path.py](volume-3/optimization/signal_path.py) |
+| EX-179 | One quotient bit per step | [3.21.1 · signal_path.py](volume-3/optimization/signal_path.py) |
+| EX-180 | Angles from shifts and additions | [3.21.2 · angles.py](volume-3/optimization/angles.py) |
+| EX-181 | A window crosses the image | [3.22.1 · signal_path.py](volume-3/optimization/signal_path.py) |
+| EX-182 | Two pixels in the same histogram bin | [3.22.2 · signal_path.py](volume-3/optimization/signal_path.py) |
+| EX-183 | A matrix travels through four cells | [3.23.1 · signal_path.py](volume-3/optimization/signal_path.py) |
+| EX-184 | Four frequency bins without general multiplication | [3.23.2 · signal_path.py](volume-3/optimization/signal_path.py) |
+| EX-185 | Time to the next register | [3.24.1 · timing_edges.py](volume-3/optimization/timing_edges.py) |
+| EX-186 | Twelve paths through the same FPGA type | [3.24.2 · routing.py](volume-3/optimization/routing.py) |
+| EX-187 | Locating a long routing segment | [3.25.1 · routing.py](volume-3/optimization/routing.py) |
+| EX-188 | One enable for two distant groups | [3.25.2 · floorplan.py](volume-3/optimization/floorplan.py) |
+| EX-189 | How much does a good seed tell us? | [3.26.1 · routing.py](volume-3/optimization/routing.py) |
+| EX-190 | A synchronous link across the board | [3.26.2 · timing_edges.py](volume-3/optimization/timing_edges.py) |
+| EX-191 | A correction value belongs to the transaction | [3.27.1 · offset.py](volume-3/optimization/offset.py) |
+| EX-192 | Substituting a second implementation | [3.27.2 · offset.py](volume-3/optimization/offset.py) |
+| EX-193 | The magnitude of the minimum value | [3.28.1 · family.py](volume-3/optimization/family.py) |
+| EX-194 | How many lanes fit the budget? | [3.28.2 · family.py](volume-3/optimization/family.py) |
+| EX-195 | One checker for two buffers | [3.29.1 · family.py](volume-3/optimization/family.py) |
+| EX-196 | A fault hidden by equal data | [3.29.2 · family.py](volume-3/optimization/family.py) |
+| EX-197 | An unfamiliar client | [3.30.1 · README.md](volume-3/stereo/README.md) |
+| EX-198 | Two timing budgets for the same function | [3.30.2 · family.py](volume-3/optimization/family.py) |
+| EX-199 | Two ways to divide a datapath | [3.31.1 · pipeline.py](volume-3/optimization/pipeline.py) |
+| EX-200 | The youngest writer takes priority | [3.31.2 · pipeline.py](volume-3/optimization/pipeline.py) |
+| EX-201 | A counter for the loop exit | [3.32.1 · pipeline.py](volume-3/optimization/pipeline.py) |
+| EX-202 | A late response after a branch | [3.32.2 · pipeline.py](volume-3/optimization/pipeline.py) |
+| EX-203 | A sum of squares on RV32I | [3.33.1 · processor.py](volume-3/optimization/processor.py) |
+| EX-204 | The cost of an arithmetic unit | [3.33.2 · processor.py](volume-3/optimization/processor.py) |
+| EX-205 | Two arrays compete for a slot | [3.34.1 · processor.py](volume-3/optimization/processor.py) |
+| EX-206 | Reading one line ahead | [3.34.2 · processor.py](volume-3/optimization/processor.py) |
+| EX-207 | The cost of an archive block | [3.35.1 · transport.py](volume-3/optimization/transport.py) |
+| EX-208 | Handing over a memory buffer | [3.35.2 · transport.py](volume-3/optimization/transport.py) |
+| EX-209 | A checksum over the archive block | [3.36.1 · transport.py](volume-3/optimization/transport.py) |
+| EX-210 | A reserve for the audio clock | [3.36.2 · transport.py](volume-3/optimization/transport.py) |
+| EX-211 | One block from input to decision | [3.37.1 · station.py](volume-3/optimization/station.py) |
+| EX-212 | Two jobs for the same station | [3.37.2 · station.py](volume-3/optimization/station.py) |
+| EX-213 | A filter as a design space | [3.38.1 · design_space.py](volume-3/optimization/design_space.py) |
+| EX-214 | From parameter to trial | [3.38.2 · design_space.py](volume-3/optimization/design_space.py) |
+| EX-215 | Finding the Pareto frontier | [3.39.1 · pareto.py](volume-3/optimization/pareto.py) |
+| EX-216 | When the objective changes | [3.39.2 · pareto.py](volume-3/optimization/pareto.py) |
+| EX-217 | From time window to frequency bins | [3.40.1 · fft64.py](volume-3/optimization/fft64.py) |
+| EX-218 | A butterfly with complex rotation | [3.40.2 · fft64.py](volume-3/optimization/fft64.py) |
+| EX-219 | Eight butterfly variants | [3.41.1 · dse_run.py](volume-3/optimization/dse_run.py) |
+| EX-220 | Reusing a result | [3.41.2 · dse_run.py](volume-3/optimization/dse_run.py) |
+| EX-221 | Can the teaching core copy the data? | [3.42.1 · archive_system.py](volume-3/optimization/archive_system.py) |
+| EX-222 | When can the DMA release the bank? | [3.42.2 · archive_system.py](volume-3/optimization/archive_system.py) |
+| EX-156-W7 | Seven wait cycles at the store | [3.9.1 · core.py](volume-3/core/core.py) |
+| EX-222-D2 | Three blocks in two clock domains | [3.42.2 · audit.py](volume-3/archive-system/audit.py) |

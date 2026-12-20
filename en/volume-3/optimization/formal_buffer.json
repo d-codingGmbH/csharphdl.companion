@@ -1,0 +1,178 @@
+{
+  "assumptions": [
+    "Reset at step 0"
+  ],
+  "bounded": {
+    "presat": true,
+    "status": "passed",
+    "steps": 12
+  },
+  "counterexample": {
+    "drain": {
+      "Clock": "0",
+      "Data": "00000000",
+      "InReady": "1",
+      "InValid": "0",
+      "OutReady": "1",
+      "OutValid": "1",
+      "Reset": "0",
+      "Value": "00000000"
+    },
+    "preEdge": [
+      {
+        "Clock": "0",
+        "Data": "00000000",
+        "InReady": "1",
+        "InValid": "1",
+        "OutReady": "1",
+        "OutValid": "0",
+        "Reset": "1",
+        "Value": "00000000"
+      },
+      {
+        "Clock": "0",
+        "Data": "00010000",
+        "InReady": "1",
+        "InValid": "1",
+        "OutReady": "1",
+        "OutValid": "0",
+        "Reset": "0",
+        "Value": "00000000"
+      },
+      {
+        "Clock": "0",
+        "Data": "00000000",
+        "InReady": "1",
+        "InValid": "1",
+        "OutReady": "1",
+        "OutValid": "1",
+        "Reset": "0",
+        "Value": "00010000"
+      }
+    ],
+    "property": "no_exchange",
+    "replay": [
+      {
+        "bits": 80,
+        "frames": 8,
+        "language": "verilog"
+      }
+    ],
+    "status": "refuted",
+    "step": 2,
+    "witness": {
+      "clocks": [
+        {
+          "edge": "posedge",
+          "offset": 0,
+          "path": [
+            "\\Clock"
+          ]
+        }
+      ],
+      "format": "Yosys Witness Trace",
+      "generator": "smtbmc",
+      "signals": [
+        {
+          "init_only": false,
+          "offset": 0,
+          "path": [
+            "\\Clock"
+          ],
+          "width": 1
+        },
+        {
+          "init_only": false,
+          "offset": 0,
+          "path": [
+            "\\Data"
+          ],
+          "width": 8
+        },
+        {
+          "init_only": false,
+          "offset": 0,
+          "path": [
+            "\\InValid"
+          ],
+          "width": 1
+        },
+        {
+          "init_only": false,
+          "offset": 0,
+          "path": [
+            "\\OutReady"
+          ],
+          "width": 1
+        },
+        {
+          "init_only": false,
+          "offset": 0,
+          "path": [
+            "\\Reset"
+          ],
+          "width": 1
+        }
+      ],
+      "steps": [
+        {
+          "bits": "111000000000"
+        },
+        {
+          "bits": "011000100000"
+        },
+        {
+          "bits": "011000000000"
+        }
+      ]
+    },
+    "witnessChecked": true
+  },
+  "coverSteps": {
+    "cancel": 3,
+    "exchange": 2,
+    "stall": 2
+  },
+  "design": {
+    "adapter": "0fff3fe02df3ad891da7ca8217c0d18a9255dacc9a230ac114d0536486fa5693",
+    "model": "bde53df45588384e1c9655057b65b0c69daad307f14f137c8e32dc75330e64c9",
+    "properties": "e4a6caf253fe54780a5eed8266f5eafd8c767549c113c553367298ffff137728",
+    "replay": [
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "verilog"
+      },
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 126,
+    "source": "d05c46bd9ceca44b8c1ec0f017760497f4b9085724feb3f054e926224a183931",
+    "trace": "c27d14d1df97ab1b6ae2fbefc16faa7475b50a9a2d6d3a75c67a022f71f0ea6a",
+    "verilog": "974ec7eaa0ab51a9c02c0b0792a4e1bc9e8ec5f5d77a3ed2c8bdd83d7890828b",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "encoding": "binary, one rising edge per step",
+  "induction": {
+    "depthLimit": 12,
+    "status": "passed"
+  },
+  "safety": [
+    "capacity",
+    "cleared",
+    "no_duplicate",
+    "no_overwrite",
+    "occupancy",
+    "payload",
+    "stable"
+  ],
+  "scope": "unbounded safety, no liveness claim",
+  "tools": {
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+    "yosys": "Yosys 0.70+286 63eecf3dd",
+    "z3": "Z3 version 4.15.5 - 64 bit"
+  }
+}

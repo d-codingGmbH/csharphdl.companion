@@ -1,0 +1,270 @@
+{
+  "Bypass": {
+    "model": "4a25611cc3fd63f9fdec7db2675e0ac25e7e3b0aea535dafd1f49c01a900e105",
+    "replay": [
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "verilog"
+      },
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 126,
+    "source": "3c1336970646c7f67e7eb37027535eb67d52b8ab63032bab920ef53ff3f0cd77",
+    "timing": {
+      "boundaryFF": 21,
+      "coreFF": 9,
+      "coreLUT4": 12,
+      "routes": [
+        {
+          "criticalGroup": "core",
+          "criticalNs": 2.191,
+          "criticalPort": "CE",
+          "criticalSteps": [
+            {
+              "kind": "clk-to-q",
+              "ns": 0.525
+            },
+            {
+              "kind": "routing",
+              "ns": 0.701
+            },
+            {
+              "kind": "logic",
+              "ns": 0.236
+            },
+            {
+              "kind": "routing",
+              "ns": 0.729
+            },
+            {
+              "kind": "setup",
+              "ns": 0
+            }
+          ],
+          "fmaxMHz": 456.413,
+          "forwardNs": 1.773,
+          "reverseNs": 1.411,
+          "seed": 1
+        },
+        {
+          "criticalGroup": "core",
+          "criticalNs": 2.312,
+          "criticalPort": "CE",
+          "criticalSteps": [
+            {
+              "kind": "clk-to-q",
+              "ns": 0.525
+            },
+            {
+              "kind": "routing",
+              "ns": 0.9
+            },
+            {
+              "kind": "logic",
+              "ns": 0.236
+            },
+            {
+              "kind": "routing",
+              "ns": 0.651
+            },
+            {
+              "kind": "setup",
+              "ns": 0
+            }
+          ],
+          "fmaxMHz": 432.526,
+          "forwardNs": 1.845,
+          "reverseNs": 1.628,
+          "seed": 2
+        },
+        {
+          "criticalGroup": "core",
+          "criticalNs": 2.12,
+          "criticalPort": "CE",
+          "criticalSteps": [
+            {
+              "kind": "clk-to-q",
+              "ns": 0.525
+            },
+            {
+              "kind": "routing",
+              "ns": 0.887
+            },
+            {
+              "kind": "logic",
+              "ns": 0.236
+            },
+            {
+              "kind": "routing",
+              "ns": 0.472
+            },
+            {
+              "kind": "setup",
+              "ns": 0
+            }
+          ],
+          "fmaxMHz": 471.698,
+          "forwardNs": 1.98,
+          "reverseNs": 1.382,
+          "seed": 3
+        }
+      ],
+      "rtl": [
+        "859dd543f5e73b86c6b9b5134b4902927d4f33a42773b66bc2d345a709531927"
+      ],
+      "target": "ECP5 45k CABGA381 speed 6 OOC",
+      "targetMHz": 100,
+      "wrapper": "7a1a3d1549b888013bdeb5e64d5bd92f94f77fe7e68d80f8a5074a438ccc4028"
+    },
+    "trace": "c6c29e6c9dfd99e22572f059cc959398c88d592208ee8dbc5dacec5ff5ae96a6",
+    "transfers": {
+      "accepted": 34,
+      "canceled": 1,
+      "delivered": 33,
+      "edges": 63
+    },
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "Registered": {
+    "model": "bde53df45588384e1c9655057b65b0c69daad307f14f137c8e32dc75330e64c9",
+    "replay": [
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "verilog"
+      },
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 126,
+    "source": "d05c46bd9ceca44b8c1ec0f017760497f4b9085724feb3f054e926224a183931",
+    "timing": {
+      "boundaryFF": 21,
+      "coreFF": 9,
+      "coreLUT4": 3,
+      "routes": [
+        {
+          "criticalGroup": "core",
+          "criticalNs": 2.294,
+          "criticalPort": "CE",
+          "criticalSteps": [
+            {
+              "kind": "clk-to-q",
+              "ns": 0.525
+            },
+            {
+              "kind": "routing",
+              "ns": 0.887
+            },
+            {
+              "kind": "logic",
+              "ns": 0.236
+            },
+            {
+              "kind": "routing",
+              "ns": 0.646
+            },
+            {
+              "kind": "setup",
+              "ns": 0
+            }
+          ],
+          "fmaxMHz": 435.92,
+          "forwardNs": 1.23,
+          "reverseNs": 1.571,
+          "seed": 1
+        },
+        {
+          "criticalGroup": "core",
+          "criticalNs": 2.357,
+          "criticalPort": "CE",
+          "criticalSteps": [
+            {
+              "kind": "clk-to-q",
+              "ns": 0.525
+            },
+            {
+              "kind": "routing",
+              "ns": 0.923
+            },
+            {
+              "kind": "logic",
+              "ns": 0.236
+            },
+            {
+              "kind": "routing",
+              "ns": 0.673
+            },
+            {
+              "kind": "setup",
+              "ns": 0
+            }
+          ],
+          "fmaxMHz": 424.268,
+          "forwardNs": 1.483,
+          "reverseNs": 1.535,
+          "seed": 2
+        },
+        {
+          "criticalGroup": "core",
+          "criticalNs": 2.319,
+          "criticalPort": "CE",
+          "criticalSteps": [
+            {
+              "kind": "clk-to-q",
+              "ns": 0.525
+            },
+            {
+              "kind": "routing",
+              "ns": 0.84
+            },
+            {
+              "kind": "logic",
+              "ns": 0.236
+            },
+            {
+              "kind": "routing",
+              "ns": 0.718
+            },
+            {
+              "kind": "setup",
+              "ns": 0
+            }
+          ],
+          "fmaxMHz": 431.22,
+          "forwardNs": 1.514,
+          "reverseNs": 1.588,
+          "seed": 3
+        }
+      ],
+      "rtl": [
+        "974ec7eaa0ab51a9c02c0b0792a4e1bc9e8ec5f5d77a3ed2c8bdd83d7890828b"
+      ],
+      "target": "ECP5 45k CABGA381 speed 6 OOC",
+      "targetMHz": 100,
+      "wrapper": "79aa33b8e3ebad182039a841228ce98f92f64f796c92f68a4b65084d6ef0dd17"
+    },
+    "trace": "c27d14d1df97ab1b6ae2fbefc16faa7475b50a9a2d6d3a75c67a022f71f0ea6a",
+    "transfers": {
+      "accepted": 34,
+      "canceled": 1,
+      "delivered": 33,
+      "edges": 63
+    },
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "tools": {
+    "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+    "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)",
+    "yosys": "Yosys 0.70+286 63eecf3dd"
+  }
+}

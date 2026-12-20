@@ -1,0 +1,741 @@
+{
+  "count": 72,
+  "stream": "df3c8aa85d309370c4ca6359db62deee2445aad68cf39b84b0fffd8ea103717d",
+  "tools": {
+    "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+    "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)",
+    "yosys": "Yosys 0.70+286 63eecf3dd"
+  },
+  "variants": {
+    "FourCuts": {
+      "cuts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "model": "ebd55488350667d9c5350c57302a54537ab723b89c09a852513683bf4d6c84a0",
+      "replay": [
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "verilog"
+        },
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "vhdl"
+        }
+      ],
+      "samples": 192,
+      "source": "319bfbd22fec8478271331a27f74de679cc62d901a3d5745d8c68211e5ac42d9",
+      "timing": {
+        "benchFF": 199,
+        "captureBits": 33,
+        "captureFF": 33,
+        "cells": {
+          "CCU2C": 64,
+          "LUT4": 4,
+          "TRELLIS_FF": 132
+        },
+        "coreBRAM": 0,
+        "coreDSP": 0,
+        "coreFF": 132,
+        "coreLUT4": 4,
+        "launchBits": 34,
+        "launchFF": 34,
+        "routes": [
+          {
+            "criticalNs": 3.98,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 251.256,
+            "met": true,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 32,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 3.98,
+              "logicArcs": 32,
+              "logicCells": 32,
+              "logicNs": 1.915,
+              "logicOutputs": {
+                "F": 1,
+                "FCO": 31
+              },
+              "longest": {
+                "delayNs": 1.41,
+                "fanout": null,
+                "from": [
+                  42,
+                  3
+                ],
+                "index": 1,
+                "manhattan": 6,
+                "to": [
+                  37,
+                  2
+                ]
+              },
+              "nets": 33,
+              "routingArcs": 33,
+              "routingNs": 1.54,
+              "setupNs": 0
+            },
+            "report": "fc7dedd1996dd7bb2946ea12731d2f86cd8e65ed3f1c9712a4fc8088dc194da9",
+            "routingNs": 1.54,
+            "seed": 1,
+            "slackNs": 4.02,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 3.844,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 260.146,
+            "met": true,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 29,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 3.844,
+              "logicArcs": 29,
+              "logicCells": 29,
+              "logicNs": 1.844,
+              "logicOutputs": {
+                "F": 1,
+                "FCO": 28
+              },
+              "longest": {
+                "delayNs": 1.345,
+                "fanout": null,
+                "from": [
+                  67,
+                  5
+                ],
+                "index": 1,
+                "manhattan": 3,
+                "to": [
+                  65,
+                  4
+                ]
+              },
+              "nets": 30,
+              "routingArcs": 30,
+              "routingNs": 1.475,
+              "setupNs": 0
+            },
+            "report": "2f4e83bac567b46c21ddd65724e540e708a6b59aad3c2f0836e603b8f870f91b",
+            "routingNs": 1.475,
+            "seed": 2,
+            "slackNs": 4.156,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 3.844,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 260.146,
+            "met": true,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 29,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 3.844,
+              "logicArcs": 29,
+              "logicCells": 29,
+              "logicNs": 1.844,
+              "logicOutputs": {
+                "F": 1,
+                "FCO": 28
+              },
+              "longest": {
+                "delayNs": 1.345,
+                "fanout": null,
+                "from": [
+                  39,
+                  4
+                ],
+                "index": 1,
+                "manhattan": 3,
+                "to": [
+                  37,
+                  3
+                ]
+              },
+              "nets": 30,
+              "routingArcs": 30,
+              "routingNs": 1.475,
+              "setupNs": 0
+            },
+            "report": "b8a692f455f083145c27d3a9dcf8383e5d907de09e78eb846aab94476ff96d5e",
+            "routingNs": 1.475,
+            "seed": 3,
+            "slackNs": 4.156,
+            "start": "internal"
+          }
+        ],
+        "rtl": [
+          "714aa09559938c6e243280c133e57b4a7242f0c36770632b10b33c3ce9bc9869"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 125,
+        "wrapper": "04b1d0e37bbbcfa6386825e688f30b562fa8be4d4e0787fd96cc998c1e135601"
+      },
+      "trace": "54e1fbb57ee8dd9f6b7cd64538b6257d3b3f2829ba5fa2d2779bef0621e73641",
+      "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+    },
+    "HalfCut": {
+      "cuts": [
+        2,
+        2
+      ],
+      "model": "a9e03aae26055a78824927782cb64b03d31dd2e58d0514cd3585375853072573",
+      "replay": [
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "verilog"
+        },
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "vhdl"
+        }
+      ],
+      "samples": 192,
+      "source": "42aca2ffc6ed232b80df10cbe125b3a949083977c6a5d9c12bcb728b9df18af7",
+      "timing": {
+        "benchFF": 133,
+        "captureBits": 33,
+        "captureFF": 33,
+        "cells": {
+          "CCU2C": 64,
+          "LUT4": 4,
+          "TRELLIS_FF": 66
+        },
+        "coreBRAM": 0,
+        "coreDSP": 0,
+        "coreFF": 66,
+        "coreLUT4": 4,
+        "launchBits": 34,
+        "launchFF": 34,
+        "routes": [
+          {
+            "criticalNs": 6.808,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 146.886,
+            "met": true,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 64,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 6.808,
+              "logicArcs": 64,
+              "logicCells": 64,
+              "logicNs": 3.83,
+              "logicOutputs": {
+                "F": 2,
+                "FCO": 62
+              },
+              "longest": {
+                "delayNs": 1.195,
+                "fanout": null,
+                "from": [
+                  42,
+                  3
+                ],
+                "index": 1,
+                "manhattan": 5,
+                "to": [
+                  38,
+                  4
+                ]
+              },
+              "nets": 65,
+              "routingArcs": 65,
+              "routingNs": 2.453,
+              "setupNs": 0
+            },
+            "report": "00b6bb86ff2d969621f1af4b3a6e8017abd6a6099905b887f12634c445d084a3",
+            "routingNs": 2.453,
+            "seed": 1,
+            "slackNs": 1.192,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 7.084,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 141.163,
+            "met": true,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 64,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 7.084,
+              "logicArcs": 64,
+              "logicCells": 64,
+              "logicNs": 3.83,
+              "logicOutputs": {
+                "F": 2,
+                "FCO": 62
+              },
+              "longest": {
+                "delayNs": 1.397,
+                "fanout": null,
+                "from": [
+                  63,
+                  5
+                ],
+                "index": 33,
+                "manhattan": 6,
+                "to": [
+                  58,
+                  4
+                ]
+              },
+              "nets": 65,
+              "routingArcs": 65,
+              "routingNs": 2.729,
+              "setupNs": 0
+            },
+            "report": "8b17ff13c1753c5c31792a19728793b3cad0fb94b40a15f714fb7501f8c28942",
+            "routingNs": 2.729,
+            "seed": 2,
+            "slackNs": 0.916,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 7.144,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 139.978,
+            "met": true,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 64,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 7.144,
+              "logicArcs": 64,
+              "logicCells": 64,
+              "logicNs": 3.83,
+              "logicOutputs": {
+                "F": 2,
+                "FCO": 62
+              },
+              "longest": {
+                "delayNs": 1.459,
+                "fanout": null,
+                "from": [
+                  26,
+                  5
+                ],
+                "index": 33,
+                "manhattan": 7,
+                "to": [
+                  22,
+                  2
+                ]
+              },
+              "nets": 65,
+              "routingArcs": 65,
+              "routingNs": 2.789,
+              "setupNs": 0
+            },
+            "report": "e4bd931a0dc802f7779c11a4ca11409a472b1e385d28ed8701e1733b8bd7edc5",
+            "routingNs": 2.789,
+            "seed": 3,
+            "slackNs": 0.856,
+            "start": "internal"
+          }
+        ],
+        "rtl": [
+          "a5702dd215193c694045bb2e6fbd081dda1d82732cced6ca19397a4122082510"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 125,
+        "wrapper": "378a830ea3fb2f03f2d553011bc93663351c5456fcb8e98f15385d668fdb3a93"
+      },
+      "trace": "542759c01ebc323c56c1f514f36d9a2f10bcb1614f042d8af4beeb910c55e224",
+      "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+    },
+    "LateCut": {
+      "cuts": [
+        4,
+        0
+      ],
+      "model": "c2a11a5e035dc5f2845e6206b13756fc023dd8bf6b985539851b26c8369b7c33",
+      "replay": [
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "verilog"
+        },
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "vhdl"
+        }
+      ],
+      "samples": 192,
+      "source": "24ba4636c106c378180bffcc7b8bb4fab6e9eef428c75b1f565e5a14b6d2204c",
+      "timing": {
+        "benchFF": 133,
+        "captureBits": 33,
+        "captureFF": 33,
+        "cells": {
+          "CCU2C": 64,
+          "LUT4": 4,
+          "TRELLIS_FF": 66
+        },
+        "coreBRAM": 0,
+        "coreDSP": 0,
+        "coreFF": 66,
+        "coreLUT4": 4,
+        "launchBits": 34,
+        "launchFF": 34,
+        "routes": [
+          {
+            "criticalNs": 12.912,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 77.447,
+            "met": false,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 127,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 12.912,
+              "logicArcs": 127,
+              "logicCells": 127,
+              "logicNs": 7.66,
+              "logicOutputs": {
+                "F": 4,
+                "FCO": 123
+              },
+              "longest": {
+                "delayNs": 1.397,
+                "fanout": null,
+                "from": [
+                  36,
+                  4
+                ],
+                "index": 64,
+                "manhattan": 6,
+                "to": [
+                  31,
+                  3
+                ]
+              },
+              "nets": 128,
+              "routingArcs": 128,
+              "routingNs": 4.727,
+              "setupNs": 0
+            },
+            "report": "35203bdbf0fc3207dda2c3deb05ca0fe2cfe3492a90541640e9f83830e244ab6",
+            "routingNs": 4.727,
+            "seed": 1,
+            "slackNs": -4.912,
+            "start": "launch_Data"
+          },
+          {
+            "criticalNs": 13.166,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 75.953,
+            "met": false,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 128,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 13.166,
+              "logicArcs": 128,
+              "logicCells": 128,
+              "logicNs": 7.66,
+              "logicOutputs": {
+                "F": 4,
+                "FCO": 124
+              },
+              "longest": {
+                "delayNs": 1.436,
+                "fanout": null,
+                "from": [
+                  79,
+                  5
+                ],
+                "index": 65,
+                "manhattan": 7,
+                "to": [
+                  74,
+                  3
+                ]
+              },
+              "nets": 129,
+              "routingArcs": 129,
+              "routingNs": 4.981,
+              "setupNs": 0
+            },
+            "report": "6fa6e37a6cf3c40f7fb8a0e99777785adf2ca66028b261b6e108a4cfdea09a92",
+            "routingNs": 4.981,
+            "seed": 2,
+            "slackNs": -5.166,
+            "start": "launch_Data"
+          },
+          {
+            "criticalNs": 12.914,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 77.435,
+            "met": false,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 128,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 12.914,
+              "logicArcs": 128,
+              "logicCells": 128,
+              "logicNs": 7.66,
+              "logicOutputs": {
+                "F": 4,
+                "FCO": 124
+              },
+              "longest": {
+                "delayNs": 1.397,
+                "fanout": null,
+                "from": [
+                  38,
+                  5
+                ],
+                "index": 33,
+                "manhattan": 6,
+                "to": [
+                  33,
+                  4
+                ]
+              },
+              "nets": 129,
+              "routingArcs": 129,
+              "routingNs": 4.729,
+              "setupNs": 0
+            },
+            "report": "6ab0a17f02572b0f42ccab393669be5da3ea33ad0f8b019e33e03c54bbfa2092",
+            "routingNs": 4.729,
+            "seed": 3,
+            "slackNs": -4.914,
+            "start": "launch_Data"
+          }
+        ],
+        "rtl": [
+          "b7ab1a338d985ba0dabe5409c03de2bb7e4f1b321bcec8f7d76188d0df59cf9c"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 125,
+        "wrapper": "301e01d8ec44dea77acef77bc47a30ba58ba414bb4026fcddbc990ae4fba665f"
+      },
+      "trace": "ba8bfa87cf0d6057b128f2992f788257bdbb733a15c7721cf24a46752a588642",
+      "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+    },
+    "LongPath": {
+      "cuts": [
+        4
+      ],
+      "model": "40ce9975ab557696d0d1d5703eb96fe0e41288a8838e7543fd6f726fba5989ed",
+      "replay": [
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "verilog"
+        },
+        {
+          "bits": 6336,
+          "frames": 192,
+          "language": "vhdl"
+        }
+      ],
+      "samples": 192,
+      "source": "a58c5026bc8c1a4c0d567448c2093480c81f3f16d101c9d3051c3d812ab57b0b",
+      "timing": {
+        "benchFF": 100,
+        "captureBits": 33,
+        "captureFF": 33,
+        "cells": {
+          "CCU2C": 64,
+          "LUT4": 4,
+          "TRELLIS_FF": 33
+        },
+        "coreBRAM": 0,
+        "coreDSP": 0,
+        "coreFF": 33,
+        "coreLUT4": 4,
+        "launchBits": 34,
+        "launchFF": 34,
+        "routes": [
+          {
+            "criticalNs": 13.371,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 74.789,
+            "met": false,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 128,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 13.371,
+              "logicArcs": 128,
+              "logicCells": 128,
+              "logicNs": 7.66,
+              "logicOutputs": {
+                "F": 4,
+                "FCO": 124
+              },
+              "longest": {
+                "delayNs": 1.436,
+                "fanout": null,
+                "from": [
+                  39,
+                  4
+                ],
+                "index": 65,
+                "manhattan": 7,
+                "to": [
+                  34,
+                  2
+                ]
+              },
+              "nets": 129,
+              "routingArcs": 129,
+              "routingNs": 5.186,
+              "setupNs": 0
+            },
+            "report": "72b5d460d39a917a8b233d7eddc33e4c0c4b66aa7fabdadfb842976236cd1055",
+            "routingNs": 5.186,
+            "seed": 1,
+            "slackNs": -5.371,
+            "start": "launch_Data"
+          },
+          {
+            "criticalNs": 13.163,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 75.971,
+            "met": false,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 128,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 13.163,
+              "logicArcs": 128,
+              "logicCells": 128,
+              "logicNs": 7.66,
+              "logicOutputs": {
+                "F": 4,
+                "FCO": 124
+              },
+              "longest": {
+                "delayNs": 1.431,
+                "fanout": null,
+                "from": [
+                  78,
+                  3
+                ],
+                "index": 97,
+                "manhattan": 6,
+                "to": [
+                  73,
+                  2
+                ]
+              },
+              "nets": 129,
+              "routingArcs": 129,
+              "routingNs": 4.978,
+              "setupNs": 0
+            },
+            "report": "14a10d1b36dd933bd635e8f854f65c97b07e10a9e609606f4d54f7d7fa0f0e81",
+            "routingNs": 4.978,
+            "seed": 2,
+            "slackNs": -5.163,
+            "start": "launch_Data"
+          },
+          {
+            "criticalNs": 12.906,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 77.483,
+            "met": false,
+            "path": {
+              "cellTypes": {
+                "TRELLIS_COMB": 127,
+                "TRELLIS_FF": 2
+              },
+              "clkToQNs": 0.525,
+              "criticalNs": 12.906,
+              "logicArcs": 127,
+              "logicCells": 127,
+              "logicNs": 7.66,
+              "logicOutputs": {
+                "F": 4,
+                "FCO": 123
+              },
+              "longest": {
+                "delayNs": 1.397,
+                "fanout": null,
+                "from": [
+                  43,
+                  3
+                ],
+                "index": 96,
+                "manhattan": 6,
+                "to": [
+                  38,
+                  2
+                ]
+              },
+              "nets": 128,
+              "routingArcs": 128,
+              "routingNs": 4.721,
+              "setupNs": 0
+            },
+            "report": "d51983baea1fb050e199add013ce5a414339f586bf10d17de3bf5ddaf02a7e95",
+            "routingNs": 4.721,
+            "seed": 3,
+            "slackNs": -4.906,
+            "start": "launch_Data"
+          }
+        ],
+        "rtl": [
+          "3c3b657cabc8b72c1ef8ba0dd99faa0bfd2808c2a3c0b4b7f408e2b7e38dcc47"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 125,
+        "wrapper": "287678b8feb613b2072adae90157bf9d4d38d051becfb0bb4206e37eaab5c34d"
+      },
+      "trace": "b227c273a9a272568dcbca9960aeec2a66c6dcb35565688e46649a8cb2d1afd5",
+      "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+    }
+  }
+}

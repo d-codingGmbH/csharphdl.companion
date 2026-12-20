@@ -1,0 +1,45 @@
+{
+  "case": "EX-154",
+  "program": "EX-128",
+  "programSha256": "6efcf5566caf5a83c98033bfddaf1aeb0b37a55b5c7c99d989b67962a43f6979",
+  "firstEdge": "first active fetch after reset = 1",
+  "lastEdge": "retirement of JAL at 0x28 inclusive",
+  "ready": "only the RAM store at PC 0x20 waits, accepted at positive multiples of six",
+  "fields": [
+    "firstRequest",
+    "accepted",
+    "waits",
+    "retiredJal",
+    "firstTrap"
+  ],
+  "expected": {
+    "LP-02": [
+      42,
+      42,
+      0,
+      54,
+      57
+    ],
+    "LP-02-A": [
+      33,
+      36,
+      3,
+      46,
+      48
+    ],
+    "LP-02-B": [
+      39,
+      42,
+      3,
+      52,
+      55
+    ],
+    "LP-02-C": [
+      30,
+      30,
+      0,
+      38,
+      40
+    ]
+  }
+}

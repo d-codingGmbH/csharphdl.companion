@@ -1,0 +1,105 @@
+{
+  "schema": "book.lp02.routing-evidence.v1",
+  "implementation": "implementation.json",
+  "implementationSha256": "612d0e933abe5f2ccf3739b775a0295e04255a6829ca0cc18ca9e18f339fe1ff",
+  "hash": "SHA-256 of exact file bytes",
+  "normalization": "Only absolute sources in critical_paths[].path[].sources[] change. Replace the tool directory prefix, including the wrapper’s libexec and parent step, by <OSS> so these fields start with <OSS>/share/yosys/. Preserve all other bytes, including number spellings.",
+  "reports": [
+    {
+      "variant": "LP-02",
+      "seed": 1,
+      "path": "LP-02/seed-1.json",
+      "sourceFieldsNormalized": 34,
+      "originalSha256": "87f4d7546e2faca7ed274a00b184d6a7ba5147caa5735fd0914d0b491cd25985",
+      "portableSha256": "b072fa7b218e43e0a0768a5fbd0719383b59b0a6520a15627b78e52a20b9ba5a"
+    },
+    {
+      "variant": "LP-02",
+      "seed": 2,
+      "path": "LP-02/seed-2.json",
+      "sourceFieldsNormalized": 44,
+      "originalSha256": "e3f77f221c9cfcd7d88a326b2ac10b40f586b75fba9d3f7700cdfa2b899cf63d",
+      "portableSha256": "21288e21d8fcd5d9d53f42c3857c79850bbd5b4f634acec720b40425e8f852d3"
+    },
+    {
+      "variant": "LP-02",
+      "seed": 3,
+      "path": "LP-02/seed-3.json",
+      "sourceFieldsNormalized": 46,
+      "originalSha256": "04aa0963f428c3146fe051e2f4fa309ee0c9970f730a29bfbb3676bac1dab9e0",
+      "portableSha256": "29ad61287ee7704ab21ad03b1f205b3178e39ac2b70211260d4634fe6780d28c"
+    },
+    {
+      "variant": "LP-02-A",
+      "seed": 1,
+      "path": "LP-02-A/seed-1.json",
+      "sourceFieldsNormalized": 27,
+      "originalSha256": "39059e326f170b0863140acc872af2da9ea601104933080d5851ac2d46272620",
+      "portableSha256": "47f2ec5f4205af0a1e73db80eb1d51860c80c3c575d0de0fc7b910bc69a58c49"
+    },
+    {
+      "variant": "LP-02-A",
+      "seed": 2,
+      "path": "LP-02-A/seed-2.json",
+      "sourceFieldsNormalized": 23,
+      "originalSha256": "01e5ea731ce3afe1458bbbda0546cca0f853e82635d727c68424ba6c7d706eb7",
+      "portableSha256": "367f39c5f8419835b39fdbbe1434e904dd0a17e8d5ee89a3353b0def9de80363"
+    },
+    {
+      "variant": "LP-02-A",
+      "seed": 3,
+      "path": "LP-02-A/seed-3.json",
+      "sourceFieldsNormalized": 24,
+      "originalSha256": "1dd36655fe8f2ae0b417ed54054e26b6cbf907ea3690a231fdf6a50da469d0c7",
+      "portableSha256": "414f746c674549ca894b32f9cf918dc679cf8f9402fd0b62ed9081302f196442"
+    },
+    {
+      "variant": "LP-02-B",
+      "seed": 1,
+      "path": "LP-02-B/seed-1.json",
+      "sourceFieldsNormalized": 37,
+      "originalSha256": "8d8a18588d7f8f8191d22736c9ce22418b1fdf8db717d9e931be656c6294d7ad",
+      "portableSha256": "2ef1dd900cfb94099e8e5f88527f36439e561082f37c95b51323ad49d54c37f1"
+    },
+    {
+      "variant": "LP-02-B",
+      "seed": 2,
+      "path": "LP-02-B/seed-2.json",
+      "sourceFieldsNormalized": 40,
+      "originalSha256": "e0dc372d65bcd69e4d0f02bd4cf4c3a89bd114dd5be8fa4e321b1cecc0a300c3",
+      "portableSha256": "59c733e25470364347bcf4b63ab61afdec3b96c39b8b71b24c05642cbe27d19e"
+    },
+    {
+      "variant": "LP-02-B",
+      "seed": 3,
+      "path": "LP-02-B/seed-3.json",
+      "sourceFieldsNormalized": 22,
+      "originalSha256": "e45f82b3b4122aa7540a848a2bec01f28761d8193605526ede8944c8b352c116",
+      "portableSha256": "9d880d2bec4f94178d4f69c432b6b055be5580d92fe1ac94462de1aee75fa045"
+    },
+    {
+      "variant": "LP-02-C",
+      "seed": 1,
+      "path": "LP-02-C/seed-1.json",
+      "sourceFieldsNormalized": 45,
+      "originalSha256": "34488bbdfd9d988b43d86f6d3106ea756e1e4a7254a0aab6bbc44845b5f83bfa",
+      "portableSha256": "b0340902d7bcba4d9614e0a21584a9dfc1121e6932bc13afbc9a1f2d588d0da3"
+    },
+    {
+      "variant": "LP-02-C",
+      "seed": 2,
+      "path": "LP-02-C/seed-2.json",
+      "sourceFieldsNormalized": 36,
+      "originalSha256": "1fa1d1e2321fc6a3d36c9eb57c11df7de9a0462027029404207b41e417b919ac",
+      "portableSha256": "9770f7b465b0f09cec21bfceb5210af783d4fe5f4f0376754bc169a49fb5582c"
+    },
+    {
+      "variant": "LP-02-C",
+      "seed": 3,
+      "path": "LP-02-C/seed-3.json",
+      "sourceFieldsNormalized": 44,
+      "originalSha256": "9dfeaba75b68bdb1658c51f9aca6180714491d898ff4dc4b838873ce8daa15be",
+      "portableSha256": "452d0a3a31d2a85c6b7a94bad85ac6c46ec7cf67f6377b40369d53c5ee3ec1b8"
+    }
+  ]
+}

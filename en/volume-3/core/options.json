@@ -1,0 +1,214 @@
+{
+  "LP-02": {
+    "interactionCycles": -5,
+    "structure": "Unknown",
+    "limitations": [
+      "VariableService"
+    ],
+    "cells": {
+      "base": {
+        "optionsSha256": "fb074ff7206fbf0d18139d44e15d9a9e1550efe3a9dd8853297017afd6cee62f",
+        "queueCapacity": 1,
+        "fetchToExecute": 2,
+        "cycles": 61,
+        "retired": 11,
+        "cpi": 5.545454545454546,
+        "ns": 2440,
+        "store": 49,
+        "firstIssue": 3
+      },
+      "A": {
+        "optionsSha256": "87d98dfe27bf881ea55b09c955d1093efbc185e32658757719c0b126132397d3",
+        "queueCapacity": 2,
+        "fetchToExecute": 2,
+        "cycles": 61,
+        "retired": 11,
+        "cpi": 5.545454545454546,
+        "ns": 2440,
+        "store": 49,
+        "firstIssue": 3
+      },
+      "B": {
+        "optionsSha256": "aa338d60ddefff7fa316ab9d771a65ca72d528383a3c101ecdfeb747ca813dd9",
+        "queueCapacity": 1,
+        "fetchToExecute": 5,
+        "cycles": 69,
+        "retired": 11,
+        "cpi": 6.2727272727272725,
+        "ns": 2760,
+        "store": 57,
+        "firstIssue": 6
+      },
+      "AB": {
+        "optionsSha256": "2e90c6c1a0069243356367a873e43eb2e9bbd0e7798a95eb6817b0fe7421569a",
+        "queueCapacity": 2,
+        "fetchToExecute": 5,
+        "cycles": 64,
+        "retired": 11,
+        "cpi": 5.818181818181818,
+        "ns": 2560,
+        "store": 52,
+        "firstIssue": 6
+      }
+    }
+  },
+  "LP-02-A": {
+    "interactionCycles": -10,
+    "structure": "Unknown",
+    "limitations": [
+      "VariableService"
+    ],
+    "cells": {
+      "base": {
+        "optionsSha256": "6bb5d700f9017c37a97a07505e60d272599c0ac246d8a299b73ebfb875b21deb",
+        "queueCapacity": 1,
+        "fetchToExecute": 1,
+        "cycles": 50,
+        "retired": 11,
+        "cpi": 4.545454545454546,
+        "ns": 2000,
+        "store": 40,
+        "firstIssue": 2
+      },
+      "A": {
+        "optionsSha256": "29317b418341e029d511aa5ac1d023bf1fe74aa094386e10ec5fff9645528e8a",
+        "queueCapacity": 2,
+        "fetchToExecute": 1,
+        "cycles": 50,
+        "retired": 11,
+        "cpi": 4.545454545454546,
+        "ns": 2000,
+        "store": 40,
+        "firstIssue": 2
+      },
+      "B": {
+        "optionsSha256": "aa338d60ddefff7fa316ab9d771a65ca72d528383a3c101ecdfeb747ca813dd9",
+        "queueCapacity": 1,
+        "fetchToExecute": 5,
+        "cycles": 64,
+        "retired": 11,
+        "cpi": 5.818181818181818,
+        "ns": 2560,
+        "store": 54,
+        "firstIssue": 6
+      },
+      "AB": {
+        "optionsSha256": "2e90c6c1a0069243356367a873e43eb2e9bbd0e7798a95eb6817b0fe7421569a",
+        "queueCapacity": 2,
+        "fetchToExecute": 5,
+        "cycles": 54,
+        "retired": 11,
+        "cpi": 4.909090909090909,
+        "ns": 2160,
+        "store": 44,
+        "firstIssue": 6
+      }
+    }
+  },
+  "LP-02-B": {
+    "interactionCycles": -5,
+    "structure": "Unknown",
+    "limitations": [
+      "VariableService"
+    ],
+    "cells": {
+      "base": {
+        "optionsSha256": "fb074ff7206fbf0d18139d44e15d9a9e1550efe3a9dd8853297017afd6cee62f",
+        "queueCapacity": 1,
+        "fetchToExecute": 2,
+        "cycles": 56,
+        "retired": 11,
+        "cpi": 5.090909090909091,
+        "ns": 2240,
+        "store": 46,
+        "firstIssue": 3
+      },
+      "A": {
+        "optionsSha256": "87d98dfe27bf881ea55b09c955d1093efbc185e32658757719c0b126132397d3",
+        "queueCapacity": 2,
+        "fetchToExecute": 2,
+        "cycles": 56,
+        "retired": 11,
+        "cpi": 5.090909090909091,
+        "ns": 2240,
+        "store": 46,
+        "firstIssue": 3
+      },
+      "B": {
+        "optionsSha256": "aa338d60ddefff7fa316ab9d771a65ca72d528383a3c101ecdfeb747ca813dd9",
+        "queueCapacity": 1,
+        "fetchToExecute": 5,
+        "cycles": 64,
+        "retired": 11,
+        "cpi": 5.818181818181818,
+        "ns": 2560,
+        "store": 54,
+        "firstIssue": 6
+      },
+      "AB": {
+        "optionsSha256": "2e90c6c1a0069243356367a873e43eb2e9bbd0e7798a95eb6817b0fe7421569a",
+        "queueCapacity": 2,
+        "fetchToExecute": 5,
+        "cycles": 59,
+        "retired": 11,
+        "cpi": 5.363636363636363,
+        "ns": 2360,
+        "store": 49,
+        "firstIssue": 6
+      }
+    }
+  },
+  "LP-02-C": {
+    "interactionCycles": -14,
+    "structure": "Unknown",
+    "limitations": [
+      "VariableService"
+    ],
+    "cells": {
+      "base": {
+        "optionsSha256": "6bb5d700f9017c37a97a07505e60d272599c0ac246d8a299b73ebfb875b21deb",
+        "queueCapacity": 1,
+        "fetchToExecute": 1,
+        "cycles": 45,
+        "retired": 11,
+        "cpi": 4.090909090909091,
+        "ns": 1800,
+        "store": 37,
+        "firstIssue": 2
+      },
+      "A": {
+        "optionsSha256": "29317b418341e029d511aa5ac1d023bf1fe74aa094386e10ec5fff9645528e8a",
+        "queueCapacity": 2,
+        "fetchToExecute": 1,
+        "cycles": 45,
+        "retired": 11,
+        "cpi": 4.090909090909091,
+        "ns": 1800,
+        "store": 37,
+        "firstIssue": 2
+      },
+      "B": {
+        "optionsSha256": "aa338d60ddefff7fa316ab9d771a65ca72d528383a3c101ecdfeb747ca813dd9",
+        "queueCapacity": 1,
+        "fetchToExecute": 5,
+        "cycles": 63,
+        "retired": 11,
+        "cpi": 5.7272727272727275,
+        "ns": 2520,
+        "store": 54,
+        "firstIssue": 6
+      },
+      "AB": {
+        "optionsSha256": "2e90c6c1a0069243356367a873e43eb2e9bbd0e7798a95eb6817b0fe7421569a",
+        "queueCapacity": 2,
+        "fetchToExecute": 5,
+        "cycles": 49,
+        "retired": 11,
+        "cpi": 4.454545454545454,
+        "ns": 1960,
+        "store": 41,
+        "firstIssue": 6
+      }
+    }
+  }
+}

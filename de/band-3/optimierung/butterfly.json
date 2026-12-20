@@ -1,0 +1,71 @@
+{
+  "bin5": [
+    0,
+    -8192
+  ],
+  "bin59": [
+    0,
+    8192
+  ],
+  "corners": 128,
+  "fftOperations": 192,
+  "mapping": {
+    "cells": {
+      "CCU2C": 146,
+      "LUT4": 64,
+      "MULT18X18D": 4
+    },
+    "command": "read_verilog -DSYNTHESIS butterfly-0.v; synth_ecp5 -top m_Butterfly_b5d58f378a57162107d40245fc9215514dbb13772cae5e47689451523d27d16d -noiopad  -json butterfly.json; check -assert; scc -expect 0",
+    "netlist": "78972ce3196c1e818ac2ce7f0b7178b0744e32916d3e31489a3cdd965d5a7945",
+    "rtl": [
+      "6343fd0e47733a531ace07a2901a6af141e5e9a8127cac51f92fcaf468cc1daa"
+    ],
+    "warnings": [
+      "ABC: Warning: The network is combinational."
+    ]
+  },
+  "model": "50372f1ba89db8de1d8ed935af1bcd119d74a879eb79638bf352ae07365f061d",
+  "phases": 64,
+  "replay": [
+    {
+      "checkedBits": 24832,
+      "frames": 388,
+      "route": "export-verilog-logical"
+    },
+    {
+      "checkedBits": 24832,
+      "frames": 388,
+      "route": "export-verilog-synthesis"
+    },
+    {
+      "checkedBits": 24832,
+      "frames": 388,
+      "route": "export-vhdl-logical"
+    },
+    {
+      "checkedBits": 24832,
+      "frames": 388,
+      "route": "export-vhdl-synthesis"
+    }
+  ],
+  "rounding": 4,
+  "rtl": {
+    "verilog": [
+      "6343fd0e47733a531ace07a2901a6af141e5e9a8127cac51f92fcaf468cc1daa"
+    ],
+    "vhdl": [
+      "c7435189a90e926d623b88c758acdcd060ff784f8c0e35e9d8668024c85cc7c6",
+      "0cd0d9b1cf4a8cef8ca984b8914e71c9d7f0ae92da20c4d0c526ee498bb3bac9",
+      "1c2be30190e48e2d140335c9e33ae1217efdf3196183c9bbbeece4e9b7c25d52"
+    ]
+  },
+  "samples": 388,
+  "source": "5ae4eba9bd59168acf8a6f47d0df4048e141ece4f11e050a9b9bc76188fcc56a",
+  "tools": {
+    "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+    "yosys": "Yosys 0.70+286 63eecf3dd"
+  },
+  "trace": "4a21da56b6870a7c2ef088cfe1b20a7a0da7c7e053b24c03cccff1a99975be49",
+  "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+}

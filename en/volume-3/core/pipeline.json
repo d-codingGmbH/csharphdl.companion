@@ -1,0 +1,25 @@
+{
+  "instructions": [
+    {"name": "L", "pc": "40", "op": "lw",   "src": ["x1"],       "dst": "x5"},
+    {"name": "A", "pc": "44", "op": "add",  "src": ["x5", "x2"], "dst": "x6"},
+    {"name": "B", "pc": "48", "op": "beq",  "src": ["x6", "x0"], "dst": null},
+    {"name": "N", "pc": "4C", "op": "sb",   "src": ["x5", "x3"], "dst": null},
+    {"name": "R", "pc": "50", "op": "addi", "src": ["x0"],       "dst": "x8"},
+    {"name": "T", "pc": "54", "op": "addi", "src": ["x0"],       "dst": "x9"}
+  ],
+  "cases": [
+    {"name": "registers", "forward": false, "taken": false, "response": 4, "ready": 4},
+    {"name": "bypass", "forward": true, "taken": false, "response": 4, "ready": 4},
+    {"name": "shared", "forward": true, "taken": false, "response": 6, "ready": 4,
+     "probe": {"shared": true, "early": true}},
+    {"name": "split", "forward": true, "taken": false, "response": 6, "ready": 4,
+     "probe": {"shared": false, "early": true}},
+    {"name": "late", "forward": true, "taken": false, "response": 6, "ready": 4,
+     "probe": {"shared": false, "early": false}},
+    {"name": "pressure", "forward": true, "taken": false, "response": 6, "ready": 8,
+     "probe": {"shared": true, "early": true}},
+    {"name": "cancel", "forward": true, "taken": true, "response": 6, "ready": 4,
+     "probe": {"shared": false, "early": true}},
+    {"name": "redirect", "forward": true, "taken": true, "response": 4, "ready": 4}
+  ]
+}

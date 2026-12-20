@@ -1,0 +1,75 @@
+{
+  "addresses": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    64,
+    68,
+    72,
+    76,
+    80,
+    252,
+    256,
+    2147483644,
+    2147483648,
+    2147483652,
+    2147483664,
+    2147483708,
+    2147483712,
+    2863311528,
+    1431655764,
+    4294967292
+  ],
+  "model": "91892fd8a3188fba86dd90d7cb84caa0ee92e0ebe858f8d045ed39c0ac46af96",
+  "plans": {
+    "Allocate": 800,
+    "Allocate+WriteWord": 160,
+    "WriteWord": 512,
+    "Writeback+Allocate": 160,
+    "Writeback+Allocate+WriteWord": 32,
+    "none": 2432
+  },
+  "replay": [
+    {
+      "bits": 409600,
+      "frames": 4096,
+      "language": "verilog"
+    },
+    {
+      "bits": 409600,
+      "frames": 4096,
+      "language": "vhdl"
+    }
+  ],
+  "rtl": {
+    "verilog": [
+      "eadaf3a04bc45329d5b9586af61c7d339de1e7c6eb55de7a63f4248a4693fce7"
+    ],
+    "vhdl": [
+      "c7435189a90e926d623b88c758acdcd060ff784f8c0e35e9d8668024c85cc7c6",
+      "0cd0d9b1cf4a8cef8ca984b8914e71c9d7f0ae92da20c4d0c526ee498bb3bac9",
+      "608c485c223ea6e0eef95bc0b8e761a0e7beff989583fafe88c87002e2e407b8"
+    ]
+  },
+  "samples": 4096,
+  "source": "6d1c3304f6a425b1018ccabdbbca3bd12f2d95c6dd465bdd906305550412dbe2",
+  "tools": {
+    "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)"
+  },
+  "trace": "1aa9e494a0634cb978fc3e57ba973f213c668ef2c09c159602e48e5dd0944fc0",
+  "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+}

@@ -1,0 +1,283 @@
+{
+  "case": "EX-222-D2",
+  "times": {
+    "3": {
+      "cpu": {
+        "endNs": 482003,
+        "payloadMBps": 3.585,
+        "latenciesNs": [
+          58063,
+          58063,
+          58063
+        ],
+        "passed": false,
+        "instructions": 960,
+        "transfers": 915,
+        "waits": 555
+      },
+      "dma": {
+        "endNs": 335363,
+        "payloadMBps": 5.1526,
+        "latenciesNs": [
+          9183,
+          9183,
+          9183
+        ],
+        "passed": true,
+        "instructions": 96,
+        "transfers": 51,
+        "waits": 123
+      },
+      "ping": {
+        "endNs": 316963,
+        "payloadMBps": 5.4517,
+        "latenciesNs": [
+          9183,
+          9193,
+          9203
+        ],
+        "passed": true,
+        "instructions": 96,
+        "transfers": 51,
+        "waits": 123
+      }
+    },
+    "0": {
+      "cpu": {
+        "endNs": 482000,
+        "payloadMBps": 3.5851,
+        "latenciesNs": [
+          58060,
+          58060,
+          58060
+        ],
+        "passed": false,
+        "instructions": 960,
+        "transfers": 915,
+        "waits": 555
+      },
+      "dma": {
+        "endNs": 335360,
+        "payloadMBps": 5.1527,
+        "latenciesNs": [
+          9180,
+          9180,
+          9180
+        ],
+        "passed": true,
+        "instructions": 96,
+        "transfers": 51,
+        "waits": 123
+      },
+      "ping": {
+        "endNs": 316960,
+        "payloadMBps": 5.4518,
+        "latenciesNs": [
+          9180,
+          9190,
+          9200
+        ],
+        "passed": true,
+        "instructions": 96,
+        "transfers": 51,
+        "waits": 123
+      }
+    },
+    "27": {
+      "cpu": {
+        "endNs": 481987,
+        "payloadMBps": 3.5852,
+        "latenciesNs": [
+          58047,
+          58067,
+          58067
+        ],
+        "passed": false,
+        "instructions": 960,
+        "transfers": 915,
+        "waits": 555
+      },
+      "dma": {
+        "endNs": 335387,
+        "payloadMBps": 5.1523,
+        "latenciesNs": [
+          9207,
+          9187,
+          9187
+        ],
+        "passed": true,
+        "instructions": 96,
+        "transfers": 51,
+        "waits": 123
+      },
+      "ping": {
+        "endNs": 316947,
+        "payloadMBps": 5.452,
+        "latenciesNs": [
+          9207,
+          9177,
+          9187
+        ],
+        "passed": true,
+        "instructions": 96,
+        "transfers": 51,
+        "waits": 123
+      }
+    }
+  },
+  "routes": {
+    "cpu-6": {
+      "LUT4": 3913,
+      "DP16KD": 3,
+      "MULT18X18D": 2,
+      "TRELLIS_COMB": 4869,
+      "TRELLIS_FF": 2194,
+      "TRELLIS_IO": 94,
+      "MHz": [
+        [
+          96.4134,
+          35.2324
+        ],
+        [
+          94.4287,
+          35.1284
+        ],
+        [
+          98.7362,
+          34.3006
+        ]
+      ],
+      "clocksMet": false
+    },
+    "cpu-8": {
+      "LUT4": 3913,
+      "DP16KD": 3,
+      "MULT18X18D": 2,
+      "TRELLIS_COMB": 4869,
+      "TRELLIS_FF": 2194,
+      "TRELLIS_IO": 94,
+      "MHz": [
+        [
+          116.8771,
+          48.0723
+        ],
+        [
+          127.2589,
+          44.7007
+        ],
+        [
+          121.7285,
+          46.8669
+        ]
+      ],
+      "clocksMet": true
+    },
+    "dma-6": {
+      "LUT4": 3221,
+      "DP16KD": 3,
+      "MULT18X18D": 2,
+      "TRELLIS_COMB": 4151,
+      "TRELLIS_FF": 1772,
+      "TRELLIS_IO": 94,
+      "MHz": [
+        [
+          93.3968,
+          37.2926
+        ],
+        [
+          98.1643,
+          34.9162
+        ],
+        [
+          94.9668,
+          34.4282
+        ]
+      ],
+      "clocksMet": false
+    },
+    "dma-8": {
+      "LUT4": 3221,
+      "DP16KD": 3,
+      "MULT18X18D": 2,
+      "TRELLIS_COMB": 4151,
+      "TRELLIS_FF": 1772,
+      "TRELLIS_IO": 94,
+      "MHz": [
+        [
+          124.3936,
+          49.186
+        ],
+        [
+          119.0193,
+          47.6395
+        ],
+        [
+          128.3697,
+          46.1404
+        ]
+      ],
+      "clocksMet": true
+    },
+    "ping-6": {
+      "LUT4": 3341,
+      "DP16KD": 3,
+      "MULT18X18D": 2,
+      "TRELLIS_COMB": 4303,
+      "TRELLIS_FF": 1775,
+      "TRELLIS_IO": 94,
+      "MHz": [
+        [
+          100.3311,
+          36.9385
+        ],
+        [
+          105.9098,
+          35.9441
+        ],
+        [
+          100.4924,
+          34.7778
+        ]
+      ],
+      "clocksMet": true
+    },
+    "ping-8": {
+      "LUT4": 3341,
+      "DP16KD": 3,
+      "MULT18X18D": 2,
+      "TRELLIS_COMB": 4303,
+      "TRELLIS_FF": 1775,
+      "TRELLIS_IO": 94,
+      "MHz": [
+        [
+          139.821,
+          44.6728
+        ],
+        [
+          128.866,
+          47.2634
+        ],
+        [
+          131.2853,
+          47.5602
+        ]
+      ],
+      "clocksMet": true
+    }
+  },
+  "originalMHz": [
+    78.05182647705078,
+    33.543540954589844
+  ],
+  "hashes": {
+    "bench.sv": "814e474078e24aa2c4aa9b1f6b32e75ccaf836a5a5cb177879991fbb906380ff",
+    "station.sv": "72c2bf5112c82c8a8bc50f2ec3d8a0e586f54b10cba6263ca1a9878a5b185b79",
+    "clocks.sdc": "927fa2a0f09d6bda2642adc16504dd856328ec87c3a9824d1f09835fce7976e9",
+    "measurements.json.gz": "6c6e121e72461e4aa1086f6791384ab1f8d66affa61c7e761f6aebdbb55b912f"
+  },
+  "tools": {
+    "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+    "yosys": "Yosys 0.70+286 (git sha1 63eecf3dd)",
+    "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)"
+  }
+}

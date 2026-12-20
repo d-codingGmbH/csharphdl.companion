@@ -1,0 +1,25 @@
+{
+  "code": "MIT",
+  "files": {
+    "CC-BY-4.0.txt": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "MIT.txt": "56341a7ecefd9ba68e6626f4fd83c9b8d8d79a6495fac173b37b45fd94977a70",
+    "NuGet.Config": "7772b1f7f4ac76709e1ea3f48edead5480e607c111593e5304bc0dc0583ecfc2",
+    "README.md": "507486bed818aed96a91121d7df77039e839a27c8359b25c1a0e700a69247d2f",
+    "packages/Book.Stereo.1.0.0.nupkg": "c166f576870ccebb029c19f507027febf4f4746dce7a0106a664f454cb4c3d92",
+    "stereo-16/Consumer.csproj": "f2c3b7939bcb15496dbb1a798f45f2be18261b50dc81803d527d8e11481196ca",
+    "stereo-16/Program.cs": "69c88d58cf5c2cf112426c7c25d806c94da14db9ad67b0943c09df68995ab466",
+    "stereo-16/check.py": "3125da6f22a7c781a3a7fd1ce24d0a5bbbda09d3d17cf823fe2e45d22db942b4",
+    "stereo-16/packages.lock.json": "8752e9f0d778a910b5e19908bdade6f677055a705c5e55383ae459d4d708ad7b",
+    "stereo-16/probe.py": "5b8a1cfd144b028deb91f769020dbed36321c044f6e9216e1a4b4a5ae15f5dd0",
+    "stereo-16/stimuli.json": "6cfb59363cdff4eb4be018825e039de2c48441095053cbfe731c328fc5a1c516",
+    "stereo-8/Consumer.csproj": "d818fa9be99baa3c1cc9398dea2ff912e9c4377f21dc5a8bbd2dded38e45e6b9",
+    "stereo-8/Program.cs": "69c88d58cf5c2cf112426c7c25d806c94da14db9ad67b0943c09df68995ab466",
+    "stereo-8/check.py": "3125da6f22a7c781a3a7fd1ce24d0a5bbbda09d3d17cf823fe2e45d22db942b4",
+    "stereo-8/packages.lock.json": "8752e9f0d778a910b5e19908bdade6f677055a705c5e55383ae459d4d708ad7b",
+    "stereo-8/probe.py": "5b8a1cfd144b028deb91f769020dbed36321c044f6e9216e1a4b4a5ae15f5dd0",
+    "stereo-8/stimuli.json": "e2d22ef41bb55aaba251c7d034fb06ae3aa546b4cf970c8a15f30a09986186b7"
+  },
+  "language": "en",
+  "owner": "d-coding GmbH",
+  "text": "CC BY 4.0"
+}

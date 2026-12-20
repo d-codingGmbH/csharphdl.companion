@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "bounded": "-seq 12 -prove good 1 -verify",
+    "direct": "-seq 2 -prove direct 1 -falsify",
+    "proof": "-tempinduct -maxsteps 6 -prove good 1 -verify",
+    "replacement": "-seq 3 -prove replacement 1 -falsify"
+  },
+  "harness": "24cf4e609880692a92f9d4a91e54b20a4276b164180a82ee2b61d91062a77b29",
+  "replay": {
+    "model": "4a25611cc3fd63f9fdec7db2675e0ac25e7e3b0aea535dafd1f49c01a900e105",
+    "replay": [
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "verilog"
+      },
+      {
+        "bits": 1260,
+        "frames": 126,
+        "language": "vhdl"
+      }
+    ],
+    "samples": 126,
+    "source": "3c1336970646c7f67e7eb37027535eb67d52b8ab63032bab920ef53ff3f0cd77",
+    "trace": "c6c29e6c9dfd99e22572f059cc959398c88d592208ee8dbc5dacec5ff5ae96a6",
+    "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+  },
+  "solver": "0.70+286",
+  "status": {
+    "bounded": "proved through 12 steps",
+    "direct": "refuted",
+    "proof": "proved",
+    "replacement": "refuted"
+  },
+  "verilog": [
+    "859dd543f5e73b86c6b9b5134b4902927d4f33a42773b66bc2d345a709531927"
+  ]
+}

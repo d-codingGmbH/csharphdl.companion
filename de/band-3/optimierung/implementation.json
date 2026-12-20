@@ -1,0 +1,281 @@
+{
+  "schema": "book.lp02.ooc.v1",
+  "scope": {
+    "boardTiming": false,
+    "boundary": "CPU + system bus, external memories",
+    "clock": "Clock",
+    "device": "LFE5U-45F",
+    "export": "hierarchical, verified against complete IR",
+    "hardwareMeasurements": false,
+    "mode": "out-of-context",
+    "package": "CABGA381",
+    "routeOptions": [
+      "--45k",
+      "--speed",
+      "6",
+      "--package",
+      "CABGA381",
+      "--out-of-context",
+      "--freq",
+      "25",
+      "--json",
+      "composed/ecp5.json"
+    ],
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "speed": 6,
+    "targetMHz": 25,
+    "timing": "internal estimate only",
+    "top": "book_rv32i"
+  },
+  "sdk": "community-1.0.1-aca925b7b68f",
+  "tools": {
+    "files": 630,
+    "selectedExecutables": {
+      "bin/ghdl": "dc41579012238f0a0b8a36e2aaf57e9c929f83966b5a743fe6e8b466d05d4d17",
+      "bin/iverilog": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+      "bin/nextpnr-ecp5": "7d670a6326c7016c61f8bd1b497b9b26df32a7d7c0edac69df734df0ee5f0c37",
+      "bin/vvp": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d",
+      "bin/yosys": "8a6175ee88d6412c3d792c47d0750b8707a8e12cc2222c1322546d47cd85edb9",
+      "bin/yosys-abc": "91bc02357beb61ace477cf8d8c0a84541ccb44f224c36dab4a8a6f4db689100f",
+      "libexec/ghdl": "e129031c862e72c167d8ee8cbb903eb72f06d99e1d817a4c48fa861e3a68be1a",
+      "libexec/iverilog": "ff6fd1ea422bc3d9288bfef548f66da8209abee572ec70955f1664b69dc72a1a",
+      "libexec/nextpnr-ecp5": "657f2dfe9f344db5e4625ded753a2b189a310b4989db720a514166e01ece4886",
+      "libexec/realpath": "33ae6362be3395a1bb6d859832ff9c9e371e7f966f45f343ef54c091a9aa8c19",
+      "libexec/vvp": "fdb789b0f80957fbdcf3520d28c49969400188cad1d96de8aaa110417e1ee1a6",
+      "libexec/yosys": "2943ccfd0499639a70ff04c89867793eb653fa0a190b8142418a4b4e51bc8c6d",
+      "libexec/yosys-abc": "8446a3909c83c88ce0c6c2a3b01dc2e5e0d5fbdb7861a998e6245a71229c2d30"
+    },
+    "sha256": "9c08193ef3be72115ff2702042f6185668c31fbb221ae099e12e096c35c4e90d"
+  },
+  "variants": {
+    "LP-02": {
+      "cells": {
+        "$scopeinfo": 10,
+        "CCU2C": 122,
+        "L6MUX21": 486,
+        "LUT4": 4343,
+        "PFUMX": 1106,
+        "TRELLIS_FF": 1345
+      },
+      "connections": 145,
+      "controllerSha256": "0025fbd426b89391751be7ff25937d25b3069bba7225ff95c7b0041de74c293e",
+      "irSha256": "08316c1ed41127168f49854f8b382d72b1f0a0783c87b6c3477485b5158eb0de",
+      "mappedSha256": "ec81c06be60f8bc58702edc796a13aac942f14c9ea966449615466c975e44cb2",
+      "resources": {
+        "BRAM": 0,
+        "DSP": 0,
+        "FF": 1345,
+        "LUT4": 4343
+      },
+      "routes": [
+        {
+          "estimatedMHz": 40.415470123291016,
+          "reportSha256": "87f4d7546e2faca7ed274a00b184d6a7ba5147caa5735fd0914d0b491cd25985",
+          "routedSha256": "fd6a9bff08168f09a5841c6e26fb21f48c4e8a0d6f47d2976bc3c147a69dcfdf",
+          "seed": 1
+        },
+        {
+          "estimatedMHz": 39.59455108642578,
+          "reportSha256": "e3f77f221c9cfcd7d88a326b2ac10b40f586b75fba9d3f7700cdfa2b899cf63d",
+          "routedSha256": "1054d1427e59be98735706585e0f2ddde8adaa01574b961d69c6d52daf8a6813",
+          "seed": 2
+        },
+        {
+          "estimatedMHz": 38.50300216674805,
+          "reportSha256": "04aa0963f428c3146fe051e2f4fa309ee0c9970f730a29bfbb3676bac1dab9e0",
+          "routedSha256": "eb2b88374635b22a790f0329b6e4529a5d1f81d1f66b51750da3b075d2ae0134",
+          "seed": 3
+        }
+      ],
+      "synthesis": "read_verilog -DSYNTHESIS alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v composed/system.v; hierarchy -check -top book_rv32i; synth_ecp5 -top book_rv32i -noiopad -nobram -nolutram -json composed/ecp5.json; check -assert; scc -expect 0; stat",
+      "verifiedLeaves": 10,
+      "verilogSha256": {
+        "alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v": "dd7a8e582545197ef69ec9f646787bff29cb4998fb2be71e405ec8a92e7a5041",
+        "bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v": "9685b5feecfac453386c2edad25164d1cfbc30833675b60feb1714bcac243b9e",
+        "composed/system.v": "a2f7a0b61e5198cf8c89b4a88bb22c1d0b7b995d0a94da48028da3f724f39db8",
+        "control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v": "5e7c100d60c1d6842b9cb0af3e67fa959b1778f6a96ca1f6689acb48401659b9",
+        "controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v": "7de832af6e778918cdec537cd6e4ca05264b07fd2d779a540fa108828e93b829",
+        "decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v": "ada40bf5805aacb916a733cef03458067a5665167b5bb9c354dbfabedb95710a",
+        "execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v": "da30c73df70b9fcad6bfd0499a3fd3ff8bcac70f474a5ce8196fcd967c06dbab",
+        "flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v": "0d3eee949f2dda9af0105653db22a6073b609ab297ba524f3cbe9bcdd2061560",
+        "immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v": "647b419d10cffe0d7a0664e4a3d8d72ed640402e6412e3d54cd637b11d5dd016",
+        "memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v": "2eeeb6efa925af25219375ca5958673a8a6f64af52d591e72eaedddc1e46aa99",
+        "registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v": "02cc1606ed9dfb0779ac3b45171980b52aae1903a79c1fd66ce5eafc12890069"
+      }
+    },
+    "LP-02-A": {
+      "cells": {
+        "$scopeinfo": 10,
+        "CCU2C": 122,
+        "L6MUX21": 477,
+        "LUT4": 4303,
+        "PFUMX": 1067,
+        "TRELLIS_FF": 1345
+      },
+      "connections": 145,
+      "controllerSha256": "36d0dc4738fe7c1cb7f226e32a92ee90ef1bcda626ba6df0e30f9fbecd1dd9b5",
+      "irSha256": "4b0ebba9a092d7cfc581aff73c5525c15fee5ab3102a91460a326f2c71758232",
+      "mappedSha256": "06a6ff6868578088d8615db6b71e5bf5ef25c78bf2f45f5ecc5f6b38630b45b4",
+      "resources": {
+        "BRAM": 0,
+        "DSP": 0,
+        "FF": 1345,
+        "LUT4": 4303
+      },
+      "routes": [
+        {
+          "estimatedMHz": 39.40110397338867,
+          "reportSha256": "39059e326f170b0863140acc872af2da9ea601104933080d5851ac2d46272620",
+          "routedSha256": "e5353116a8a96e6463e4b939aeadb96cc44fdf7281f4b529e066405a354507a7",
+          "seed": 1
+        },
+        {
+          "estimatedMHz": 39.20800018310547,
+          "reportSha256": "01e5ea731ce3afe1458bbbda0546cca0f853e82635d727c68424ba6c7d706eb7",
+          "routedSha256": "c038dcee14ee69b3f415f51d2805cc44f58e3e53ce5ac2bcf3c2023421008eee",
+          "seed": 2
+        },
+        {
+          "estimatedMHz": 39.377830505371094,
+          "reportSha256": "1dd36655fe8f2ae0b417ed54054e26b6cbf907ea3690a231fdf6a50da469d0c7",
+          "routedSha256": "b1384c6c07a2cb0e21aacd29271efe5755b03779211802a615d47cb26504f420",
+          "seed": 3
+        }
+      ],
+      "synthesis": "read_verilog -DSYNTHESIS alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v composed/system.v; hierarchy -check -top book_rv32i; synth_ecp5 -top book_rv32i -noiopad -nobram -nolutram -json composed/ecp5.json; check -assert; scc -expect 0; stat",
+      "verifiedLeaves": 10,
+      "verilogSha256": {
+        "alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v": "dd7a8e582545197ef69ec9f646787bff29cb4998fb2be71e405ec8a92e7a5041",
+        "bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v": "9685b5feecfac453386c2edad25164d1cfbc30833675b60feb1714bcac243b9e",
+        "composed/system.v": "a2f7a0b61e5198cf8c89b4a88bb22c1d0b7b995d0a94da48028da3f724f39db8",
+        "control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v": "5e7c100d60c1d6842b9cb0af3e67fa959b1778f6a96ca1f6689acb48401659b9",
+        "controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v": "e694bfb5cacddd527d3c81dad51e00b78c506cc59abc42c0578a0de096a2139b",
+        "decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v": "ada40bf5805aacb916a733cef03458067a5665167b5bb9c354dbfabedb95710a",
+        "execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v": "da30c73df70b9fcad6bfd0499a3fd3ff8bcac70f474a5ce8196fcd967c06dbab",
+        "flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v": "0d3eee949f2dda9af0105653db22a6073b609ab297ba524f3cbe9bcdd2061560",
+        "immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v": "647b419d10cffe0d7a0664e4a3d8d72ed640402e6412e3d54cd637b11d5dd016",
+        "memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v": "2eeeb6efa925af25219375ca5958673a8a6f64af52d591e72eaedddc1e46aa99",
+        "registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v": "02cc1606ed9dfb0779ac3b45171980b52aae1903a79c1fd66ce5eafc12890069"
+      }
+    },
+    "LP-02-B": {
+      "cells": {
+        "$scopeinfo": 10,
+        "CCU2C": 122,
+        "L6MUX21": 563,
+        "LUT4": 4566,
+        "PFUMX": 1207,
+        "TRELLIS_FF": 1345
+      },
+      "connections": 145,
+      "controllerSha256": "8ec9240cb132c960a26ffdb251e3347a73389785e2f83e4921c9606b9e087672",
+      "irSha256": "771dac6380f1581db9e9adf20f74d7146ea77253433e1fef38df8f5c72b1afe5",
+      "mappedSha256": "8276b22699394c25d34525642ef7888f36fd18c9aa3b868753a56bee053d9a19",
+      "resources": {
+        "BRAM": 0,
+        "DSP": 0,
+        "FF": 1345,
+        "LUT4": 4566
+      },
+      "routes": [
+        {
+          "estimatedMHz": 40.027217864990234,
+          "reportSha256": "8d8a18588d7f8f8191d22736c9ce22418b1fdf8db717d9e931be656c6294d7ad",
+          "routedSha256": "ca3ed344474ff548cb4faa0894c2ff409c5de10f86c1e28d20ec55b722e5fdb3",
+          "seed": 1
+        },
+        {
+          "estimatedMHz": 40.893104553222656,
+          "reportSha256": "e0dc372d65bcd69e4d0f02bd4cf4c3a89bd114dd5be8fa4e321b1cecc0a300c3",
+          "routedSha256": "245b986b714cb91aabaa881d34e82e300a3b01d7ccd697bd42e8c2c22292a9af",
+          "seed": 2
+        },
+        {
+          "estimatedMHz": 40.90983581542969,
+          "reportSha256": "e45f82b3b4122aa7540a848a2bec01f28761d8193605526ede8944c8b352c116",
+          "routedSha256": "513c037878038e1e999bf1501a1390d51e6bd67a28b258af55f77be10dc04a97",
+          "seed": 3
+        }
+      ],
+      "synthesis": "read_verilog -DSYNTHESIS alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v composed/system.v; hierarchy -check -top book_rv32i; synth_ecp5 -top book_rv32i -noiopad -nobram -nolutram -json composed/ecp5.json; check -assert; scc -expect 0; stat",
+      "verifiedLeaves": 10,
+      "verilogSha256": {
+        "alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v": "dd7a8e582545197ef69ec9f646787bff29cb4998fb2be71e405ec8a92e7a5041",
+        "bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v": "9685b5feecfac453386c2edad25164d1cfbc30833675b60feb1714bcac243b9e",
+        "composed/system.v": "a2f7a0b61e5198cf8c89b4a88bb22c1d0b7b995d0a94da48028da3f724f39db8",
+        "control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v": "5e7c100d60c1d6842b9cb0af3e67fa959b1778f6a96ca1f6689acb48401659b9",
+        "controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v": "77ae951e830a674654c4515eb319607fa0f0c12f5e49340d311d57a746775399",
+        "decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v": "ada40bf5805aacb916a733cef03458067a5665167b5bb9c354dbfabedb95710a",
+        "execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v": "da30c73df70b9fcad6bfd0499a3fd3ff8bcac70f474a5ce8196fcd967c06dbab",
+        "flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v": "0d3eee949f2dda9af0105653db22a6073b609ab297ba524f3cbe9bcdd2061560",
+        "immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v": "647b419d10cffe0d7a0664e4a3d8d72ed640402e6412e3d54cd637b11d5dd016",
+        "memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v": "2eeeb6efa925af25219375ca5958673a8a6f64af52d591e72eaedddc1e46aa99",
+        "registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v": "02cc1606ed9dfb0779ac3b45171980b52aae1903a79c1fd66ce5eafc12890069"
+      }
+    },
+    "LP-02-C": {
+      "cells": {
+        "$scopeinfo": 10,
+        "CCU2C": 122,
+        "L6MUX21": 503,
+        "LUT4": 4422,
+        "PFUMX": 1158,
+        "TRELLIS_FF": 1345
+      },
+      "connections": 145,
+      "controllerSha256": "7f0f5ecafc857787e9f50bfd32e22dd57d98437e46de39881d4cc327766a3586",
+      "irSha256": "bbce6ecb4849d7891f821fa873ddbe12403c52467162856516b4f3027f8b0117",
+      "mappedSha256": "cdcad1ca5c2093a1e39688d52156c6feb9db5d78aef1d55ac6c47e5e0a6e81a8",
+      "resources": {
+        "BRAM": 0,
+        "DSP": 0,
+        "FF": 1345,
+        "LUT4": 4422
+      },
+      "routes": [
+        {
+          "estimatedMHz": 38.82891845703125,
+          "reportSha256": "34488bbdfd9d988b43d86f6d3106ea756e1e4a7254a0aab6bbc44845b5f83bfa",
+          "routedSha256": "e90d1d6961c50e5d1add20cbf69ec4b82ac82538ff99dc5cb72e8108dab42cc4",
+          "seed": 1
+        },
+        {
+          "estimatedMHz": 38.96812438964844,
+          "reportSha256": "1fa1d1e2321fc6a3d36c9eb57c11df7de9a0462027029404207b41e417b919ac",
+          "routedSha256": "50013b5c0b16c04bebb2fb90ec1ca87179272b3be6b99529694399c7e11406ee",
+          "seed": 2
+        },
+        {
+          "estimatedMHz": 39.004600524902344,
+          "reportSha256": "9dfeaba75b68bdb1658c51f9aca6180714491d898ff4dc4b838873ce8daa15be",
+          "routedSha256": "aea54ea7a67b6b36ae00c5eb221f334f097d9708d404a7c8738882ca2c851b29",
+          "seed": 3
+        }
+      ],
+      "synthesis": "read_verilog -DSYNTHESIS alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v composed/system.v; hierarchy -check -top book_rv32i; synth_ecp5 -top book_rv32i -noiopad -nobram -nolutram -json composed/ecp5.json; check -assert; scc -expect 0; stat",
+      "verifiedLeaves": 10,
+      "verilogSha256": {
+        "alu/verilog/rtl/m_Hardware_56b5e6ed59003920174011ac9565f31ccd9dc415a8f74d1842c8b6e38edf1776.v": "dd7a8e582545197ef69ec9f646787bff29cb4998fb2be71e405ec8a92e7a5041",
+        "bus/verilog/rtl/m_SystemBus_cdfb461191f16971e948dad1142f8e5ed22af247bacddb431dbac589f025872b.v": "9685b5feecfac453386c2edad25164d1cfbc30833675b60feb1714bcac243b9e",
+        "composed/system.v": "a2f7a0b61e5198cf8c89b4a88bb22c1d0b7b995d0a94da48028da3f724f39db8",
+        "control/verilog/rtl/m_InstructionControl_64d2270526dc0ed0399a01674399f8320949b64ac24a1d408b52c36a19773255.v": "5e7c100d60c1d6842b9cb0af3e67fa959b1778f6a96ca1f6689acb48401659b9",
+        "controller/verilog/rtl/m_Controller_c2ecbb1d6d64ec58b67edd0c04a3de379bf73b070c9ee26b6668338d89fade74.v": "0609b2201226510dc58bb987db75f82856fe0989c32a7acd0b86e7271349a673",
+        "decoder/verilog/rtl/m_Hardware_a24280454d55e17468a9bb104b51c4f461d1708d8bb43c93dc6832ab47b17345.v": "ada40bf5805aacb916a733cef03458067a5665167b5bb9c354dbfabedb95710a",
+        "execution/verilog/rtl/m_Execution_99f030a72d13d322f7275bd8d8b4c9f6aa8a8c5d5085e7e93fae7c431f599e26.v": "da30c73df70b9fcad6bfd0499a3fd3ff8bcac70f474a5ce8196fcd967c06dbab",
+        "flow/verilog/rtl/m_Hardware_607e1eb214ac27a24b280242617d584a014654a06a22d9a484558df285dc7b45.v": "0d3eee949f2dda9af0105653db22a6073b609ab297ba524f3cbe9bcdd2061560",
+        "immediates/verilog/rtl/m_Hardware_92e3d8b4c0af5cadcbf9e9bc36109e78ced6ad2c43f7ffcfcd4fc8157b05f236.v": "647b419d10cffe0d7a0664e4a3d8d72ed640402e6412e3d54cd637b11d5dd016",
+        "memory/verilog/rtl/m_MemoryAccess_d3ed7bac2574dac92c95dbe68c694a4e4549d0ad6dee0b2578ebefde1a1adaf6.v": "2eeeb6efa925af25219375ca5958673a8a6f64af52d591e72eaedddc1e46aa99",
+        "registers/verilog/rtl/m_Hardware_d274b48b9b40abe85e81e0d5172ea1b0ad8b3ccca1da468171d71ee14145c1cd.v": "02cc1606ed9dfb0779ac3b45171980b52aae1903a79c1fd66ce5eafc12890069"
+      }
+    }
+  },
+  "versions": {
+    "dotnet": "10.0.403",
+    "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)",
+    "yosys": "Yosys 0.70+286 (git sha1 63eecf3dd)"
+  }
+}

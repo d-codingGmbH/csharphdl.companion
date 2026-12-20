@@ -152,3 +152,87 @@
 | EX-146 | IDE-Arbeitsablauf vom Test bis zur Implementierung | [ide-arbeitsplatz](beispiele/ide-arbeitsplatz/) |
 | LP-01 | Messwertstation als Lehrprojekt | [lehrprojekt](beispiele/lehrprojekt/), [lp-durchsatz](beispiele/lp-durchsatz/), [lp-nachweiskette](beispiele/lp-nachweiskette/), [lp02-lp01-mmio](beispiele/lp02-lp01-mmio/) |
 | LP-02 | RV32I-Lehrkern | [lp02-lernfall-integrativ](beispiele/lp02-lernfall-integrativ/), [lp02-lp01-mmio](beispiele/lp02-lp01-mmio/), [lp02-programm-orakel](beispiele/lp02-programm-orakel/), [rv32i-eda](beispiele/rv32i-eda/), [rv32i-eei-vertrag](beispiele/rv32i-eei-vertrag/), [rv32i-kern](beispiele/rv32i-kern/) |
+
+## Band 3
+
+| ID | Beispiel | Abschnitt und Versuch |
+| --- | --- | --- |
+| EX-147 | Arbeitsfenster einer Präfixsumme | [3.1.1 · core.py](band-3/kern/core.py) |
+| EX-148 | Abhängigkeiten zwischen Load, Add und Branch | [3.2.1 · core.py](band-3/kern/core.py) |
+| EX-149 | Zeitplan mit und ohne Weiterleitung | [3.3.1 · pipeline.py](band-3/kern/pipeline.py) |
+| EX-150 | Portkonflikt und Speicherwartezeit | [3.4.1 · pipeline.py](band-3/kern/pipeline.py) |
+| EX-151 | Stufenschnitt und Sprungauflösung | [3.5.1 · pipeline.py](band-3/kern/pipeline.py) |
+| EX-152 | Vom Abruf direkt zur Ausführung | [3.6.1 · serial.py](band-3/kern/serial.py) |
+| EX-153 | Vom Datentransfer direkt zum Abschluss | [3.6.2 · serial.py](band-3/kern/serial.py) |
+| EX-154 | Vorhersage für die kombinierte Variante | [3.7.1 · serial.py](band-3/kern/serial.py) |
+| EX-155 | Zwei Quellen an einem Speicherport | [3.8.1 · port.py](band-3/kern/port.py) |
+| EX-156 | Varianten unter einem Flächenlimit | [3.9.1 · core.py](band-3/kern/core.py) |
+| EX-157 | Ein durchlässiger Puffer | [3.10.1 · flow.py](band-3/optimierung/flow.py) |
+| EX-158 | Eine späte Entscheidung vorwegnehmen | [3.10.2 · flow.py](band-3/optimierung/flow.py) |
+| EX-159 | Vom Einzelauftrag zum laufenden Strom | [3.11.1 · flow.py](band-3/optimierung/flow.py) |
+| EX-160 | Drei laufende Summen | [3.11.2 · flow.py](band-3/optimierung/flow.py) |
+| EX-161 | Ein Register über eine Rechenstufe verschieben | [3.12.1 · flow.py](band-3/optimierung/flow.py) |
+| EX-162 | Zwei Frequenzen für dieselbe Schnittstelle | [3.12.2 · flow.py](band-3/optimierung/flow.py) |
+| EX-163 | Zwei Produkte aus einem Multiplizierer | [3.13.1 · area.py](band-3/optimierung/area.py) |
+| EX-164 | Was der Eingangswähler kostet | [3.13.2 · area.py](band-3/optimierung/area.py) |
+| EX-165 | Einen Nullpunkt abziehen und verstärken | [3.14.1 · area.py](band-3/optimierung/area.py) |
+| EX-166 | Einen schmaleren Pfad begründen | [3.14.2 · area.py](band-3/optimierung/area.py) |
+| EX-167 | Drei Zugriffe auf vier Bänke verteilen | [3.15.1 · area.py](band-3/optimierung/area.py) |
+| EX-168 | Der volle Ringpuffer | [3.15.2 · area.py](band-3/optimierung/area.py) |
+| EX-169 | Vier Phasen und drei Kodierungen | [3.16.1 · area.py](band-3/optimierung/area.py) |
+| EX-170 | Wenn zwei Phasen zugleich gelten | [3.16.2 · area.py](band-3/optimierung/area.py) |
+| EX-171 | Bitwechsel im Steuerwerk zählen | [3.17.1 · activity.py](band-3/optimierung/activity.py) |
+| EX-172 | Was kostet ein kurzer Impuls? | [3.17.2 · pulse.py](band-3/optimierung/pulse.py) |
+| EX-173 | Ein Register mit Platz für genau ein Ergebnis | [3.18.1 · enable_activity.py](band-3/optimierung/enable_activity.py) |
+| EX-174 | Vor dem Rechenwerk Ruhe schaffen | [3.18.2 · activity.py](band-3/optimierung/activity.py) |
+| EX-175 | Eine Aktivitätsspur verdichten | [3.19.1 · activity.py](band-3/optimierung/activity.py) |
+| EX-176 | Früh fertig, früh in Ruhe | [3.19.2 · activity.py](band-3/optimierung/activity.py) |
+| EX-177 | Vier getrennte Messreihen | [3.20.1 · signal_path.py](band-3/optimierung/signal_path.py) |
+| EX-178 | Acht Architekturen für sechzehn Gewichte | [3.20.2 · signal_path.py](band-3/optimierung/signal_path.py) |
+| LP-03 | Vier Kanäle mit gemeinsamem Filter | [3.20.1 · signal_path.py](band-3/optimierung/signal_path.py) |
+| EX-179 | Ein Quotientenbit pro Schritt | [3.21.1 · signal_path.py](band-3/optimierung/signal_path.py) |
+| EX-180 | Winkel aus Schieben und Addieren | [3.21.2 · angles.py](band-3/optimierung/angles.py) |
+| EX-181 | Ein Fenster wandert durch das Bild | [3.22.1 · signal_path.py](band-3/optimierung/signal_path.py) |
+| EX-182 | Zwei Pixel im selben Histogrammfach | [3.22.2 · signal_path.py](band-3/optimierung/signal_path.py) |
+| EX-183 | Eine Matrix wandert durch vier Zellen | [3.23.1 · signal_path.py](band-3/optimierung/signal_path.py) |
+| EX-184 | Vier Frequenzanteile ohne allgemeine Multiplikation | [3.23.2 · signal_path.py](band-3/optimierung/signal_path.py) |
+| EX-185 | Die Zeit bis zum nächsten Register | [3.24.1 · timing_edges.py](band-3/optimierung/timing_edges.py) |
+| EX-186 | Zwölf Wege durch denselben FPGA-Typ | [3.24.2 · routing.py](band-3/optimierung/routing.py) |
+| EX-187 | Einen langen Leitungsabschnitt lokalisieren | [3.25.1 · routing.py](band-3/optimierung/routing.py) |
+| EX-188 | Eine Freigabe für zwei entfernte Gruppen | [3.25.2 · floorplan.py](band-3/optimierung/floorplan.py) |
+| EX-189 | Wie belastbar ist ein guter Seed? | [3.26.1 · routing.py](band-3/optimierung/routing.py) |
+| EX-190 | Eine synchrone Verbindung über die Platine | [3.26.2 · timing_edges.py](band-3/optimierung/timing_edges.py) |
+| EX-191 | Ein Korrekturwert gehört zum Auftrag | [3.27.1 · offset.py](band-3/optimierung/offset.py) |
+| EX-192 | Eine zweite Realisierung einsetzen | [3.27.2 · offset.py](band-3/optimierung/offset.py) |
+| EX-193 | Der Betrag der kleinsten Zahl | [3.28.1 · family.py](band-3/optimierung/family.py) |
+| EX-194 | Wie viele Spuren passen in das Budget? | [3.28.2 · family.py](band-3/optimierung/family.py) |
+| EX-195 | Ein Prüfer für zwei Puffer | [3.29.1 · family.py](band-3/optimierung/family.py) |
+| EX-196 | Ein Fehler, den gleiche Daten verbergen | [3.29.2 · family.py](band-3/optimierung/family.py) |
+| EX-197 | Ein unbekannter Verbraucher | [3.30.1 · README.md](band-3/stereo/README.md) |
+| EX-198 | Zwei Zeitbudgets für dieselbe Funktion | [3.30.2 · family.py](band-3/optimierung/family.py) |
+| EX-199 | Zwei Schnitte durch denselben Datenpfad | [3.31.1 · pipeline.py](band-3/optimierung/pipeline.py) |
+| EX-200 | Der jüngste Schreiber entscheidet | [3.31.2 · pipeline.py](band-3/optimierung/pipeline.py) |
+| EX-201 | Ein Zähler für das Schleifenende | [3.32.1 · pipeline.py](band-3/optimierung/pipeline.py) |
+| EX-202 | Eine verspätete Antwort nach dem Sprung | [3.32.2 · pipeline.py](band-3/optimierung/pipeline.py) |
+| EX-203 | Eine Quadratsumme auf RV32I | [3.33.1 · processor.py](band-3/optimierung/processor.py) |
+| EX-204 | Die Kosten einer Recheneinheit | [3.33.2 · processor.py](band-3/optimierung/processor.py) |
+| EX-205 | Zwei Felder streiten um einen Platz | [3.34.1 · processor.py](band-3/optimierung/processor.py) |
+| EX-206 | Eine Zeile vorauslesen | [3.34.2 · processor.py](band-3/optimierung/processor.py) |
+| EX-207 | Der Preis eines Archivblocks | [3.35.1 · transport.py](band-3/optimierung/transport.py) |
+| EX-208 | Ein Wechsel des Speicherbesitzers | [3.35.2 · transport.py](band-3/optimierung/transport.py) |
+| EX-209 | Eine Prüfsumme über den Archivblock | [3.36.1 · transport.py](band-3/optimierung/transport.py) |
+| EX-210 | Ein Vorrat für den Audiotakt | [3.36.2 · transport.py](band-3/optimierung/transport.py) |
+| EX-211 | Ein Block vom Eingang bis zur Entscheidung | [3.37.1 · station.py](band-3/optimierung/station.py) |
+| EX-212 | Zwei Aufträge für dieselbe Station | [3.37.2 · station.py](band-3/optimierung/station.py) |
+| EX-213 | Ein Filter als Entwurfsraum | [3.38.1 · design_space.py](band-3/optimierung/design_space.py) |
+| EX-214 | Vom Parameter zum Prüfauftrag | [3.38.2 · design_space.py](band-3/optimierung/design_space.py) |
+| EX-215 | Die Pareto-Grenze bestimmen | [3.39.1 · pareto.py](band-3/optimierung/pareto.py) |
+| EX-216 | Wenn sich das Ziel ändert | [3.39.2 · pareto.py](band-3/optimierung/pareto.py) |
+| EX-217 | Vom Zeitfenster zu den Frequenzlinien | [3.40.1 · fft64.py](band-3/optimierung/fft64.py) |
+| EX-218 | Ein Schmetterling mit echter Drehung | [3.40.2 · fft64.py](band-3/optimierung/fft64.py) |
+| EX-219 | Acht Varianten eines Schmetterlings | [3.41.1 · dse_run.py](band-3/optimierung/dse_run.py) |
+| EX-220 | Ein Ergebnis erneut verwenden | [3.41.2 · dse_run.py](band-3/optimierung/dse_run.py) |
+| EX-221 | Kann der Lehrkern die Kopie übernehmen? | [3.42.1 · archive_system.py](band-3/optimierung/archive_system.py) |
+| EX-222 | Wann darf die DMA die Bank freigeben? | [3.42.2 · archive_system.py](band-3/optimierung/archive_system.py) |
+| EX-156-W7 | Sieben Wartezyklen am Store | [3.9.1 · core.py](band-3/kern/core.py) |
+| EX-222-D2 | Drei Blöcke in zwei Taktdomänen | [3.42.2 · audit.py](band-3/archivsystem/audit.py) |

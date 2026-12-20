@@ -1,0 +1,395 @@
+{
+  "case": "EX-222-D2",
+  "unit": "ns",
+  "periods": [
+    10,
+    40
+  ],
+  "errorTolerance": 0,
+  "maxLatency": 15000,
+  "ranking": [
+    "ping",
+    "dma",
+    "cpu"
+  ],
+  "rule": "All bytes and events exact, each notice <= 15 us after statistics. Rank by third notice from first sample. Resolve a tie by LUT4 count. Only routes meeting both clocks at seeds 1,2,3 qualify.",
+  "inputSha256": "7bd830634e09731d72ae8164720bcc6c0365700e72c4c57f0db3c8559bea2b0c",
+  "coefficients": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "payloadSha256": [
+    "cf7f218c820d340b696dc2da813fcb907c5fd24b748649c6e4d83b476bae885a",
+    "0edb5db3d849bd64cdf36dc32733a4ff19f5d9cc5e1075c0648db44b1863f69f",
+    "8f108fa5b7ffb8a4148c00b43f27fbcf5144c72452b04878dc3e31b4691b1f73"
+  ],
+  "notices": [
+    25,
+    30,
+    30
+  ],
+  "programs": {
+    "cpu": "1dd736d62d8983552a8aefdda73db0d58bb883cd7bf9bd3a846fb2bf20212d4a",
+    "dma": "be5d73cc571a2093f258fe0d780d33317e82d1ea859427668364dec01f2efb62",
+    "ping": "be5d73cc571a2093f258fe0d780d33317e82d1ea859427668364dec01f2efb62"
+  },
+  "expected": {
+    "3": {
+      "cpu": {
+        "cpuCycles": 1449,
+        "waitCycles": 185,
+        "dmaCycles": 0,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 102580,
+            "dispatch": 102683,
+            "notice": 160643,
+            "reclaim": 160670,
+            "latency": 58063,
+            "bank": 0
+          },
+          {
+            "start": 160680,
+            "ready": 263260,
+            "request": 263260,
+            "dispatch": 263363,
+            "notice": 321323,
+            "reclaim": 321350,
+            "latency": 58063,
+            "bank": 0
+          },
+          {
+            "start": 321360,
+            "ready": 423940,
+            "request": 423940,
+            "dispatch": 424043,
+            "notice": 482003,
+            "reclaim": 482030,
+            "latency": 58063,
+            "bank": 0
+          }
+        ]
+      },
+      "dma": {
+        "cpuCycles": 153,
+        "waitCycles": 41,
+        "dmaCycles": 296,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 105550,
+            "dispatch": 105643,
+            "notice": 111763,
+            "reclaim": 111790,
+            "latency": 9183,
+            "bank": 0
+          },
+          {
+            "start": 111800,
+            "ready": 214380,
+            "request": 217350,
+            "dispatch": 217443,
+            "notice": 223563,
+            "reclaim": 223590,
+            "latency": 9183,
+            "bank": 0
+          },
+          {
+            "start": 223600,
+            "ready": 326180,
+            "request": 329150,
+            "dispatch": 329243,
+            "notice": 335363,
+            "reclaim": 335390,
+            "latency": 9183,
+            "bank": 0
+          }
+        ]
+      },
+      "ping": {
+        "cpuCycles": 153,
+        "waitCycles": 41,
+        "dmaCycles": 296,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 105550,
+            "dispatch": 105643,
+            "notice": 111763,
+            "reclaim": 111790,
+            "latency": 9183,
+            "bank": 0
+          },
+          {
+            "start": 102590,
+            "ready": 205170,
+            "request": 208140,
+            "dispatch": 208243,
+            "notice": 214363,
+            "reclaim": 214390,
+            "latency": 9193,
+            "bank": 1
+          },
+          {
+            "start": 205180,
+            "ready": 307760,
+            "request": 310730,
+            "dispatch": 310843,
+            "notice": 316963,
+            "reclaim": 316990,
+            "latency": 9203,
+            "bank": 0
+          }
+        ]
+      }
+    },
+    "0": {
+      "cpu": {
+        "cpuCycles": 1449,
+        "waitCycles": 185,
+        "dmaCycles": 0,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 102580,
+            "dispatch": 102680,
+            "notice": 160640,
+            "reclaim": 160670,
+            "latency": 58060,
+            "bank": 0
+          },
+          {
+            "start": 160680,
+            "ready": 263260,
+            "request": 263260,
+            "dispatch": 263360,
+            "notice": 321320,
+            "reclaim": 321350,
+            "latency": 58060,
+            "bank": 0
+          },
+          {
+            "start": 321360,
+            "ready": 423940,
+            "request": 423940,
+            "dispatch": 424040,
+            "notice": 482000,
+            "reclaim": 482030,
+            "latency": 58060,
+            "bank": 0
+          }
+        ]
+      },
+      "dma": {
+        "cpuCycles": 153,
+        "waitCycles": 41,
+        "dmaCycles": 296,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 105550,
+            "dispatch": 105640,
+            "notice": 111760,
+            "reclaim": 111790,
+            "latency": 9180,
+            "bank": 0
+          },
+          {
+            "start": 111800,
+            "ready": 214380,
+            "request": 217350,
+            "dispatch": 217440,
+            "notice": 223560,
+            "reclaim": 223590,
+            "latency": 9180,
+            "bank": 0
+          },
+          {
+            "start": 223600,
+            "ready": 326180,
+            "request": 329150,
+            "dispatch": 329240,
+            "notice": 335360,
+            "reclaim": 335390,
+            "latency": 9180,
+            "bank": 0
+          }
+        ]
+      },
+      "ping": {
+        "cpuCycles": 153,
+        "waitCycles": 41,
+        "dmaCycles": 296,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 105550,
+            "dispatch": 105640,
+            "notice": 111760,
+            "reclaim": 111790,
+            "latency": 9180,
+            "bank": 0
+          },
+          {
+            "start": 102590,
+            "ready": 205170,
+            "request": 208140,
+            "dispatch": 208240,
+            "notice": 214360,
+            "reclaim": 214390,
+            "latency": 9190,
+            "bank": 1
+          },
+          {
+            "start": 205180,
+            "ready": 307760,
+            "request": 310730,
+            "dispatch": 310840,
+            "notice": 316960,
+            "reclaim": 316990,
+            "latency": 9200,
+            "bank": 0
+          }
+        ]
+      }
+    },
+    "27": {
+      "cpu": {
+        "cpuCycles": 1449,
+        "waitCycles": 185,
+        "dmaCycles": 0,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 102580,
+            "dispatch": 102667,
+            "notice": 160627,
+            "reclaim": 160650,
+            "latency": 58047,
+            "bank": 0
+          },
+          {
+            "start": 160660,
+            "ready": 263240,
+            "request": 263240,
+            "dispatch": 263347,
+            "notice": 321307,
+            "reclaim": 321330,
+            "latency": 58067,
+            "bank": 0
+          },
+          {
+            "start": 321340,
+            "ready": 423920,
+            "request": 423920,
+            "dispatch": 424027,
+            "notice": 481987,
+            "reclaim": 482010,
+            "latency": 58067,
+            "bank": 0
+          }
+        ]
+      },
+      "dma": {
+        "cpuCycles": 153,
+        "waitCycles": 41,
+        "dmaCycles": 296,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 105550,
+            "dispatch": 105667,
+            "notice": 111787,
+            "reclaim": 111810,
+            "latency": 9207,
+            "bank": 0
+          },
+          {
+            "start": 111820,
+            "ready": 214400,
+            "request": 217370,
+            "dispatch": 217467,
+            "notice": 223587,
+            "reclaim": 223610,
+            "latency": 9187,
+            "bank": 0
+          },
+          {
+            "start": 223620,
+            "ready": 326200,
+            "request": 329170,
+            "dispatch": 329267,
+            "notice": 335387,
+            "reclaim": 335410,
+            "latency": 9187,
+            "bank": 0
+          }
+        ]
+      },
+      "ping": {
+        "cpuCycles": 153,
+        "waitCycles": 41,
+        "dmaCycles": 296,
+        "jobs": [
+          {
+            "start": 0,
+            "ready": 102580,
+            "request": 105550,
+            "dispatch": 105667,
+            "notice": 111787,
+            "reclaim": 111810,
+            "latency": 9207,
+            "bank": 0
+          },
+          {
+            "start": 102590,
+            "ready": 205170,
+            "request": 208140,
+            "dispatch": 208227,
+            "notice": 214347,
+            "reclaim": 214370,
+            "latency": 9177,
+            "bank": 1
+          },
+          {
+            "start": 205180,
+            "ready": 307760,
+            "request": 310730,
+            "dispatch": 310827,
+            "notice": 316947,
+            "reclaim": 316970,
+            "latency": 9187,
+            "bank": 0
+          }
+        ]
+      }
+    }
+  },
+  "faults": [
+    "DMA word 71: no dispatch",
+    "failed notice: no release"
+  ]
+}

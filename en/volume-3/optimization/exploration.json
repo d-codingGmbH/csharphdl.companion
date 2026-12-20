@@ -1,0 +1,933 @@
+{
+  "context": {
+    "sdk": {
+      "CSharpHDL.Abstractions.dll": "8c25acde4c117b6dff7ce24ef4f8c278d7135c1d092062be3705257cec15f6bd",
+      "CSharpHDL.Ams.dll": "5ff01ad3b897463b0b4163b31a528ec7637a04739dce14dc6ae536177d41993d",
+      "CSharpHDL.Compiler.dll": "3c34699b1ecd4807df159818735caf823965be6f6daaf919c1ff443edfd810de",
+      "CSharpHDL.Generators.dll": "e0a1616db4d967da0ee03401ae5e20d5d3c6a38b9ef6cb835fd28d63366cb940",
+      "CSharpHDL.Model.dll": "29d211c25d001d53b920d9f5dcbc7e3892d6f872dd48ae4b3eb6cec1f6a53961",
+      "CSharpHDL.Protocol.dll": "5fef7182f9acf1eb60f121be8f80ceb5ba863e1b8089ef0c62abb728c9c8dbc2",
+      "CSharpHDL.Runtime.dll": "b13748b092fbe8a8a20aa0b8cec7eae3dadc0aba5143f03905e099b171fe5675",
+      "CSharpHDL.Traces.Mixed.dll": "3cbaa96794c8682335e44e979ed12a0db39cb979b27f26785c6909e8c42f6c58",
+      "CSharpHDL.Traces.dll": "84e39944338c9458a334f0e018e1a579962b605a924330cf47a41573792e85ea",
+      "CSharpHDL.Verilog.Physical.dll": "516d7a479d4b1187c3b5dc7be1f877b601389939142ac3b028aad0a9104edd55",
+      "CSharpHDL.Verilog.dll": "ee17d0f39441dd59ac0792dc66843a018cf396849b5cb5731eada07f7db827c8",
+      "CSharpHDL.Vhdl.dll": "bd74c8dbeba9dd58af58b316b5602c98c1fed8849d89e8e3bccd8adfcc5c3141",
+      "Microsoft.CodeAnalysis.CSharp.dll": "36f5ac8da30a6107f53a2ca6509b61e284c08eb59aa1b22956d4e200e4514aa5",
+      "Microsoft.CodeAnalysis.dll": "10f489db67b8ac7489e58d392166c928302ba5698506dd652311da5d89f0a0f8"
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "target": "ECP5 45k CABGA381 speed 6 OOC",
+    "targetMHz": 70,
+    "versions": {
+      "dotnet": "10.0.403",
+      "ghdl": "GHDL 7.0.0-dev (6.0.0.r504.gdd4f97400) [Dunoon edition]",
+      "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)",
+      "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)",
+      "yosys": "Yosys 0.70+286 63eecf3dd"
+    }
+  },
+  "decision": {
+    "dominatedBy": {
+      "P": [
+        "R"
+      ],
+      "PR": [
+        "RS"
+      ],
+      "S": [
+        "R"
+      ]
+    },
+    "eligible": [
+      "P",
+      "R",
+      "S",
+      "PR",
+      "PS",
+      "RS",
+      "PRS"
+    ],
+    "excluded": {
+      "O": [
+        1,
+        2,
+        3
+      ]
+    },
+    "front": [
+      "R",
+      "PS",
+      "RS",
+      "PRS"
+    ],
+    "limits": {
+      "2": {
+        "dominatedBy": {
+          "P": [
+            "R"
+          ],
+          "S": [
+            "R"
+          ]
+        },
+        "eligible": [
+          "P",
+          "R",
+          "S"
+        ],
+        "front": [
+          "R"
+        ],
+        "winners": {
+          "fewestFF": [
+            "R"
+          ],
+          "mostSlack": [
+            "R"
+          ]
+        }
+      },
+      "3": {
+        "dominatedBy": {
+          "P": [
+            "R"
+          ],
+          "PR": [
+            "RS"
+          ],
+          "S": [
+            "R"
+          ]
+        },
+        "eligible": [
+          "P",
+          "R",
+          "S",
+          "PR",
+          "PS",
+          "RS"
+        ],
+        "front": [
+          "R",
+          "PS",
+          "RS"
+        ],
+        "winners": {
+          "fewestFF": [
+            "R"
+          ],
+          "mostSlack": [
+            "PS"
+          ]
+        }
+      }
+    },
+    "rows": {
+      "O": {
+        "coreDSP": 4,
+        "coreFF": 65,
+        "coreLUT4": 68,
+        "failedSeeds": [
+          1,
+          2,
+          3
+        ],
+        "latency": 1,
+        "slackPs": -4036,
+        "worstPs": 18322,
+        "worstSeeds": [
+          3
+        ]
+      },
+      "P": {
+        "coreDSP": 4,
+        "coreFF": 226,
+        "coreLUT4": 68,
+        "failedSeeds": [],
+        "latency": 2,
+        "slackPs": 2682,
+        "worstPs": 11604,
+        "worstSeeds": [
+          2
+        ]
+      },
+      "PR": {
+        "coreDSP": 4,
+        "coreFF": 323,
+        "coreLUT4": 68,
+        "failedSeeds": [],
+        "latency": 3,
+        "slackPs": 4485,
+        "worstPs": 9801,
+        "worstSeeds": [
+          2
+        ]
+      },
+      "PRS": {
+        "coreDSP": 4,
+        "coreFF": 452,
+        "coreLUT4": 68,
+        "failedSeeds": [],
+        "latency": 4,
+        "slackPs": 6560,
+        "worstPs": 7726,
+        "worstSeeds": [
+          2
+        ]
+      },
+      "PS": {
+        "coreDSP": 4,
+        "coreFF": 355,
+        "coreLUT4": 68,
+        "failedSeeds": [],
+        "latency": 3,
+        "slackPs": 6272,
+        "worstPs": 8014,
+        "worstSeeds": [
+          1
+        ]
+      },
+      "R": {
+        "coreDSP": 4,
+        "coreFF": 162,
+        "coreLUT4": 68,
+        "failedSeeds": [],
+        "latency": 2,
+        "slackPs": 3773,
+        "worstPs": 10513,
+        "worstSeeds": [
+          1
+        ]
+      },
+      "RS": {
+        "coreDSP": 4,
+        "coreFF": 291,
+        "coreLUT4": 68,
+        "failedSeeds": [],
+        "latency": 3,
+        "slackPs": 4599,
+        "worstPs": 9687,
+        "worstSeeds": [
+          1
+        ]
+      },
+      "S": {
+        "coreDSP": 4,
+        "coreFF": 194,
+        "coreLUT4": 68,
+        "failedSeeds": [],
+        "latency": 2,
+        "slackPs": 1461,
+        "worstPs": 12825,
+        "worstSeeds": [
+          2
+        ]
+      }
+    },
+    "winners": {
+      "fewestFF": [
+        "R"
+      ],
+      "mostSlack": [
+        "PRS"
+      ]
+    }
+  },
+  "keys": {
+    "O": "b607d8d3dafdc9b2d4a72571791226637bd2da9b707d9db954c0b045cca64741",
+    "P": "a6b88d83c1f6397e09e027597f8a2959636d6e0c7dfba1b396327c0e67434fe4",
+    "PR": "8aa2a52c82c44a338aa0111c2bfec6f3073796336b41430978ce5d7abab5277b",
+    "PRS": "cd9c49fa8e711090f085fb98bf1455ffd148e87874dff31d5109b4c2f8ee1493",
+    "PS": "d1401acdf405e079fc13adb99ff997acf8c379e8b0be96e7f10309ac32ecf6a1",
+    "R": "d382e4be6f212910d191a0ffc90f20c23eeb6ccea9f2db0ad03f0d97ec4b7a95",
+    "RS": "b956e0938470bd2a202aa38b079dd2b77720edafd9dc485a7bfe34287df71b0f",
+    "S": "6adf33cf81f798d186bccaaa3038cbbd7bda0229bc1a7c8d0bf0d64fed9f2abd"
+  },
+  "variants": {
+    "O": {
+      "checks": {
+        "model": "f46a2407ff5fc306ef4d8fee8a4961e47d9c9d8697ac91ac4c422e1404182e96",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "23f2362096385f3f13db54bd4aa541efb91f82e7368ecb9984b0004e2ebbb58d",
+        "trace": "3738c80b3dd541ddbdb6231fb44e57b98b982a9b0632143a87b46e25148a0e34",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 1,
+      "reports": {
+        "1": "9ca7dd0aae35a4e02dbbdf6ac4cb02e48eb4561dbc7cdebdf93558442bda79b6",
+        "2": "c300c36be401d2fbfab643416e00d20761dbd00a50d589561ca9e2f3379dabbb",
+        "3": "1894f1b36634f42152a8d507d90b052be963848f247c39853eeced2f875e88b8"
+      },
+      "timing": {
+        "benchFF": 228,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 65
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 65,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 18.137,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 55.136,
+            "met": false,
+            "routingNs": 8.677,
+            "seed": 1,
+            "slackNs": -3.851,
+            "start": "launch_Wr"
+          },
+          {
+            "criticalNs": 18.141,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 55.124,
+            "met": false,
+            "routingNs": 8.712,
+            "seed": 2,
+            "slackNs": -3.855,
+            "start": "launch_Br"
+          },
+          {
+            "criticalNs": 18.322,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 54.579,
+            "met": false,
+            "routingNs": 8.791,
+            "seed": 3,
+            "slackNs": -4.036,
+            "start": "launch_Br"
+          }
+        ],
+        "rtl": [
+          "82ca45f1e6f98a22b3d61a14dc103b013feeb4b55517cc87356bba7db4849823"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "325f19580ffbedeb54698e41cd4be896164297eb7c505c2be02404a327ab21e2"
+      }
+    },
+    "P": {
+      "checks": {
+        "model": "e0e832c04b93524082d8a41871f1422ab6f637cb798af1689561d3d48f68d058",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "379b150a1fd01331c978679e262ed4a7152590b197897bfebc87e51c73839846",
+        "trace": "b2524f415e1608d221260fd55f4356fc61996bf7153949aabd6b4f5220db4660",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 2,
+      "reports": {
+        "1": "c2a2a362eb2d706d469473801cdd4e914b96b605a4d75010100f5c1bde3ba761",
+        "2": "041fe964f431209874ce7bab90a42ce2dd00a276f76346cd82cd2640b9cf2351",
+        "3": "d8ea436bd16e1d56f4aa817f4ff3c07935db2bbd2d8190c83ae84970459e24ba"
+      },
+      "timing": {
+        "benchFF": 389,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 226
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 226,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 11.219,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 89.135,
+            "met": true,
+            "routingNs": 5.456,
+            "seed": 1,
+            "slackNs": 3.067,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 11.604,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 86.177,
+            "met": true,
+            "routingNs": 5.841,
+            "seed": 2,
+            "slackNs": 2.682,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 11.577,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 86.378,
+            "met": true,
+            "routingNs": 6.106,
+            "seed": 3,
+            "slackNs": 2.709,
+            "start": "internal"
+          }
+        ],
+        "rtl": [
+          "0d243501ae52d31445c730fe7b7425ab1992fc2f74817ad15ddeaa6be1f8e356"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "7ce89639e86b6ca8dc41f7f8c66cf0207c8d3fe4963547a6de7857e124b5444a"
+      }
+    },
+    "PR": {
+      "checks": {
+        "model": "9c49936960e74b3c3e786dba6999685fb4f4b0ef298e810b8ea836f798f5423d",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "b0f46f77a22f46b9b718c72047acb8d5b90d861191633b76172220fb2c071a55",
+        "trace": "5d809d7c10af905554b752fb76917609c6e204dd8a7773b7c98078b5bfd89637",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 3,
+      "reports": {
+        "1": "004a8a0f84a0a058ab19f6711040fcd429fed8c89445519178989fa09f87fb2b",
+        "2": "20978dfd44f8bb763cb33d32a1a595815c427c78b141a89e8b2ece9839845377",
+        "3": "02ab495daeff06eb8051ffc49bf9c622cecf1ef57da1ed6a9204d98e71e32438"
+      },
+      "timing": {
+        "benchFF": 486,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 323
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 323,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 9.293,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 107.608,
+            "met": true,
+            "routingNs": 4.61,
+            "seed": 1,
+            "slackNs": 4.993,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 9.801,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 102.03,
+            "met": true,
+            "routingNs": 5.078,
+            "seed": 2,
+            "slackNs": 4.485,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 9.371,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 106.712,
+            "met": true,
+            "routingNs": 5.145,
+            "seed": 3,
+            "slackNs": 4.915,
+            "start": "internal"
+          }
+        ],
+        "rtl": [
+          "72c7767fad0dcab6ee602aef6edbf02343f42dbc8b568e72b7650a2dcfc6cdfe"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "243ee8b05857c64eafa72ad2bd466df3d0b5b127c37895619d845ebdc7ff3456"
+      }
+    },
+    "PRS": {
+      "checks": {
+        "model": "49f67fa2ceab0f36e10dbd42805a23a4622874abef3a079a6f1a931eaaef0c96",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "3ce344c848a296c9caaa46eb54b286d8ed7178474eb48d6e776a5f1c85d99238",
+        "trace": "6315ad70ee0fc34e87add82efc383b80d00a1145584bbac7532b099e6199d022",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 4,
+      "reports": {
+        "1": "69f2eec9df68b1cb40552d8d5dc88f88b97b904b1d032a15161a111036de1aaf",
+        "2": "3bd1cee7896fe9b12868ca32b21c6f6ac902f4b9bf655748d43d220bf18e9075",
+        "3": "792dd0efabae4be8ef8ba196402469c63fec7769cf688cec944279e18f750ed7"
+      },
+      "timing": {
+        "benchFF": 615,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 452
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 452,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 7.266,
+            "end": "internal",
+            "endPort": "M",
+            "fmaxMHz": 137.627,
+            "met": true,
+            "routingNs": 2.814,
+            "seed": 1,
+            "slackNs": 7.02,
+            "start": "launch_Wr"
+          },
+          {
+            "criticalNs": 7.726,
+            "end": "internal",
+            "endPort": "M",
+            "fmaxMHz": 129.433,
+            "met": true,
+            "routingNs": 3.274,
+            "seed": 2,
+            "slackNs": 6.56,
+            "start": "launch_Wr"
+          },
+          {
+            "criticalNs": 7.452,
+            "end": "internal",
+            "endPort": "M",
+            "fmaxMHz": 134.192,
+            "met": true,
+            "routingNs": 3.0,
+            "seed": 3,
+            "slackNs": 6.834,
+            "start": "launch_Br"
+          }
+        ],
+        "rtl": [
+          "d0b3a325fa1747f9f9b831f542a637f9b1b12020c397a24f51b2c05ff5a696da"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "6558e9173de8893f27c3c9b08bdc16e36f81b5b409f4d4bbd8b0378a0e0d2339"
+      }
+    },
+    "PS": {
+      "checks": {
+        "model": "b270a558706738682f72b3cde8dfa5139772e151a7dbb846151edd7c5b4deb7b",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "4e80fbe961e1dc61af005527e20324cd2af7027d1a965462cc1cb2aa8927b1b4",
+        "trace": "5d809d7c10af905554b752fb76917609c6e204dd8a7773b7c98078b5bfd89637",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 3,
+      "reports": {
+        "1": "5e5bd89de1891a179fef270b7bd5868c604547318109167b7a40b22b06ace7b5",
+        "2": "ecc9b6f495aa1aaccf426452b0b393a113522916189109dfedbe47d5af0be9be",
+        "3": "183ee3963f1e3c5dcb80aca3ffaf6ede81c9d58e2fffc5b0d4b4d48452747e44"
+      },
+      "timing": {
+        "benchFF": 518,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 355
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 355,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 8.014,
+            "end": "internal",
+            "endPort": "M",
+            "fmaxMHz": 124.782,
+            "met": true,
+            "routingNs": 3.562,
+            "seed": 1,
+            "slackNs": 6.272,
+            "start": "launch_Wr"
+          },
+          {
+            "criticalNs": 7.82,
+            "end": "internal",
+            "endPort": "M",
+            "fmaxMHz": 127.877,
+            "met": true,
+            "routingNs": 3.368,
+            "seed": 2,
+            "slackNs": 6.466,
+            "start": "launch_Bi"
+          },
+          {
+            "criticalNs": 7.772,
+            "end": "internal",
+            "endPort": "M",
+            "fmaxMHz": 128.667,
+            "met": true,
+            "routingNs": 3.32,
+            "seed": 3,
+            "slackNs": 6.514,
+            "start": "launch_Br"
+          }
+        ],
+        "rtl": [
+          "ed20a4a6c187a71692aadd8e148d15d1a68c6932973e7c4e05e07ba3e58d3a04"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "847f5017e5d6befd99573c83ea05fb38b03e5330a3b7e20b5dcefccca49b8837"
+      }
+    },
+    "R": {
+      "checks": {
+        "model": "59f2ee9973091cc76ff13f04e41a4cef70f53770e23b6ea99045fa658dabdbe9",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "7455913b38076850c122c6053954f0bd4ded81726b63b44f3b16c7c929eda4dd",
+        "trace": "b2524f415e1608d221260fd55f4356fc61996bf7153949aabd6b4f5220db4660",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 2,
+      "reports": {
+        "1": "bdc87c620263c83bdf0dc91c3937ed152c7f64483ce72c2cf1d189bddcc5ce67",
+        "2": "1e45438a15b8dbce8791ec6a82fbea0fe1359188c893d44e6406f76b38c8de0c",
+        "3": "7c8079a6fdfa15488a0cc8541a95e3b34479c97cf643ba68092ff86217f3c2d3"
+      },
+      "timing": {
+        "benchFF": 325,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 162
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 162,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 10.513,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 95.12,
+            "met": true,
+            "routingNs": 4.146,
+            "seed": 1,
+            "slackNs": 3.773,
+            "start": "launch_Br"
+          },
+          {
+            "criticalNs": 10.16,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 98.425,
+            "met": true,
+            "routingNs": 5.406,
+            "seed": 2,
+            "slackNs": 4.126,
+            "start": "internal"
+          },
+          {
+            "criticalNs": 9.986,
+            "end": "internal",
+            "endPort": "LSR",
+            "fmaxMHz": 100.14,
+            "met": true,
+            "routingNs": 5.374,
+            "seed": 3,
+            "slackNs": 4.3,
+            "start": "internal"
+          }
+        ],
+        "rtl": [
+          "4bada4a8cb558425876b1a013f8c93a154aba2c65e124455fba8cecbad6435e7"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "98ee7f8f3834562f55cb931ce44f24662b6c4dc7016c64d42f01e873e3f4fed0"
+      }
+    },
+    "RS": {
+      "checks": {
+        "model": "c2e7cfedf3db32717967b8f265705e7fd0298faebbd53118564d965f43b3e243",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "38347c84e8fec95031497d30449266cf51838a7f89cf0b3f704abb994251dac7",
+        "trace": "5d809d7c10af905554b752fb76917609c6e204dd8a7773b7c98078b5bfd89637",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 3,
+      "reports": {
+        "1": "cc32f964b0e3519ab312fa6df18e06a6fe96dbfe7ec0ea49b37bdc73cc59efa5",
+        "2": "6fe685331cc32cb2ec702dad16d017b16d83e0fa9b37911e43e5f6b7b9b4a54f",
+        "3": "1eeb03dc51b2562ce98b412eaddc41ce7a84b7aa59409da580dd3fa592780ad8"
+      },
+      "timing": {
+        "benchFF": 454,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 291
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 291,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 9.687,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 103.231,
+            "met": true,
+            "routingNs": 3.391,
+            "seed": 1,
+            "slackNs": 4.599,
+            "start": "launch_Br"
+          },
+          {
+            "criticalNs": 9.658,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 103.541,
+            "met": true,
+            "routingNs": 3.291,
+            "seed": 2,
+            "slackNs": 4.628,
+            "start": "launch_Br"
+          },
+          {
+            "criticalNs": 9.49,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 105.374,
+            "met": true,
+            "routingNs": 3.123,
+            "seed": 3,
+            "slackNs": 4.796,
+            "start": "launch_Bi"
+          }
+        ],
+        "rtl": [
+          "18ed82b22dd990c5c792be8765069ddf62f4cbde533f50f65e999916d6619d9a"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "6acbbffda31e3eb0a75685d75cda91da8fb7ee28376a51fe5c297c3bee599d63"
+      }
+    },
+    "S": {
+      "checks": {
+        "model": "e646687778c3c52ccb93450a24babab48f392d02dcd260b232f99c35cfe8ccb9",
+        "replay": [
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "verilog"
+          },
+          {
+            "bits": 52780,
+            "frames": 812,
+            "language": "vhdl"
+          }
+        ],
+        "samples": 812,
+        "source": "07210aa5dc1f7b94aa0eb02f61c384030d92c0bc9140a03feb16d4ea964062db",
+        "trace": "b2524f415e1608d221260fd55f4356fc61996bf7153949aabd6b4f5220db4660",
+        "widths": "36d534a44ebcbeb47d71525697587be46e641741005c040ac4a44483849c186d"
+      },
+      "latency": 2,
+      "reports": {
+        "1": "1a967cc0b8f25c9ff2afc46a2cd8a39a4007ef006afb913240cc1f325769a186",
+        "2": "12b445d338be85430e3e4903c964e0ec94c162fd092e2e74e8ee45057934eff4",
+        "3": "cbc3a43dfa472319d15e4f5116ff95f3ff55b9b2f22afd553515a54895bacab9"
+      },
+      "timing": {
+        "benchFF": 357,
+        "captureBits": 65,
+        "captureFF": 65,
+        "cells": {
+          "CCU2C": 146,
+          "LUT4": 68,
+          "MULT18X18D": 4,
+          "TRELLIS_FF": 194
+        },
+        "coreBRAM": 0,
+        "coreDSP": 4,
+        "coreFF": 194,
+        "coreLUT4": 68,
+        "launchBits": 98,
+        "launchFF": 98,
+        "routes": [
+          {
+            "criticalNs": 12.582,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 79.479,
+            "met": true,
+            "routingNs": 5.467,
+            "seed": 1,
+            "slackNs": 1.704,
+            "start": "launch_Br"
+          },
+          {
+            "criticalNs": 12.825,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 77.973,
+            "met": true,
+            "routingNs": 5.608,
+            "seed": 2,
+            "slackNs": 1.461,
+            "start": "launch_Br"
+          },
+          {
+            "criticalNs": 12.648,
+            "end": "internal",
+            "endPort": "DI",
+            "fmaxMHz": 79.064,
+            "met": true,
+            "routingNs": 5.502,
+            "seed": 3,
+            "slackNs": 1.638,
+            "start": "launch_Bi"
+          }
+        ],
+        "rtl": [
+          "e9995a342d1a1d32c4dbc7f9405b5c14398812b962518254692b020fab6a48b7"
+        ],
+        "target": "ECP5 45k CABGA381 speed 6 OOC",
+        "targetMHz": 70,
+        "wrapper": "ba393270a8746142cb0980811cddbdab76712308777803fec995d786f3538045"
+      }
+    }
+  }
+}

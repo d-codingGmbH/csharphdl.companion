@@ -1,0 +1,51 @@
+{
+  "case": "EX-156-W7",
+  "program": "EX-128",
+  "binarySha256": "534e4a0d6d86adfcfb4eba41ba113b77d87bec621435057192ae5effcd459a94",
+  "measurement": "First active fetch after reset = 1 through retirement of JAL at 0x28 inclusive. Trap is diagnostic only.",
+  "metrics": [
+    "firstRequest",
+    "accepted",
+    "waits",
+    "retiredJal",
+    "firstTrap"
+  ],
+  "assumption": "Reject the first seven requests of SB at PC 0x20, then accept once. All other transfers immediately ready. No fetch stalls.",
+  "clockMHz": 25,
+  "expected": {
+    "LP-02": [
+      42,
+      49,
+      7,
+      61,
+      64
+    ],
+    "LP-02-A": [
+      33,
+      40,
+      7,
+      50,
+      52
+    ],
+    "LP-02-B": [
+      39,
+      46,
+      7,
+      56,
+      59
+    ],
+    "LP-02-C": [
+      30,
+      37,
+      7,
+      45,
+      47
+    ]
+  },
+  "rank": [
+    "LP-02-C",
+    "LP-02-A",
+    "LP-02-B",
+    "LP-02"
+  ]
+}

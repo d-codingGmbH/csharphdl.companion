@@ -1,0 +1,150 @@
+{
+  "schema": "book.archive.v1",
+  "filter": {
+    "model": "Book.EX178.FirF",
+    "modelSha256": "3f4a74f8fae0ec64964a8f5452c3ac86a19ea48004ef094de1f9413fd84891f8",
+    "clockMHz": 100,
+    "intervalTicks": 10,
+    "windowTicks": 1,
+    "firLatencyTicks": 11,
+    "firstRawTick": 0,
+    "firstCaptureTick": 12,
+    "lastCaptureTick": 10242,
+    "delivered": 1024,
+    "retained": 256,
+    "rawSha256": "6a2056d5016b21650a15d42fb0268f0cdd0ca348b3314dae14671b909711e074",
+    "deliveredSha256": "ac188b85468f96672aa21f5ff6eb5b3604fc9eaa493772aa19dfe4096764c391",
+    "blockSha256": "33c6c314563516db8ae7e0ac13ec43a2f9ed079e6af612440e973bb1b99fe16d"
+  },
+  "dma": {
+    "model": "Book.EX222.ArchiveDma",
+    "modelSha256": "299ac555e9bfb3e97d5e21354de4ce14ae0353419b71fb190ab95bfaeb62961f",
+    "clockMHz": 100,
+    "writes": 144,
+    "releases": 1,
+    "firstWrite": 13,
+    "lastWrite": 360,
+    "cycles": 368,
+    "held": {
+      "fullTicks": 5,
+      "release": 372,
+      "writes": 144,
+      "releases": 1,
+      "firstWrite": 13,
+      "lastWrite": 360
+    },
+    "faults": [
+      {
+        "index": 0,
+        "writes": 0,
+        "releases": 0,
+        "firstResponse": 13,
+        "lastResponse": 13
+      },
+      {
+        "index": 71,
+        "writes": 71,
+        "releases": 0,
+        "firstResponse": 13,
+        "lastResponse": 180
+      },
+      {
+        "index": 143,
+        "writes": 143,
+        "releases": 0,
+        "firstResponse": 13,
+        "lastResponse": 360
+      }
+    ],
+    "blockSha256": "33c6c314563516db8ae7e0ac13ec43a2f9ed079e6af612440e973bb1b99fe16d",
+    "traceSha256": "a08d1c234844d6276b7d302eda226b993a9d66ef75ad66f3641c7a655d29d444"
+  },
+  "cpu": {
+    "controllerSha256": "7f0f5ecafc857787e9f50bfd32e22dd57d98437e46de39881d4cc327766a3586",
+    "software": {
+      "binarySha256": "1dd736d62d8983552a8aefdda73db0d58bb883cd7bf9bd3a846fb2bf20212d4a",
+      "targetSha256": "33c6c314563516db8ae7e0ac13ec43a2f9ed079e6af612440e973bb1b99fe16d",
+      "traceSha256": "95b40c4087d03977cc0ca4aa6a16debe68c7867182843b9e910246ae17dca1b7",
+      "instructions": 320,
+      "reads": 160,
+      "writes": 145,
+      "waits": 34,
+      "firstOffer": 1296,
+      "response": 1298,
+      "retirement": [
+        1299
+      ],
+      "publications": 1,
+      "message": 17,
+      "trap": "breakpoint"
+    },
+    "assisted": {
+      "binarySha256": "be5d73cc571a2093f258fe0d780d33317e82d1ea859427668364dec01f2efb62",
+      "targetSha256": "33c6c314563516db8ae7e0ac13ec43a2f9ed079e6af612440e973bb1b99fe16d",
+      "traceSha256": "17e76135bf10c567527a7238bcdeed3c2310870aa162ae7a75c5184721b00579",
+      "instructions": 32,
+      "reads": 16,
+      "writes": 1,
+      "waits": 34,
+      "firstOffer": 144,
+      "response": 146,
+      "retirement": [
+        147
+      ],
+      "publications": 1,
+      "message": 17,
+      "trap": "breakpoint"
+    },
+    "held": {
+      "binarySha256": "be5d73cc571a2093f258fe0d780d33317e82d1ea859427668364dec01f2efb62",
+      "targetSha256": "33c6c314563516db8ae7e0ac13ec43a2f9ed079e6af612440e973bb1b99fe16d",
+      "traceSha256": "ff1ecfb2412224b2238e57a1d6040564678d722f34c10281d424ca6233a615eb",
+      "instructions": 32,
+      "reads": 16,
+      "writes": 1,
+      "waits": 39,
+      "firstOffer": 144,
+      "response": 151,
+      "retirement": [
+        152
+      ],
+      "publications": 1,
+      "message": 17,
+      "trap": "breakpoint"
+    },
+    "failed": {
+      "binarySha256": "be5d73cc571a2093f258fe0d780d33317e82d1ea859427668364dec01f2efb62",
+      "targetSha256": "33c6c314563516db8ae7e0ac13ec43a2f9ed079e6af612440e973bb1b99fe16d",
+      "traceSha256": "9edb82a8a99294338106e29ea8a4ece389e5f8e3973e423ca5d4977160c446e1",
+      "instructions": 31,
+      "reads": 16,
+      "writes": 0,
+      "waits": 34,
+      "firstOffer": 144,
+      "response": 146,
+      "retirement": [],
+      "publications": 0,
+      "message": null,
+      "trap": "store-access-fault"
+    }
+  },
+  "dispatch": 14,
+  "targetSha256": "33c6c314563516db8ae7e0ac13ec43a2f9ed079e6af612440e973bb1b99fe16d",
+  "time": {
+    "software": {
+      "ns": 52480,
+      "marginNs": -37480,
+      "payloadMBps": 10.976
+    },
+    "assisted": {
+      "ns": 10080,
+      "marginNs": 4920,
+      "payloadMBps": 57.143
+    },
+    "held": {
+      "ns": 10280,
+      "marginNs": 4720,
+      "payloadMBps": 56.031
+    }
+  }
+}

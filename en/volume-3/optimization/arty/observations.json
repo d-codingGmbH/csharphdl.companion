@@ -1,0 +1,25 @@
+{
+  "board": "Arty A7-100T",
+  "revision": "E/E.2",
+  "part": "xc7a100tcsg324-1",
+  "idcode": "0x03631093",
+  "interface": "JTAG",
+  "target": "SRAM",
+  "flashWritten": false,
+  "trials": [
+    {
+      "variant": "FirF",
+      "bitstreamSHA256": "c7d991a0b36467dca30af2e87bea9e5d02435a855a4c9231f5f18c287373b374",
+      "status": {"isc_done": 1, "init": 1, "done": 1},
+      "observerConfirmed": true,
+      "leds": {"LD4": "blinking", "LD5": "on", "LD6": "on", "LD7": "off"}
+    },
+    {
+      "variant": "FirSplit",
+      "bitstreamSHA256": "e3437eabcf830df6ed1c68fc374514ccd2a29f12515f5b55c6f16a9e05671bc8",
+      "status": {"isc_done": 1, "init": 1, "done": 1},
+      "observerConfirmed": true,
+      "leds": {"LD4": "blinking", "LD5": "on", "LD6": "on", "LD7": "off"}
+    }
+  ]
+}
